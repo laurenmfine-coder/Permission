@@ -1374,4 +1374,22 @@
     <loc>https://laurenfine.com/yes-invoice</loc>
     <lastmod>2026-11-27</lastmod>
   </url>
+  <url>
+    <loc>https://laurenfine.com/gifts-for-homebodies</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://laurenfine.com/gifts-for-travelers</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://laurenfine.com/gifts-for-medical-students</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
