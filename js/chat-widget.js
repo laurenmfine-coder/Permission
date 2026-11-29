@@ -22,6 +22,16 @@
   // bubble lifted above it.
   var hasMobileBar = path === '/' || /^\/(index|deals)(\.html)?$/.test(path);
 
+  // The welcome-message preview is drawn in a fixed iframe about 360x384px,
+  // much larger than the visible bubble. Its transparent area swallowed clicks
+  // on whatever sat behind it (sign-up buttons, booking links), so let clicks
+  // pass through it. Visitors open the chat from the "Chat with Lauren" button.
+  try {
+    var st = document.createElement('style');
+    st.textContent = '#message-preview, #message-preview iframe { pointer-events: none !important; }';
+    document.head.appendChild(st);
+  } catch (e) {}
+
   window.Tawk_API = window.Tawk_API || {};
   window.Tawk_LoadStart = new Date();
   Tawk_API.customStyle = {

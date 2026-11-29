@@ -5,7 +5,7 @@
    after Cyber Monday. Clicks are sent to GA as more_reads_click. */
 (function () {
   var BF_END = Date.UTC(2026, 11, 2, 5, 0, 0); // Dec 2, 2026, 12:00 AM Eastern
-  var BF_LIVE = Date.now() < BF_END;
+  var BF_LIVE = false; // Black Friday is over; sale picks stay out of the card.
   var SKIP = /^\/(index)?$|\/(deals|thank-you|gift-thank-you|booking-confirmed|join-emails|friday-finds-stop|post-template|sunday-letter-template)(\.html)?$/;
   var SEEN_KEY = 'lf_more_reads_session';
   var CLOSED_KEY = 'lf_more_reads_closed';
