@@ -782,6 +782,11 @@
       "permanent": false
     },
     {
+      "source": "/shop/stakt",
+      "destination": "https://go.shopmy.us/p-113314645",
+      "permanent": false
+    },
+    {
       "source": "/shop/literie",
       "destination": "https://go.shopmy.us/p-106125745",
       "permanent": false
