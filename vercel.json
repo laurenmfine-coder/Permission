@@ -16,6 +16,16 @@
   ],
   "redirects": [
     {
+      "source": "/room",
+      "destination": "https://www.facebook.com/groups/permissiontochange",
+      "permanent": false
+    },
+    {
+      "source": "/room.html",
+      "destination": "https://www.facebook.com/groups/permissiontochange",
+      "permanent": false
+    },
+    {
       "source": "/ikigai-coaching.html",
       "destination": "/physician-coaching",
       "permanent": true

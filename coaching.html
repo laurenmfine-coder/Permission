@@ -432,7 +432,7 @@
     <li><a href="/about">About</a></li>
     <li><a href="/coaching" class="active">Coaching</a></li>
     <li><a href="/physician-coaching">For Physicians</a></li>
-    <li><a href="/room">The Group</a></li>
+    <li><a href="https://www.facebook.com/groups/permissiontochange" target="_blank" rel="noopener">The Group</a></li>
     <li class="nav-has-drop">
       <button type="button" class="nav-drop-toggle" aria-expanded="false">More <span aria-hidden="true">&#9662;</span></button>
       <ul class="nav-drop">
@@ -835,6 +835,58 @@
     <h3 style="font-family:'Playfair Display',serif;font-size:2rem;font-weight:300;line-height:1.15;color:var(--black,#1A1A1A);margin-bottom:16px;">Ask me <em style="font-style:italic;color:var(--terracotta,#23406E);">anything</em>.</h3>
     <p style="font-size:1rem;line-height:1.7;color:var(--black,#1A1A1A);opacity:.85;">If something here raises a question, email me at <a href="mailto:reasondxcoaching@gmail.com" style="color:var(--black,#1A1A1A);border-bottom:1px solid var(--gold,#B8975A);text-decoration:none;">reasondxcoaching@gmail.com</a>. I read and answer these myself.</p>
   </div>
+
+  <!-- NOT READY TO BOOK: email capture -->
+  <div id="coachLetter" style="background:var(--white,#fff);border-top:3px solid var(--terracotta,#23406E);box-shadow:0 8px 40px rgba(24,45,78,0.07);padding:48px 48px 42px;max-width:720px;margin:32px auto 0;">
+    <p style="font-size:0.68rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold,#B8975A);margin-bottom:16px;">Not ready to book?</p>
+    <h3 style="font-family:'Playfair Display',serif;font-size:2rem;font-weight:300;line-height:1.15;color:var(--black,#1A1A1A);margin-bottom:16px;">Start with <em style="font-style:italic;color:var(--terracotta,#23406E);">The Sunday Letter</em>.</h3>
+    <p style="font-size:1rem;line-height:1.7;color:var(--black,#1A1A1A);opacity:.85;margin-bottom:22px;">One email on Sunday mornings. One story, one exercise, a few links. Subscribers also get my free worksheets. Unsubscribe anytime.</p>
+    <form id="coachLetterForm" novalidate style="display:flex;gap:10px;flex-wrap:wrap;">
+      <input type="text" id="clCompany" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
+      <label for="clFirst" style="position:absolute;left:-9999px;">First name</label>
+      <input type="text" id="clFirst" placeholder="First name" autocomplete="given-name" style="flex:1 1 160px;padding:14px 16px;border:1px solid #D9D4CE;font-family:inherit;font-size:0.95rem;">
+      <label for="clEmail" style="position:absolute;left:-9999px;">Email</label>
+      <input type="email" id="clEmail" placeholder="Email" autocomplete="email" required style="flex:2 1 220px;padding:14px 16px;border:1px solid #D9D4CE;font-family:inherit;font-size:0.95rem;">
+      <button type="submit" id="clBtn" class="btn-primary" style="background:var(--black,#1A1A1A);font-size:0.72rem;border:none;cursor:pointer;">Send me the letter</button>
+    </form>
+    <p id="clStatus" style="display:none;margin-top:14px;font-size:0.9rem;line-height:1.6;color:#7A2E24;"></p>
+    <div id="clDone" style="display:none;">
+      <p style="font-size:1rem;line-height:1.7;color:var(--black,#1A1A1A);">You're in. Your first letter arrives shortly. While you wait, <a href="/stuck?utm_source=site&amp;utm_content=coaching_letter" style="color:var(--terracotta,#23406E);border-bottom:1px solid var(--gold,#B8975A);text-decoration:none;">find out which kind of stuck you are in</a> or <a href="/resources" style="color:var(--terracotta,#23406E);border-bottom:1px solid var(--gold,#B8975A);text-decoration:none;">browse the free worksheets</a>.</p>
+    </div>
+  </div>
+  <script>
+  (function () {
+    var SOURCE = 'coaching-page';
+    var form = document.getElementById('coachLetterForm');
+    var btn = document.getElementById('clBtn');
+    var status = document.getElementById('clStatus');
+    var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    function fail(msg) { status.textContent = msg; status.style.display = 'block'; btn.disabled = false; btn.textContent = 'Send me the letter'; }
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      status.style.display = 'none';
+      var email = document.getElementById('clEmail').value.trim();
+      if (!EMAIL_RE.test(email)) { fail('Please enter a valid email address.'); document.getElementById('clEmail').focus(); return; }
+      btn.disabled = true; btn.textContent = 'Sending...';
+      fetch('/api/subscribe', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          firstName: document.getElementById('clFirst').value.trim(), email: email, source: SOURCE,
+          leadStage: 'newsletter', notes: 'Coaching page, not ready to book',
+          company: document.getElementById('clCompany').value
+        })
+      }).then(function (r) {
+        return r.json().catch(function () { return {}; }).then(function (body) { return { ok: r.ok, body: body }; });
+      }).then(function (result) {
+        if (!result.ok) { fail(result.body.error || 'Something went wrong. Please try again.'); return; }
+        if (typeof gtag === 'function') gtag('event', 'mailing_list_signup', { source: SOURCE });
+        form.style.display = 'none';
+        document.getElementById('clDone').style.display = 'block';
+      }).catch(function () { fail('Something went wrong. Please try again, or email reasondxcoaching@gmail.com.'); });
+    });
+  })();
+  </script>
 </div>
 
 <!-- LOCATION -->
@@ -891,7 +943,7 @@
         <li><a href="/about">About</a></li>
         <li><a href="/coaching">Coaching Overview</a></li>
         <li><a href="/physician-coaching">Physician Coaching</a></li>
-        <li><a href="/room">The Group</a></li>
+        <li><a href="https://www.facebook.com/groups/permissiontochange" target="_blank" rel="noopener">The Group</a></li>
         <li><a href="/speaking">Speaking</a></li>
         <li><a href="/sunday-letter">The Sunday Letter</a></li>
         <li><a href="/make-room">Make Room Guides</a></li>
