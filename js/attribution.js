@@ -154,6 +154,8 @@
 /* Live chat bubble. Kept in its own file; loaded from here because this
    script is already on every page. */
 (function () {
+  // The expert witness pages stand alone for attorneys: no coaching chat.
+  if (/expert-witness/.test(location.pathname)) return;
   var s = document.createElement('script');
   s.src = '/js/chat-widget.js';
   s.async = true;
