@@ -179,6 +179,21 @@
   .footer-bottom { display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; border-top:1px solid rgba(255,255,255,0.1); padding-top:20px; }
   .footer-copy, .footer-domain { font-size:0.74rem; color:rgba(255,255,255,0.45); }
   @media (max-width:900px) { footer { padding:48px 24px 24px; } .footer-top { grid-template-columns:minmax(0,1fr); gap:32px; } .footer-top > * { min-width:0; overflow-wrap:anywhere; } }
+
+.ff-box{background:#182D4E;color:#fff;margin:56px auto;max-width:1040px;padding:44px 40px;display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center;position:relative}
+.ff-box::before{content:'';position:absolute;inset:12px;border:1px solid rgba(184,151,90,.45);pointer-events:none}
+.ff-kicker{font-family:'DM Sans',sans-serif;font-size:.68rem!important;letter-spacing:.22em;text-transform:uppercase;color:#B8975A!important;margin:0 0 12px!important}
+.ff-title{font-family:'Playfair Display',serif;font-size:clamp(1.7rem,3vw,2.3rem)!important;font-weight:400;line-height:1.15!important;color:#fff!important;margin:0 0 12px!important}
+.ff-title em{color:#E5D3AE;font-style:italic}
+.ff-text{font-size:1rem!important;line-height:1.7!important;color:rgba(255,255,255,.85)!important;margin:0!important}
+.ff-box form{display:flex;flex-direction:column;gap:10px;position:relative}
+.ff-box input[type=email]{padding:14px;border:0;font:inherit;font-size:1rem;color:#1A1A1A}
+.ff-box button{padding:14px;background:#B8975A;color:#fff;border:0;font-family:'DM Sans',sans-serif;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;cursor:pointer}
+.ff-box button:hover{background:#a3844c}
+.ff-hp{position:absolute;left:-9999px}
+.ff-note,.ff-msg{font-size:.82rem!important;color:rgba(255,255,255,.7)!important;margin:4px 0 0!important}
+.ff-done{font-size:1rem;color:#fff;position:relative}
+@media(max-width:700px){.ff-box{grid-template-columns:1fr;padding:34px 24px;margin:40px 16px}}
 </style>
 <style id="site-a11y-fixes">
   /* Site-wide accessibility and mobile fixes (panel audit, Sept 29 2026) */
@@ -273,6 +288,21 @@
 <p>For most people with allergies or asthma, a clean artificial tree is the better choice. A live tree brings mold indoors. An artificial tree can bring in dust and mold too, but only from storage, and that part you can control.</p>
 <p>If your family loves a live tree, you can still have one. Here is how to do either one well.</p>
 </div></div></aside>
+<section class="ff-box" data-source="ff-tree-allergies" aria-label="Friday Finds, the weekly deals email">
+  <div>
+    <p class="ff-kicker">Friday Finds &middot; Free weekly email</p>
+    <p class="ff-title">A cleaner home, <em>without the research.</em></p>
+    <p class="ff-text">The home products I would buy, and the codes worth having, checked by hand. One email every Friday.</p>
+  </div>
+  <form novalidate>
+    <input type="text" name="company" class="ff-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <input type="email" name="email" placeholder="Email address" autocomplete="email" aria-label="Email" required>
+    <button type="submit">Send me Friday Finds</button>
+    <p class="ff-note">One email a week. Unsubscribe anytime.</p>
+    <p class="ff-msg" role="status" aria-live="polite"></p>
+  </form>
+</section>
+
 <div class="shop-prose" id="compare">
 <h2>The live tree</h2>
 <p>Researchers at <a href="https://www.upstate.edu/whatsup/2011/1209-seasons-sneezings-christmas-tree-molds-may-prompt-allergies.php" target="_blank" rel="noopener">SUNY Upstate Medical University</a> tested clippings from 28 live Christmas trees and found 53 different molds. Most were potential allergens. The same research cited an earlier study in which mold spores in a room with a live tree rose sharply over two weeks.</p>
@@ -309,6 +339,10 @@
 </section>
 
 <div class="shop-prose" id="faq">
+<p>Related: <a href="/florida-allergy-season">Florida allergy season, month by month</a>.</p>
+
+
+<aside class="lf-picks" data-picks="more" style="max-width:760px;margin:36px auto;padding:24px 26px 12px;border:1px solid #E2D6C2;background:#FBF9F6;"><p style="font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;color:#B8975A;font-weight:600;margin:0 0 8px;">For a cleaner home this season</p><p style="font-size:1rem;line-height:1.6;margin:0 0 14px;">The tree is one part. These help with the rest of the house.</p><ul style="list-style:none;padding:0;margin:0;"><li style="margin:0 0 12px;line-height:1.55;"><a href="/shop/true-hepa-air-purifier" target="_blank" rel="noopener sponsored" style="color:#23406E;font-weight:600;text-decoration:underline;">True HEPA air purifier</a><br><span style="font-size:0.92rem;color:#5A5450;">Sized for a bedroom or living room. Keep a <a href="/shop/replacement-hepa-filter" target="_blank" rel="noopener sponsored" style="color:#23406E;font-weight:600;text-decoration:underline;">spare filter</a> on hand.</span></li><li style="margin:0 0 12px;line-height:1.55;"><a href="/shop/dyson-v15-detect-cordless-vacuum" target="_blank" rel="noopener sponsored" style="color:#23406E;font-weight:600;text-decoration:underline;">Dyson V15 Detect</a><br><span style="font-size:0.92rem;color:#5A5450;">Sealed HEPA filtration for needles and dust.</span></li><li style="margin:0 0 12px;line-height:1.55;"><a href="/shop/roborock-qrevo-robot-vacuum-mop" target="_blank" rel="noopener sponsored" style="color:#23406E;font-weight:600;text-decoration:underline;">Roborock Qrevo</a><br><span style="font-size:0.92rem;color:#5A5450;">Runs every day during the busy season.</span></li><li style="margin:0 0 12px;line-height:1.55;"><a href="/shop/black-decker-dehumidifier" target="_blank" rel="noopener sponsored" style="color:#23406E;font-weight:600;text-decoration:underline;">Dehumidifier</a><br><span style="font-size:0.92rem;color:#5A5450;">For closets and the storage room where the decorations live.</span></li><li style="margin:0 0 12px;line-height:1.55;"><a href="/shop/grove-co-sensitive-skin-laundry" target="_blank" rel="noopener sponsored" style="color:#23406E;font-weight:600;text-decoration:underline;">Grove sensitive skin detergent</a><br><span style="font-size:0.92rem;color:#5A5450;">For holiday linens and tree skirts. Add <a href="/shop/grove-co-wool-dryer-balls" target="_blank" rel="noopener sponsored" style="color:#23406E;font-weight:600;text-decoration:underline;">wool dryer balls</a>.</span></li><li style="margin:0 0 12px;line-height:1.55;"><a href="/shop/the-unscented-company-laundry-detergent" target="_blank" rel="noopener sponsored" style="color:#23406E;font-weight:600;text-decoration:underline;">The Unscented Company detergent</a><br><span style="font-size:0.92rem;color:#5A5450;">No added fragrance.</span></li></ul><p style="font-size:0.92rem;margin:4px 0 14px;">Still shopping? <a href="/gifts-for-doctors">Gifts for doctors</a> &middot; <a href="/gifts-for-busy-moms">gifts for busy moms</a> &middot; <a href="/gifts-for-the-woman-who-does-everything">the woman who does everything</a>.</p></aside>
 <h2>Frequently asked questions</h2>
 <h3>Is a real or artificial Christmas tree better for allergies?</h3><p>For most people with allergies or asthma, a clean artificial tree is the better choice. Live trees bring mold indoors. Artificial trees can collect dust and mold in storage, so clean them before they go up.</p><h3>Can a real Christmas tree cause allergies?</h3><p>Yes. Live trees carry mold, and spore levels in the room can rise the longer the tree stays up. Sap can also irritate the skin.</p><h3>How do I clean an artificial Christmas tree for allergies?</h3><p>Take it outside or into the garage, shake or blow off the dust, and wipe it down. Vacuum with a sealed HEPA vacuum. Store it in a sealed plastic bin, in a dry place.</p><h3>Are flocked trees bad for allergies?</h3><p>Flocking can shed as the tree is handled and decorated. If you are sensitive, choose a plain tree.</p>
   <p><strong>More from the allergist and the Sunday Letter:</strong> <a href="/holiday-allergies">Holiday allergies checklist</a>, <a href="/dust-mite-allergy">Dust mite allergy</a>, <a href="/allergy-home">The allergy-friendly home</a>, <a href="/how-to-say-no-to-hosting-the-holidays">How to say no to hosting the holidays</a>.</p>
@@ -378,6 +412,7 @@
 </footer>
 
 <script src="/js/affiliate-track.js" defer></script>
+<script src="/js/friday-finds.js" defer></script>
 <script src="/js/more-reads.js" defer></script>
 </body>
 </html>
