@@ -1385,6 +1385,11 @@
       "source": "/shop/yamazaki-home-tosca-ceramic-coffee",
       "destination": "https://go.shopmy.us/p-99662168",
       "permanent": false
+    },
+    {
+      "source": "/shop/hynote",
+      "destination": "https://hynote.ai/?via=YJH74RF89C",
+      "permanent": false
     }
   ]
 }
