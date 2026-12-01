@@ -16,6 +16,31 @@
   ],
   "redirects": [
     {
+      "source": "/shop/crosley-cruiser-plus",
+      "destination": "https://go.shopmy.us/p-114334195",
+      "permanent": false
+    },
+    {
+      "source": "/shop/kodak-charmera",
+      "destination": "https://go.shopmy.us/p-114333983",
+      "permanent": false
+    },
+    {
+      "source": "/shop/kodak-ektar-h35",
+      "destination": "https://go.shopmy.us/p-114334291",
+      "permanent": false
+    },
+    {
+      "source": "/shop/polaroid-now-gen-2-film-kit",
+      "destination": "https://go.shopmy.us/p-114334103",
+      "permanent": false
+    },
+    {
+      "source": "/shop/yoto-player",
+      "destination": "https://go.shopmy.us/p-114333865",
+      "permanent": false
+    },
+    {
       "source": "/room",
       "destination": "https://www.facebook.com/groups/permissiontochange",
       "permanent": false
