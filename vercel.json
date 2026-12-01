@@ -85,6 +85,1281 @@
       ],
       "destination": "https://laurenfine.com/:path*",
       "permanent": true
+    },
+    {
+      "source": "/shop/3m-littmann-classic-iii-stethoscope",
+      "destination": "https://go.shopmy.us/p-107204657",
+      "permanent": false
+    },
+    {
+      "source": "/shop/adhoc-pour-over-coffee-maker",
+      "destination": "https://go.shopmy.us/p-99662019",
+      "permanent": false
+    },
+    {
+      "source": "/shop/alhena",
+      "destination": "https://go.shopmy.us/p-108476556",
+      "permanent": false
+    },
+    {
+      "source": "/shop/all-about-eyes-eye-cream",
+      "destination": "https://go.shopmy.us/p-106918271",
+      "permanent": false
+    },
+    {
+      "source": "/shop/allerease-mattress-protector",
+      "destination": "https://go.shopmy.us/p-113128672",
+      "permanent": false
+    },
+    {
+      "source": "/shop/anker-10k-power-bank",
+      "destination": "https://go.shopmy.us/p-89884633",
+      "permanent": false
+    },
+    {
+      "source": "/shop/athleta",
+      "destination": "https://go.shopmy.us/p-101762352",
+      "permanent": false
+    },
+    {
+      "source": "/shop/atrix-vortex-bagless-hepa-canister",
+      "destination": "https://go.shopmy.us/p-82289623",
+      "permanent": false
+    },
+    {
+      "source": "/shop/aurate-fine-jewelry",
+      "destination": "https://go.shopmy.us/p-102196314",
+      "permanent": false
+    },
+    {
+      "source": "/shop/aurate-gold-huggies-yellow-gold",
+      "destination": "https://go.shopmy.us/p-107708757",
+      "permanent": false
+    },
+    {
+      "source": "/shop/aurate-gold-knot-stud-earrings",
+      "destination": "https://go.shopmy.us/p-107708141",
+      "permanent": false
+    },
+    {
+      "source": "/shop/aurate-gold-moon-stud-earrings",
+      "destination": "https://go.shopmy.us/p-107708378",
+      "permanent": false
+    },
+    {
+      "source": "/shop/avene-tolerance-extremely-gentle-cleanser",
+      "destination": "https://go.shopmy.us/p-106619255",
+      "permanent": false
+    },
+    {
+      "source": "/shop/avocado-green-bed-pillow",
+      "destination": "https://go.shopmy.us/p-109695742",
+      "permanent": false
+    },
+    {
+      "source": "/shop/avocado-green-mattress",
+      "destination": "https://go.shopmy.us/p-109672836",
+      "permanent": false
+    },
+    {
+      "source": "/shop/avocado-organic-cotton-sheets",
+      "destination": "https://go.shopmy.us/p-109695337",
+      "permanent": false
+    },
+    {
+      "source": "/shop/away-bigger-carry",
+      "destination": "https://go.shopmy.us/p-89879828",
+      "permanent": false
+    },
+    {
+      "source": "/shop/away-carry-suitcase",
+      "destination": "https://go.shopmy.us/p-101762594",
+      "permanent": false
+    },
+    {
+      "source": "/shop/bagail-8-packing-cubes",
+      "destination": "https://go.shopmy.us/p-91415750",
+      "permanent": false
+    },
+    {
+      "source": "/shop/banana-republic-cable-knit-sweater",
+      "destination": "https://go.shopmy.us/p-101761716",
+      "permanent": false
+    },
+    {
+      "source": "/shop/barefoot-dreams-cozychic-throw",
+      "destination": "https://go.shopmy.us/p-95145636",
+      "permanent": false
+    },
+    {
+      "source": "/shop/baublebar",
+      "destination": "https://go.shopmy.us/p-100764564",
+      "permanent": false
+    },
+    {
+      "source": "/shop/beekman-1802-milk-scrub",
+      "destination": "https://go.shopmy.us/p-108477147",
+      "permanent": false
+    },
+    {
+      "source": "/shop/betterme-big-pilates-reformer",
+      "destination": "https://go.shopmy.us/p-109673805",
+      "permanent": false
+    },
+    {
+      "source": "/shop/bialetti-venus-stainless-steel-moka",
+      "destination": "https://go.shopmy.us/p-99654660",
+      "permanent": false
+    },
+    {
+      "source": "/shop/birch-natural-mattress",
+      "destination": "https://go.shopmy.us/p-110978264",
+      "permanent": false
+    },
+    {
+      "source": "/shop/black-decker-dehumidifier",
+      "destination": "https://go.shopmy.us/p-82289371",
+      "permanent": false
+    },
+    {
+      "source": "/shop/bluemercury",
+      "destination": "https://go.shopmy.us/p-101762553",
+      "permanent": false
+    },
+    {
+      "source": "/shop/boll-branch-basketweave-knit-throw",
+      "destination": "https://go.shopmy.us/p-99718891",
+      "permanent": false
+    },
+    {
+      "source": "/shop/boll-branch-linen-sheet-white",
+      "destination": "https://go.shopmy.us/p-84739164",
+      "permanent": false
+    },
+    {
+      "source": "/shop/boll-branch-mattress",
+      "destination": "https://go.shopmy.us/p-110977923",
+      "permanent": false
+    },
+    {
+      "source": "/shop/boll-branch-organic-cotton-mattress",
+      "destination": "https://go.shopmy.us/p-83579550",
+      "permanent": false
+    },
+    {
+      "source": "/shop/boll-branch-percale-hemmed-sheet",
+      "destination": "https://go.shopmy.us/p-84739045",
+      "permanent": false
+    },
+    {
+      "source": "/shop/boll-branch-signature-hemmed-duvet",
+      "destination": "https://go.shopmy.us/p-84739328",
+      "permanent": false
+    },
+    {
+      "source": "/shop/boll-branch-signature-hemmed-pillowcase",
+      "destination": "https://go.shopmy.us/p-84739462",
+      "permanent": false
+    },
+    {
+      "source": "/shop/boll-branch-signature-hemmed-sheet",
+      "destination": "https://go.shopmy.us/p-84738818",
+      "permanent": false
+    },
+    {
+      "source": "/shop/bombas",
+      "destination": "https://go.shopmy.us/p-110459642",
+      "permanent": false
+    },
+    {
+      "source": "/shop/bombas-womens-compression-sock-starter",
+      "destination": "https://go.shopmy.us/p-107203798",
+      "permanent": false
+    },
+    {
+      "source": "/shop/book-of-boundaries",
+      "destination": "https://go.shopmy.us/p-93293905",
+      "permanent": false
+    },
+    {
+      "source": "/shop/borderline-percale-sheet",
+      "destination": "https://go.shopmy.us/p-82283518",
+      "permanent": false
+    },
+    {
+      "source": "/shop/bose-quietcomfort-ultra-headphones",
+      "destination": "https://go.shopmy.us/p-109673157",
+      "permanent": false
+    },
+    {
+      "source": "/shop/breville-barista-express-impress-espresso",
+      "destination": "https://go.shopmy.us/p-109671990",
+      "permanent": false
+    },
+    {
+      "source": "/shop/brooklinen-down-alternative-comforter",
+      "destination": "https://go.shopmy.us/p-82388772",
+      "permanent": false
+    },
+    {
+      "source": "/shop/brooklinen-down-alternative-mattress-topper",
+      "destination": "https://go.shopmy.us/p-109696287",
+      "permanent": false
+    },
+    {
+      "source": "/shop/buffy-white-duvet-folded",
+      "destination": "https://go.shopmy.us/p-100763768",
+      "permanent": false
+    },
+    {
+      "source": "/shop/burts-bees-tips-toes",
+      "destination": "https://go.shopmy.us/p-109164370",
+      "permanent": false
+    },
+    {
+      "source": "/shop/camp-snap",
+      "destination": "https://go.shopmy.us/p-108477039",
+      "permanent": false
+    },
+    {
+      "source": "/shop/capresso-frothpro-automatic-milk-frother",
+      "destination": "https://go.shopmy.us/p-99655066",
+      "permanent": false
+    },
+    {
+      "source": "/shop/capresso-infinity-burr-grinder",
+      "destination": "https://go.shopmy.us/p-99662120",
+      "permanent": false
+    },
+    {
+      "source": "/shop/carters",
+      "destination": "https://go.shopmy.us/p-101762059",
+      "permanent": false
+    },
+    {
+      "source": "/shop/casper-dog-bed",
+      "destination": "https://go.shopmy.us/p-99718773",
+      "permanent": false
+    },
+    {
+      "source": "/shop/castlery-rio-teak-chaise",
+      "destination": "https://go.shopmy.us/p-113038683",
+      "permanent": false
+    },
+    {
+      "source": "/shop/cerave-skin-renewing-retinol-serum",
+      "destination": "https://go.shopmy.us/p-84896071",
+      "permanent": false
+    },
+    {
+      "source": "/shop/chewy",
+      "destination": "https://go.shopmy.us/p-108949346",
+      "permanent": false
+    },
+    {
+      "source": "/shop/chomchom-pet-hair-remover-roller",
+      "destination": "https://go.shopmy.us/p-95072910",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique",
+      "destination": "https://go.shopmy.us/p-107160853",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-all-about",
+      "destination": "https://go.shopmy.us/p-109134083",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-all-about-eyes-eye",
+      "destination": "https://go.shopmy.us/p-106917749",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-all-around",
+      "destination": "https://go.shopmy.us/p-109133335",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-cleansing-edit",
+      "destination": "https://go.shopmy.us/p-109133839",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-even-better-makeup-broad",
+      "destination": "https://go.shopmy.us/p-107166012",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-get-ready",
+      "destination": "https://go.shopmy.us/p-109133521",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-high-impact-mascara",
+      "destination": "https://go.shopmy.us/p-106604202",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-mascara-moisturizer",
+      "destination": "https://go.shopmy.us/p-106918063",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-men-deep-clean-set",
+      "destination": "https://go.shopmy.us/p-109134319",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-merry-minis",
+      "destination": "https://go.shopmy.us/p-109134556",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-moisture-surge",
+      "destination": "https://go.shopmy.us/p-113129911",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-moisture-surge-100h-auto",
+      "destination": "https://go.shopmy.us/p-106604013",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-ready-5",
+      "destination": "https://go.shopmy.us/p-109133099",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-redness-relief-travel-kit",
+      "destination": "https://go.shopmy.us/p-109134828",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-sale",
+      "destination": "https://go.shopmy.us/p-101761518",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-spf-50-mineral-sunscreen",
+      "destination": "https://go.shopmy.us/p-106604268",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-take-day-off-cleansing",
+      "destination": "https://go.shopmy.us/p-106604108",
+      "permanent": false
+    },
+    {
+      "source": "/shop/coffee-favorites",
+      "destination": "https://shopmy.us/collections/8665913",
+      "permanent": false
+    },
+    {
+      "source": "/shop/container-store-velvet-hangers",
+      "destination": "https://go.shopmy.us/p-93292902",
+      "permanent": false
+    },
+    {
+      "source": "/shop/contessa-double-wall-espresso-cups",
+      "destination": "https://go.shopmy.us/p-99654824",
+      "permanent": false
+    },
+    {
+      "source": "/shop/cosabella",
+      "destination": "https://go.shopmy.us/p-108476236",
+      "permanent": false
+    },
+    {
+      "source": "/shop/cuffed-straight-ankle-jean",
+      "destination": "https://go.shopmy.us/p-82171703?s=sl1_pl1_cpl",
+      "permanent": false
+    },
+    {
+      "source": "/shop/dabble-dollop-just-dabble",
+      "destination": "https://go.shopmy.us/p-109164618",
+      "permanent": false
+    },
+    {
+      "source": "/shop/dolce-gabbana-bialetti-canisters",
+      "destination": "https://go.shopmy.us/p-99662146",
+      "permanent": false
+    },
+    {
+      "source": "/shop/dream-modal-kimono-pajama",
+      "destination": "https://go.shopmy.us/p-82287650",
+      "permanent": false
+    },
+    {
+      "source": "/shop/drunk-elephant-protini-polypeptide-firming",
+      "destination": "https://go.shopmy.us/p-106607931",
+      "permanent": false
+    },
+    {
+      "source": "/shop/dyson",
+      "destination": "https://go.shopmy.us/p-108951426",
+      "permanent": false
+    },
+    {
+      "source": "/shop/dyson-v15-detect-cordless-vacuum",
+      "destination": "https://go.shopmy.us/p-109674700",
+      "permanent": false
+    },
+    {
+      "source": "/shop/earthbath-fragrance-dog-cat-shampoo",
+      "destination": "https://go.shopmy.us/p-99720826",
+      "permanent": false
+    },
+    {
+      "source": "/shop/earthbath-fragrance-grooming-wipes",
+      "destination": "https://go.shopmy.us/p-99719776",
+      "permanent": false
+    },
+    {
+      "source": "/shop/eberjey-gisele-short-pajama",
+      "destination": "https://go.shopmy.us/p-84729254",
+      "permanent": false
+    },
+    {
+      "source": "/shop/eberjey-gisele-tencel-modal-pajama",
+      "destination": "https://go.shopmy.us/p-84729560",
+      "permanent": false
+    },
+    {
+      "source": "/shop/eberjey-gisele-tencel-modal-slouchy",
+      "destination": "https://go.shopmy.us/p-109164993",
+      "permanent": false
+    },
+    {
+      "source": "/shop/eberjey-limited-edition-eberjey-x",
+      "destination": "https://go.shopmy.us/p-109165284",
+      "permanent": false
+    },
+    {
+      "source": "/shop/ecos-dish-soap",
+      "destination": "https://go.shopmy.us/p-107205664",
+      "permanent": false
+    },
+    {
+      "source": "/shop/eltamd",
+      "destination": "https://go.shopmy.us/p-110456937",
+      "permanent": false
+    },
+    {
+      "source": "/shop/eltamd-uv-broad-spectrum-spf",
+      "destination": "https://go.shopmy.us/p-106604361",
+      "permanent": false
+    },
+    {
+      "source": "/shop/ember-mug",
+      "destination": "https://go.shopmy.us/p-99719061",
+      "permanent": false
+    },
+    {
+      "source": "/shop/ember-mug-2",
+      "destination": "https://go.shopmy.us/p-99654958",
+      "permanent": false
+    },
+    {
+      "source": "/shop/estee-lauder",
+      "destination": "https://go.shopmy.us/p-110453743",
+      "permanent": false
+    },
+    {
+      "source": "/shop/eucerin-advanced-repair-hand-cream",
+      "destination": "https://go.shopmy.us/p-107204309",
+      "permanent": false
+    },
+    {
+      "source": "/shop/fabula-milk-frother",
+      "destination": "https://go.shopmy.us/p-99655168",
+      "permanent": false
+    },
+    {
+      "source": "/shop/faux-leather-jacket",
+      "destination": "https://go.shopmy.us/p-99735235",
+      "permanent": false
+    },
+    {
+      "source": "/shop/fellow",
+      "destination": "https://go.shopmy.us/p-110459370",
+      "permanent": false
+    },
+    {
+      "source": "/shop/fellow-ode-brew-grinder-gen",
+      "destination": "https://go.shopmy.us/p-109696811",
+      "permanent": false
+    },
+    {
+      "source": "/shop/fellow-stagg-ekg-electric-kettle",
+      "destination": "https://go.shopmy.us/p-99661899",
+      "permanent": false
+    },
+    {
+      "source": "/shop/fellow-stagg-pour-over-kettle",
+      "destination": "https://go.shopmy.us/p-99662051",
+      "permanent": false
+    },
+    {
+      "source": "/shop/first-aid-beauty-clean",
+      "destination": "https://go.shopmy.us/p-109161411",
+      "permanent": false
+    },
+    {
+      "source": "/shop/first-aid-beauty-face",
+      "destination": "https://go.shopmy.us/p-109161797",
+      "permanent": false
+    },
+    {
+      "source": "/shop/first-aid-beauty-sensitive",
+      "destination": "https://go.shopmy.us/p-109161065",
+      "permanent": false
+    },
+    {
+      "source": "/shop/first-aid-beauty-smooth",
+      "destination": "https://go.shopmy.us/p-109162086",
+      "permanent": false
+    },
+    {
+      "source": "/shop/four-thousand-weeks-book",
+      "destination": "https://go.shopmy.us/p-93293972",
+      "permanent": false
+    },
+    {
+      "source": "/shop/free-clean-fragrance-hand-wash",
+      "destination": "https://go.shopmy.us/p-82289875",
+      "permanent": false
+    },
+    {
+      "source": "/shop/furminator-undercoat-deshedding-tool",
+      "destination": "https://go.shopmy.us/p-95072777",
+      "permanent": false
+    },
+    {
+      "source": "/shop/gap-kids",
+      "destination": "https://go.shopmy.us/p-101762108",
+      "permanent": false
+    },
+    {
+      "source": "/shop/geometry",
+      "destination": "https://go.shopmy.us/p-108475609",
+      "permanent": false
+    },
+    {
+      "source": "/shop/graza-duo-drizzle-sizzle",
+      "destination": "https://go.shopmy.us/p-109163821",
+      "permanent": false
+    },
+    {
+      "source": "/shop/grove",
+      "destination": "https://go.shopmy.us/p-106642266",
+      "permanent": false
+    },
+    {
+      "source": "/shop/grove-co-sensitive-skin-laundry",
+      "destination": "https://go.shopmy.us/p-107164895",
+      "permanent": false
+    },
+    {
+      "source": "/shop/grove-co-wool-dryer-balls",
+      "destination": "https://go.shopmy.us/p-107165025",
+      "permanent": false
+    },
+    {
+      "source": "/shop/hanna-andersson",
+      "destination": "https://go.shopmy.us/p-101762145",
+      "permanent": false
+    },
+    {
+      "source": "/shop/hatch",
+      "destination": "https://go.shopmy.us/p-110457645",
+      "permanent": false
+    },
+    {
+      "source": "/shop/hatch-restore-3",
+      "destination": "https://go.shopmy.us/p-93293557",
+      "permanent": false
+    },
+    {
+      "source": "/shop/haven-well-within-washable-silk",
+      "destination": "https://go.shopmy.us/p-82282968",
+      "permanent": false
+    },
+    {
+      "source": "/shop/helix-sleep",
+      "destination": "https://go.shopmy.us/p-101762674",
+      "permanent": false
+    },
+    {
+      "source": "/shop/herman-miller-aeron-chair",
+      "destination": "https://go.shopmy.us/p-109670768",
+      "permanent": false
+    },
+    {
+      "source": "/shop/heys-puffer-travel-tote",
+      "destination": "https://go.shopmy.us/p-91357072",
+      "permanent": false
+    },
+    {
+      "source": "/shop/hobonichi-techo-weeks-2027",
+      "destination": "https://go.shopmy.us/p-93294028",
+      "permanent": false
+    },
+    {
+      "source": "/shop/holiday-aisle-prelit-spruce",
+      "destination": "https://go.shopmy.us/p-107205821",
+      "permanent": false
+    },
+    {
+      "source": "/shop/hygea-natural-dust-mite-allergen",
+      "destination": "https://go.shopmy.us/p-82283053",
+      "permanent": false
+    },
+    {
+      "source": "/shop/hygea-natural-zippered-pillow-protectors",
+      "destination": "https://go.shopmy.us/p-99718716",
+      "permanent": false
+    },
+    {
+      "source": "/shop/j-crew",
+      "destination": "https://go.shopmy.us/p-106117775",
+      "permanent": false
+    },
+    {
+      "source": "/shop/kate-spade",
+      "destination": "https://go.shopmy.us/p-106118088",
+      "permanent": false
+    },
+    {
+      "source": "/shop/kenmore-elite-pet-friendly-upright",
+      "destination": "https://go.shopmy.us/p-88239577",
+      "permanent": false
+    },
+    {
+      "source": "/shop/kicking-horse-coffee-smart-ass",
+      "destination": "https://go.shopmy.us/p-99662136",
+      "permanent": false
+    },
+    {
+      "source": "/shop/la-ligne",
+      "destination": "https://go.shopmy.us/p-108476672",
+      "permanent": false
+    },
+    {
+      "source": "/shop/la-marzocco-linea-micra-espresso",
+      "destination": "https://go.shopmy.us/p-109674326",
+      "permanent": false
+    },
+    {
+      "source": "/shop/la-roche-posay-toleriane-double",
+      "destination": "https://go.shopmy.us/p-106619515",
+      "permanent": false
+    },
+    {
+      "source": "/shop/lake-kimono-set",
+      "destination": "https://go.shopmy.us/p-84730171",
+      "permanent": false
+    },
+    {
+      "source": "/shop/lake-pima-sleep-long-long",
+      "destination": "https://go.shopmy.us/p-109704302",
+      "permanent": false
+    },
+    {
+      "source": "/shop/le-creuset-dutch-oven-sea",
+      "destination": "https://go.shopmy.us/p-100764367",
+      "permanent": false
+    },
+    {
+      "source": "/shop/le-creuset-pour-over-coffee",
+      "destination": "https://go.shopmy.us/p-99662059",
+      "permanent": false
+    },
+    {
+      "source": "/shop/le-creuset-signature-round-dutch",
+      "destination": "https://go.shopmy.us/p-93291666",
+      "permanent": false
+    },
+    {
+      "source": "/shop/stakt",
+      "destination": "https://go.shopmy.us/p-113314645",
+      "permanent": false
+    },
+    {
+      "source": "/shop/literie",
+      "destination": "https://go.shopmy.us/p-106125745",
+      "permanent": false
+    },
+    {
+      "source": "/shop/luminara",
+      "destination": "https://go.shopmy.us/p-97407805",
+      "permanent": false
+    },
+    {
+      "source": "/shop/mackenzie-childs-x-bialetti-moka",
+      "destination": "https://go.shopmy.us/p-99654748",
+      "permanent": false
+    },
+    {
+      "source": "/shop/mad-hippie-wintertime-skincare",
+      "destination": "https://go.shopmy.us/p-109164109",
+      "permanent": false
+    },
+    {
+      "source": "/shop/madewell",
+      "destination": "https://go.shopmy.us/p-110459131",
+      "permanent": false
+    },
+    {
+      "source": "/shop/manduka-pro-lite-yoga-mat",
+      "destination": "https://go.shopmy.us/p-99720213",
+      "permanent": false
+    },
+    {
+      "source": "/shop/material",
+      "destination": "https://go.shopmy.us/p-102196188",
+      "permanent": false
+    },
+    {
+      "source": "/shop/meaningful-beauty",
+      "destination": "https://go.shopmy.us/p-105448276",
+      "permanent": false
+    },
+    {
+      "source": "/shop/meaningful-beauty-eye-serum",
+      "destination": "https://go.shopmy.us/p-105448261",
+      "permanent": false
+    },
+    {
+      "source": "/shop/merit",
+      "destination": "https://go.shopmy.us/p-110458378",
+      "permanent": false
+    },
+    {
+      "source": "/shop/merit-clean-volume",
+      "destination": "https://go.shopmy.us/p-111461741",
+      "permanent": false
+    },
+    {
+      "source": "/shop/merit-flush-balm",
+      "destination": "https://go.shopmy.us/p-111462246",
+      "permanent": false
+    },
+    {
+      "source": "/shop/merit-minimalist",
+      "destination": "https://go.shopmy.us/p-111462078",
+      "permanent": false
+    },
+    {
+      "source": "/shop/merit-minimalist-foundation-concealer-stick",
+      "destination": "https://go.shopmy.us/p-111377373",
+      "permanent": false
+    },
+    {
+      "source": "/shop/merit-solo-shadow",
+      "destination": "https://go.shopmy.us/p-111462434",
+      "permanent": false
+    },
+    {
+      "source": "/shop/mutha",
+      "destination": "https://go.shopmy.us/p-108475400",
+      "permanent": false
+    },
+    {
+      "source": "/shop/mutha-code",
+      "destination": "https://go.shopmy.us/p-101915222",
+      "permanent": false
+    },
+    {
+      "source": "/shop/naturium-barrier-bounce-collection",
+      "destination": "https://go.shopmy.us/p-109162669",
+      "permanent": false
+    },
+    {
+      "source": "/shop/naturium-bouncy-bright-tight-skin",
+      "destination": "https://go.shopmy.us/p-109163272",
+      "permanent": false
+    },
+    {
+      "source": "/shop/naturium-code",
+      "destination": "https://go.shopmy.us/p-102185993",
+      "permanent": false
+    },
+    {
+      "source": "/shop/naturium-daily-lip-glow-bundle",
+      "destination": "https://go.shopmy.us/p-109163524",
+      "permanent": false
+    },
+    {
+      "source": "/shop/naturium-glow-getter-multi-oil",
+      "destination": "https://go.shopmy.us/p-100312775",
+      "permanent": false
+    },
+    {
+      "source": "/shop/naturium-power-peptides-kit",
+      "destination": "https://go.shopmy.us/p-109162363",
+      "permanent": false
+    },
+    {
+      "source": "/shop/naturium-ultimate-brightening-duo",
+      "destination": "https://go.shopmy.us/p-109162988",
+      "permanent": false
+    },
+    {
+      "source": "/shop/nespresso-vertuo-plus-deluxe",
+      "destination": "https://go.shopmy.us/p-99654888",
+      "permanent": false
+    },
+    {
+      "source": "/shop/nespresso-vertuo-pop-coffee-espresso",
+      "destination": "https://go.shopmy.us/p-107204787",
+      "permanent": false
+    },
+    {
+      "source": "/shop/nordstrom",
+      "destination": "https://go.shopmy.us/p-101761879",
+      "permanent": false
+    },
+    {
+      "source": "/shop/old-navy",
+      "destination": "https://go.shopmy.us/p-101762021",
+      "permanent": false
+    },
+    {
+      "source": "/shop/omnilux-contour-face-led-mask",
+      "destination": "https://go.shopmy.us/p-101915644",
+      "permanent": false
+    },
+    {
+      "source": "/shop/organic-basics",
+      "destination": "https://go.shopmy.us/p-108476347",
+      "permanent": false
+    },
+    {
+      "source": "/shop/organic-basics-2",
+      "destination": "https://go.shopmy.us/p-110460174",
+      "permanent": false
+    },
+    {
+      "source": "/shop/origins-all-about",
+      "destination": "https://go.shopmy.us/p-109159278",
+      "permanent": false
+    },
+    {
+      "source": "/shop/origins-barrier-boosters",
+      "destination": "https://go.shopmy.us/p-109159676",
+      "permanent": false
+    },
+    {
+      "source": "/shop/origins-get-un",
+      "destination": "https://go.shopmy.us/p-109160445",
+      "permanent": false
+    },
+    {
+      "source": "/shop/origins-glow-repeat",
+      "destination": "https://go.shopmy.us/p-109159946",
+      "permanent": false
+    },
+    {
+      "source": "/shop/origins-mini-mask",
+      "destination": "https://go.shopmy.us/p-109160791",
+      "permanent": false
+    },
+    {
+      "source": "/shop/origins-plump-bounce",
+      "destination": "https://go.shopmy.us/p-109160179",
+      "permanent": false
+    },
+    {
+      "source": "/shop/osea",
+      "destination": "https://go.shopmy.us/p-110458030",
+      "permanent": false
+    },
+    {
+      "source": "/shop/over-the-moon",
+      "destination": "https://go.shopmy.us/p-108949847",
+      "permanent": false
+    },
+    {
+      "source": "/shop/overnight-repair-serum",
+      "destination": "https://go.shopmy.us/p-88179360?s=sl1_stk_cpl",
+      "permanent": false
+    },
+    {
+      "source": "/shop/owala-freesip-insulated-bottle-24",
+      "destination": "https://go.shopmy.us/p-107204521",
+      "permanent": false
+    },
+    {
+      "source": "/shop/oxyfresh-pet-ear-cleaner",
+      "destination": "https://go.shopmy.us/p-107205386",
+      "permanent": false
+    },
+    {
+      "source": "/shop/patio-armchair",
+      "destination": "https://go.shopmy.us/p-99544507",
+      "permanent": false
+    },
+    {
+      "source": "/shop/patio-side-chair",
+      "destination": "https://go.shopmy.us/p-99544519",
+      "permanent": false
+    },
+    {
+      "source": "/shop/patio-table",
+      "destination": "https://go.shopmy.us/p-99545694",
+      "permanent": false
+    },
+    {
+      "source": "/shop/paulas-choice",
+      "destination": "https://go.shopmy.us/p-110452204",
+      "permanent": false
+    },
+    {
+      "source": "/shop/pilates-university",
+      "destination": "https://go.shopmy.us/p-101325380",
+      "permanent": false
+    },
+    {
+      "source": "/shop/pilates-university-1883",
+      "destination": "https://go.shopmy.us/p-100375292",
+      "permanent": false
+    },
+    {
+      "source": "/shop/pilates-university-code",
+      "destination": "https://go.shopmy.us/p-102186179",
+      "permanent": false
+    },
+    {
+      "source": "/shop/purity-coffee-ease-dark-roast",
+      "destination": "https://go.shopmy.us/p-99662124",
+      "permanent": false
+    },
+    {
+      "source": "/shop/rabbit-air-minusa2-air-purifier",
+      "destination": "https://go.shopmy.us/p-99737178",
+      "permanent": false
+    },
+    {
+      "source": "/shop/radiance-vitamin-c-toner",
+      "destination": "https://go.shopmy.us/p-88179000?s=sl1_stk_cpl",
+      "permanent": false
+    },
+    {
+      "source": "/shop/railey",
+      "destination": "https://go.shopmy.us/p-108476913",
+      "permanent": false
+    },
+    {
+      "source": "/shop/real-self-care-book",
+      "destination": "https://go.shopmy.us/p-93293725",
+      "permanent": false
+    },
+    {
+      "source": "/shop/replacement-hepa-filter",
+      "destination": "https://go.shopmy.us/p-99719675",
+      "permanent": false
+    },
+    {
+      "source": "/shop/roborock-qrevo-robot-vacuum-mop",
+      "destination": "https://go.shopmy.us/p-109672419",
+      "permanent": false
+    },
+    {
+      "source": "/shop/saks-fifth-avenue",
+      "destination": "https://go.shopmy.us/p-101762397",
+      "permanent": false
+    },
+    {
+      "source": "/shop/samsonite-cosmolite-spinner-red",
+      "destination": "https://go.shopmy.us/p-101762738",
+      "permanent": false
+    },
+    {
+      "source": "/shop/serena-lily",
+      "destination": "https://go.shopmy.us/p-101762516",
+      "permanent": false
+    },
+    {
+      "source": "/shop/set-boundaries-find-peace-book",
+      "destination": "https://go.shopmy.us/p-93293843",
+      "permanent": false
+    },
+    {
+      "source": "/shop/seventh-generation-all-purpose-cleaner",
+      "destination": "https://go.shopmy.us/p-107207537",
+      "permanent": false
+    },
+    {
+      "source": "/shop/seventh-generation-dish-soap",
+      "destination": "https://go.shopmy.us/p-107707118",
+      "permanent": false
+    },
+    {
+      "source": "/shop/seventh-generation-dishwasher-detergent-packs",
+      "destination": "https://go.shopmy.us/p-107707573",
+      "permanent": false
+    },
+    {
+      "source": "/shop/seventh-generation-liquid-laundry-detergent",
+      "destination": "https://go.shopmy.us/p-107706310",
+      "permanent": false
+    },
+    {
+      "source": "/shop/sharkninja",
+      "destination": "https://go.shopmy.us/p-108949869",
+      "permanent": false
+    },
+    {
+      "source": "/shop/simplified-2027-weekly-planner",
+      "destination": "https://go.shopmy.us/p-93292782",
+      "permanent": false
+    },
+    {
+      "source": "/shop/skinceuticals-c-e-ferulic",
+      "destination": "https://go.shopmy.us/p-106619024",
+      "permanent": false
+    },
+    {
+      "source": "/shop/sleep-and-glow",
+      "destination": "https://go.shopmy.us/p-108475893",
+      "permanent": false
+    },
+    {
+      "source": "/shop/slip-pure-silk-sleep-mask",
+      "destination": "https://go.shopmy.us/p-99718845",
+      "permanent": false
+    },
+    {
+      "source": "/shop/slip-silk-sleep-mask",
+      "destination": "https://go.shopmy.us/p-106118630",
+      "permanent": false
+    },
+    {
+      "source": "/shop/slow-productivity-book",
+      "destination": "https://go.shopmy.us/p-93293783",
+      "permanent": false
+    },
+    {
+      "source": "/shop/smeg-coffee-grinder",
+      "destination": "https://go.shopmy.us/p-99662072",
+      "permanent": false
+    },
+    {
+      "source": "/shop/soft-slub-essential-muscle-tee",
+      "destination": "https://go.shopmy.us/p-99718559",
+      "permanent": false
+    },
+    {
+      "source": "/shop/solawave",
+      "destination": "https://go.shopmy.us/p-108475179",
+      "permanent": false
+    },
+    {
+      "source": "/shop/spanx",
+      "destination": "https://go.shopmy.us/p-110458736",
+      "permanent": false
+    },
+    {
+      "source": "/shop/staub-round-cocotte-5-5",
+      "destination": "https://go.shopmy.us/p-93291730",
+      "permanent": false
+    },
+    {
+      "source": "/shop/sterling-forever",
+      "destination": "https://go.shopmy.us/p-108475726",
+      "permanent": false
+    },
+    {
+      "source": "/shop/supergoop",
+      "destination": "https://go.shopmy.us/p-110457321",
+      "permanent": false
+    },
+    {
+      "source": "/shop/talbots",
+      "destination": "https://go.shopmy.us/p-101761836",
+      "permanent": false
+    },
+    {
+      "source": "/shop/target",
+      "destination": "https://go.shopmy.us/p-100546021",
+      "permanent": false
+    },
+    {
+      "source": "/shop/tavi-kalea-grip-socks",
+      "destination": "https://go.shopmy.us/p-93292476",
+      "permanent": false
+    },
+    {
+      "source": "/shop/terra-pet-eye-wipes",
+      "destination": "https://go.shopmy.us/p-107205231",
+      "permanent": false
+    },
+    {
+      "source": "/shop/the-company-store",
+      "destination": "https://go.shopmy.us/p-100763670",
+      "permanent": false
+    },
+    {
+      "source": "/shop/the-unscented-company-hand-soap",
+      "destination": "https://go.shopmy.us/p-107707827",
+      "permanent": false
+    },
+    {
+      "source": "/shop/the-unscented-company-laundry-detergent",
+      "destination": "https://go.shopmy.us/p-107165447",
+      "permanent": false
+    },
+    {
+      "source": "/shop/the-unscented-company-patch-dog",
+      "destination": "https://go.shopmy.us/p-107205056",
+      "permanent": false
+    },
+    {
+      "source": "/shop/therabody",
+      "destination": "https://go.shopmy.us/p-106118367",
+      "permanent": false
+    },
+    {
+      "source": "/shop/therabody-theragun-mini",
+      "destination": "https://go.shopmy.us/p-95145649",
+      "permanent": false
+    },
+    {
+      "source": "/shop/time-timer",
+      "destination": "https://go.shopmy.us/p-99719467",
+      "permanent": false
+    },
+    {
+      "source": "/shop/tods-leather-top-handle-bag",
+      "destination": "https://go.shopmy.us/p-101762441",
+      "permanent": false
+    },
+    {
+      "source": "/shop/tooloton-bamboo-vertuo-pod-drawer",
+      "destination": "https://go.shopmy.us/p-99662181",
+      "permanent": false
+    },
+    {
+      "source": "/shop/topjob-dune-wellness-motion-sit",
+      "destination": "https://go.shopmy.us/p-109671512",
+      "permanent": false
+    },
+    {
+      "source": "/shop/true-hepa-air-purifier",
+      "destination": "https://go.shopmy.us/p-82288694",
+      "permanent": false
+    },
+    {
+      "source": "/shop/truffle",
+      "destination": "https://go.shopmy.us/p-101600952",
+      "permanent": false
+    },
+    {
+      "source": "/shop/truffle-clarity-jetset-case",
+      "destination": "https://go.shopmy.us/p-102299639",
+      "permanent": false
+    },
+    {
+      "source": "/shop/truffle-code",
+      "destination": "https://go.shopmy.us/p-102186257",
+      "permanent": false
+    },
+    {
+      "source": "/shop/tumi-brief-backpack",
+      "destination": "https://go.shopmy.us/p-100904178",
+      "permanent": false
+    },
+    {
+      "source": "/shop/ulta",
+      "destination": "https://go.shopmy.us/p-101762635",
+      "permanent": false
+    },
+    {
+      "source": "/shop/unscented-company-all-purpose-cleaner",
+      "destination": "https://go.shopmy.us/p-107165246",
+      "permanent": false
+    },
+    {
+      "source": "/shop/upf-50-long-sleeve-hooded",
+      "destination": "https://go.shopmy.us/p-82284210",
+      "permanent": false
+    },
+    {
+      "source": "/shop/upf-sun-surf-shirt",
+      "destination": "https://go.shopmy.us/p-99718439",
+      "permanent": false
+    },
+    {
+      "source": "/shop/vaefae-adjustable-bamboo-drawer-dividers",
+      "destination": "https://go.shopmy.us/p-99719834",
+      "permanent": false
+    },
+    {
+      "source": "/shop/vanicream-facial-moisturizer-spf-30",
+      "destination": "https://go.shopmy.us/p-84893729",
+      "permanent": false
+    },
+    {
+      "source": "/shop/veronica-beard",
+      "destination": "https://go.shopmy.us/p-102196077",
+      "permanent": false
+    },
+    {
+      "source": "/shop/vetted-dermlab",
+      "destination": "https://go.shopmy.us/p-108475976",
+      "permanent": false
+    },
+    {
+      "source": "/shop/washable-silk-camisole",
+      "destination": "https://go.shopmy.us/p-82288097",
+      "permanent": false
+    },
+    {
+      "source": "/shop/wayfair",
+      "destination": "https://go.shopmy.us/p-108949432",
+      "permanent": false
+    },
+    {
+      "source": "/shop/wayfair-2",
+      "destination": "https://go.shopmy.us/p-108949690",
+      "permanent": false
+    },
+    {
+      "source": "/shop/white-house-black-market",
+      "destination": "https://go.shopmy.us/p-100763219",
+      "permanent": false
+    },
+    {
+      "source": "/shop/white-house-black-market-elle",
+      "destination": "https://go.shopmy.us/p-82172878",
+      "permanent": false
+    },
+    {
+      "source": "/shop/white-house-black-market-one",
+      "destination": "https://go.shopmy.us/p-99735149",
+      "permanent": false
+    },
+    {
+      "source": "/shop/white-house-black-market-ponte",
+      "destination": "https://go.shopmy.us/p-82171213?s=sl1_pl1_cpl",
+      "permanent": false
+    },
+    {
+      "source": "/shop/white-house-black-market-satin",
+      "destination": "https://go.shopmy.us/p-82172616",
+      "permanent": false
+    },
+    {
+      "source": "/shop/wifi-thermo-hygrometer",
+      "destination": "https://go.shopmy.us/p-82389820",
+      "permanent": false
+    },
+    {
+      "source": "/shop/yamazaki-home-tosca-ceramic-coffee",
+      "destination": "https://go.shopmy.us/p-99662168",
+      "permanent": false
     }
   ]
 }
