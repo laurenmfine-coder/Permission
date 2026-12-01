@@ -16,6 +16,51 @@
   ],
   "redirects": [
     {
+      "source": "/shop/bennett-swivel-barrel-chair",
+      "destination": "https://go.shopmy.us/p-114342035",
+      "permanent": false
+    },
+    {
+      "source": "/shop/dillon-leather-swivel-recliner",
+      "destination": "https://go.shopmy.us/p-114342282",
+      "permanent": false
+    },
+    {
+      "source": "/shop/novi-leather-chaise",
+      "destination": "https://go.shopmy.us/p-114342583",
+      "permanent": false
+    },
+    {
+      "source": "/shop/bowry-modular-sectional",
+      "destination": "https://go.shopmy.us/p-114342865",
+      "permanent": false
+    },
+    {
+      "source": "/shop/melrose-teak-patio-set",
+      "destination": "https://go.shopmy.us/p-114343313",
+      "permanent": false
+    },
+    {
+      "source": "/shop/louise-acacia-patio-set",
+      "destination": "https://go.shopmy.us/p-114343610",
+      "permanent": false
+    },
+    {
+      "source": "/shop/lifesmart-ls350dx-hot-tub",
+      "destination": "https://go.shopmy.us/p-114339044",
+      "permanent": false
+    },
+    {
+      "source": "/shop/aquarest-ar600-hot-tub",
+      "destination": "https://go.shopmy.us/p-114339387",
+      "permanent": false
+    },
+    {
+      "source": "/shop/erommy-2-person-sauna",
+      "destination": "https://go.shopmy.us/p-114339865",
+      "permanent": false
+    },
+    {
       "source": "/shop/crosley-cruiser-plus",
       "destination": "https://go.shopmy.us/p-114334195",
       "permanent": false
