@@ -55,3 +55,10 @@
 /* Small hero action row (About) */
 .lf-hero-actions { display:flex; gap:22px; align-items:center; justify-content:flex-start; flex-wrap:wrap; margin-top:30px; }
 .lf-text-link { font-size:.8rem; color:#1A1A1A; text-decoration:underline; text-underline-offset:4px; }
+
+/* One-line client quote beside a booking button */
+.lf-cta-quote { margin:18px 0 0; max-width:460px; font-family:'Playfair Display',serif; font-style:italic; font-size:1rem; line-height:1.55; color:#1A1A1A; }
+.lf-cta-quote span { display:block; margin-top:6px; font-family:'DM Sans',sans-serif; font-style:normal; font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; color:#8C8580; }
+.lf-cta-quote .lf-stars { color:#B8975A; letter-spacing:.1em; font-style:normal; margin-right:6px; }
+.lf-cta-quote.on-dark { color:rgba(255,255,255,.92); margin:22px auto 0; text-align:center; }
+.lf-cta-quote.on-dark span { color:rgba(255,255,255,.6); }
