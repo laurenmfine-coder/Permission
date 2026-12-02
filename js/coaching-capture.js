@@ -61,7 +61,7 @@
         return r.blob();
       }).then(function (blob) {
         saveBlob(blob);
-        store(DONE_KEY);
+        store(DONE_KEY); store('lf_kit_done');
         ga('generate_lead', { source: source, page: location.pathname });
         ga('mailing_list_signup', { source: source });
         form.style.display = 'none';
@@ -88,7 +88,7 @@
   }
   function initBar() {
     if (!window.matchMedia('(max-width: 760px)').matches) return;
-    if (daysSince(DONE_KEY) < 3650 || daysSince(BAR_KEY) < BAR_DAYS) return;
+    if (daysSince(DONE_KEY) < 3650 || daysSince('lf_kit_done') < 3650 || daysSince(BAR_KEY) < BAR_DAYS) return;
     var hero = document.querySelector('.coaching-hero');
     var forms = document.querySelectorAll('[data-scripts-box]');
     if (!hero || !forms.length) return;
