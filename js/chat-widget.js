@@ -20,7 +20,7 @@
 
   // Pages with a bar pinned to the bottom of the phone screen need the
   // bubble lifted above it.
-  var hasMobileBar = path === '/' || /^\/(index|deals)(\.html)?$/.test(path);
+  var hasMobileBar = path === '/' || /^\/(index|deals|coaching)(\.html)?$/.test(path);
 
   // The welcome-message preview is drawn in a fixed iframe about 360x384px,
   // much larger than the visible bubble. Its transparent area swallowed clicks
