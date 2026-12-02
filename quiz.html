@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Which Coaching Path Fits You? | Lauren Fine, MD</title>
-<meta name="description" content="A two-minute quiz to find out whether the Clarity Sprint, Change Navigation, or Full Transformation package fits where you are right now.">
+<meta name="description" content="A two-minute quiz to find out whether First Step, Clarity Sprint, Change Navigation, or Full Transformation fits where you are right now.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://laurenfine.com/quiz">
 
@@ -169,7 +169,7 @@
 <div class="quiz-wrap">
   <p class="quiz-eyebrow">Two minutes</p>
   <h1 class="quiz-title">Which coaching path fits where you are?</h1>
-  <p class="quiz-sub">Three quick questions. No wrong answers, just a clearer read on whether you need a focused sprint, sustained support, or a full redesign of what's next.</p>
+  <p class="quiz-sub">Three quick questions. No wrong answers, just a clearer read on whether you need a quick first step, a focused sprint, sustained support, or a full redesign of what's next.</p>
 
   <div class="quiz-progress" id="quizProgress">
     <span class="s0 done"></span><span class="s1"></span><span class="s2"></span>
@@ -213,11 +213,12 @@
     </div>
 
     <div class="result-gate" id="resultGate">
-      <p class="result-gate-label">Your result is above. Nothing is locked. If you'd like occasional notes from Permission to Change, leave your details.</p>
+      <p class="result-gate-label">Your result is above. Nothing is locked. Want my free Say No Scripts, 12 word-for-word ways to turn something down? Leave your details and I'll send them, along with The Sunday Letter on Sunday mornings. Unsubscribe anytime.</p>
       <input type="text" id="quiz-name" placeholder="First name">
       <input type="email" id="quiz-email" placeholder="Email address">
-      <button class="result-submit" id="quiz-submit">Send me occasional notes</button>
-      <p class="result-gate-done" id="resultGateDone">You're on the list. Nothing else to do. Your result is above.</p>
+      <button class="result-submit" id="quiz-submit">Send me the scripts</button>
+      <p class="result-gate-error" id="quizError" role="alert" style="display:none;margin-top:10px;font-size:0.9rem;color:#7A2E24;"></p>
+      <p class="result-gate-done" id="resultGateDone">Your scripts are downloading. The Sunday Letter arrives Sunday morning. Your result is above.</p>
     </div>
 
     <button class="quiz-restart" onclick="window.__quizRestart()">Start over</button>
@@ -236,6 +237,11 @@
   var current = 0;
 
   var RESULTS = {
+    step: {
+      title: 'First Step',
+      body: 'Two 55-minute sessions over 2 to 3 weeks (or four 25-minute sessions). For one fresh decision where you mostly need a clear head and someone to think it through with. A good way to try coaching without a bigger commitment.',
+      href: 'coaching.html#services'
+    },
     sprint: {
       title: 'Clarity Sprint',
       body: 'Four sessions over 4 to 6 weeks, built for a focused, near-term decision. You don\u2019t need a redesign of your whole life, you need clear space to think and one solid next move.',
@@ -258,6 +264,8 @@
     answers.forEach(function(a){ counts[a] = (counts[a]||0) + 1; });
     var best = 'nav', max = -1;
     Object.keys(counts).forEach(function(k){ if (counts[k] > max) { max = counts[k]; best = k; } });
+    // Every answer pointing at a quick, fresh decision: start with First Step.
+    if (counts.sprint === 3) return 'step';
     return best;
   }
 
@@ -328,34 +336,36 @@
       '; utm_medium=' + (params.get('utm_medium') || '') +
       '; utm_campaign=' + (params.get('utm_campaign') || '') +
       '; referrer=' + (document.referrer || '');
-    var formBody = 'firstName=' + encodeURIComponent(name) +
-      '&email=' + encodeURIComponent(email) +
-      '&source=' + encodeURIComponent('QuizPage') +
-      '&userGroup=' + encodeURIComponent('CoachingLead') +
-      '&leadStage=' + encodeURIComponent('quiz_result_' + window.__quizResultKey) +
-      '&notes=' + encodeURIComponent(notes);
-
-    fetch('/api/subscribe', {
+    var errBox = document.getElementById('quizError');
+    errBox.style.display = 'none';
+    fetch('/api/download', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: formBody
-    }).then(function(r){ return r.ok; })
-      .then(function(ok){
-        if (ok && typeof gtag === 'function') gtag('event', 'lead_capture', { source: 'quiz', result: window.__quizResultKey });
-        document.getElementById('quiz-name').style.display = 'none';
-        document.getElementById('quiz-email').style.display = 'none';
-        document.getElementById('quiz-submit').style.display = 'none';
-        document.getElementById('resultGateDone').classList.add('show');
-      })
-      .catch(function(){
-        document.getElementById('quiz-name').style.display = 'none';
-        document.getElementById('quiz-email').style.display = 'none';
-        document.getElementById('quiz-submit').style.display = 'none';
-        document.getElementById('resultGateDone').classList.add('show');
-      })
-      .finally(function(){
-        btn.disabled = false; btn.textContent = 'Send me occasional notes';
-      });
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ firstName: name, email: email, worksheet: 'Say No Scripts', source: 'quiz-page', notes: 'quiz_result_' + window.__quizResultKey + '; ' + notes })
+    }).then(function(r){
+      if (!r.ok) {
+        return r.json().catch(function(){ return {}; }).then(function(b){
+          throw new Error(b.error || 'Something went wrong. Please try again, or email reasondxcoaching@gmail.com.');
+        });
+      }
+      return r.blob();
+    }).then(function(blob){
+      var u = URL.createObjectURL(blob), a = document.createElement('a');
+      a.href = u; a.download = 'say-no-scripts.pdf'; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function(){ URL.revokeObjectURL(u); }, 4000);
+      if (typeof gtag === 'function') {
+        gtag('event', 'generate_lead', { source: 'quiz-page', result: window.__quizResultKey });
+        gtag('event', 'mailing_list_signup', { source: 'quiz-page' });
+      }
+      document.getElementById('quiz-name').style.display = 'none';
+      document.getElementById('quiz-email').style.display = 'none';
+      btn.style.display = 'none';
+      document.getElementById('resultGateDone').classList.add('show');
+    }).catch(function(err){
+      errBox.textContent = err.message; errBox.style.display = 'block';
+    }).finally(function(){
+      btn.disabled = false; btn.textContent = 'Send me the scripts';
+    });
   });
 })();
 </script>
