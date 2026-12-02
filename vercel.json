@@ -86,6 +86,11 @@
       "permanent": false
     },
     {
+      "source": "/la-ligne-black-friday",
+      "destination": "/la-ligne-discount-code",
+      "permanent": true
+    },
+    {
       "source": "/room",
       "destination": "https://www.facebook.com/groups/permissiontochange",
       "permanent": false
@@ -849,6 +854,26 @@
     {
       "source": "/shop/kicking-horse-coffee-smart-ass",
       "destination": "https://go.shopmy.us/p-99662136",
+      "permanent": false
+    },
+    {
+      "source": "/shop/la-ligne-marina-sweater",
+      "destination": "https://go.shopmy.us/p-114862236",
+      "permanent": false
+    },
+    {
+      "source": "/shop/la-ligne-lean-lines-cardigan",
+      "destination": "https://go.shopmy.us/p-114862268",
+      "permanent": false
+    },
+    {
+      "source": "/shop/la-ligne-long-sleeve-breton-tee",
+      "destination": "https://go.shopmy.us/p-114862307",
+      "permanent": false
+    },
+    {
+      "source": "/shop/la-ligne-colby-crepe-pants",
+      "destination": "https://go.shopmy.us/p-114862291",
       "permanent": false
     },
     {
