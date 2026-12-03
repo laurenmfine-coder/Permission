@@ -927,6 +927,11 @@
       "permanent": false
     },
     {
+      "source": "/shop/pottery-barn-flameless-pillar",
+      "destination": "https://go.shopmy.us/p-115324461",
+      "permanent": false
+    },
+    {
       "source": "/shop/pottery-barn-flameless-taper",
       "destination": "https://go.shopmy.us/p-101762316",
       "permanent": false
