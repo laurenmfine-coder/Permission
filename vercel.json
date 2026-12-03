@@ -927,6 +927,21 @@
       "permanent": false
     },
     {
+      "source": "/shop/pottery-barn-flameless-taper",
+      "destination": "https://www.potterybarn.com/products/luminara-taper-candle/",
+      "permanent": false
+    },
+    {
+      "source": "/shop/crate-barrel-flameless-pillar",
+      "destination": "https://www.crateandbarrel.com/warm-white-flicker-flameless-4x5-wax-pillar-candle/s446992",
+      "permanent": false
+    },
+    {
+      "source": "/shop/target-flameless-pillars",
+      "destination": "https://www.target.com/p/-/A-80880789",
+      "permanent": false
+    },
+    {
       "source": "/shop/luminara",
       "destination": "https://go.shopmy.us/p-97407805",
       "permanent": false
