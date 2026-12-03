@@ -16,6 +16,126 @@
   ],
   "redirects": [
     {
+      "source": "/dust-mite-allergy",
+      "destination": "/recommendations",
+      "permanent": true
+    },
+    {
+      "source": "/dust-mite-allergy.html",
+      "destination": "/recommendations",
+      "permanent": true
+    },
+    {
+      "source": "/allergy-proof-bedroom",
+      "destination": "/recommendations",
+      "permanent": true
+    },
+    {
+      "source": "/allergy-proof-bedroom.html",
+      "destination": "/recommendations",
+      "permanent": true
+    },
+    {
+      "source": "/allergy-friendly-guest-room",
+      "destination": "/recommendations",
+      "permanent": true
+    },
+    {
+      "source": "/allergy-friendly-guest-room.html",
+      "destination": "/recommendations",
+      "permanent": true
+    },
+    {
+      "source": "/allergy-home",
+      "destination": "/recommendations",
+      "permanent": true
+    },
+    {
+      "source": "/allergy-home.html",
+      "destination": "/recommendations",
+      "permanent": true
+    },
+    {
+      "source": "/holiday-allergies",
+      "destination": "/recommendations",
+      "permanent": true
+    },
+    {
+      "source": "/holiday-allergies.html",
+      "destination": "/recommendations",
+      "permanent": true
+    },
+    {
+      "source": "/real-vs-artificial-christmas-tree-allergies",
+      "destination": "/recommendations",
+      "permanent": true
+    },
+    {
+      "source": "/real-vs-artificial-christmas-tree-allergies.html",
+      "destination": "/recommendations",
+      "permanent": true
+    },
+    {
+      "source": "/florida-allergy-season",
+      "destination": "/recommendations",
+      "permanent": true
+    },
+    {
+      "source": "/florida-allergy-season.html",
+      "destination": "/recommendations",
+      "permanent": true
+    },
+    {
+      "source": "/cleaning-products-for-asthma",
+      "destination": "/fragrance-free-cleaning-products",
+      "permanent": true
+    },
+    {
+      "source": "/cleaning-products-for-asthma.html",
+      "destination": "/fragrance-free-cleaning-products",
+      "permanent": true
+    },
+    {
+      "source": "/hypoallergenic-dogs",
+      "destination": "/doodle-essentials",
+      "permanent": true
+    },
+    {
+      "source": "/hypoallergenic-dogs.html",
+      "destination": "/doodle-essentials",
+      "permanent": true
+    },
+    {
+      "source": "/are-goldendoodles-hypoallergenic",
+      "destination": "/doodle-essentials",
+      "permanent": true
+    },
+    {
+      "source": "/are-goldendoodles-hypoallergenic.html",
+      "destination": "/doodle-essentials",
+      "permanent": true
+    },
+    {
+      "source": "/hypoallergenic-earrings-nickel-allergy",
+      "destination": "/recommendations",
+      "permanent": true
+    },
+    {
+      "source": "/hypoallergenic-earrings-nickel-allergy.html",
+      "destination": "/recommendations",
+      "permanent": true
+    },
+    {
+      "source": "/sunday-letter-08-what-are-you-about-to-unpack-this-year",
+      "destination": "/sunday-letter",
+      "permanent": true
+    },
+    {
+      "source": "/sunday-letter-08-what-are-you-about-to-unpack-this-year.html",
+      "destination": "/sunday-letter",
+      "permanent": true
+    },
+    {
       "source": "/shop/bennett-swivel-barrel-chair",
       "destination": "https://go.shopmy.us/p-114342035",
       "permanent": false
