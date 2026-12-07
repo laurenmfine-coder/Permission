@@ -57,22 +57,22 @@
     },
     {
       "source": "/holiday-allergies",
-      "destination": "/recommendations",
+      "destination": "/holiday-mental-load-checklist",
       "permanent": true
     },
     {
       "source": "/holiday-allergies.html",
-      "destination": "/recommendations",
+      "destination": "/holiday-mental-load-checklist",
       "permanent": true
     },
     {
       "source": "/real-vs-artificial-christmas-tree-allergies",
-      "destination": "/recommendations",
+      "destination": "/holiday-mental-load-checklist",
       "permanent": true
     },
     {
       "source": "/real-vs-artificial-christmas-tree-allergies.html",
-      "destination": "/recommendations",
+      "destination": "/holiday-mental-load-checklist",
       "permanent": true
     },
     {
