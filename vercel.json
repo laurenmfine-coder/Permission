@@ -1630,6 +1630,136 @@
       "source": "/shop/hynote",
       "destination": "https://hynote.ai/?via=YJH74RF89C",
       "permanent": false
+    },
+    {
+      "source": "/shop/camp-snap-2",
+      "destination": "https://go.shopmy.us/p-117952710",
+      "permanent": false
+    },
+    {
+      "source": "/shop/camp-snap-110d",
+      "destination": "https://go.shopmy.us/p-117952966",
+      "permanent": false
+    },
+    {
+      "source": "/shop/camp-snap-cs-8-mini",
+      "destination": "https://go.shopmy.us/p-117953110",
+      "permanent": false
+    },
+    {
+      "source": "/shop/camp-snap-cs-8-micro",
+      "destination": "https://go.shopmy.us/p-117953287",
+      "permanent": false
+    },
+    {
+      "source": "/shop/camp-snap-underwater-bundle",
+      "destination": "https://go.shopmy.us/p-117953492",
+      "permanent": false
+    },
+    {
+      "source": "/shop/camp-snap-adventure-bundle",
+      "destination": "https://go.shopmy.us/p-117953692",
+      "permanent": false
+    },
+    {
+      "source": "/shop/camp-snap-camera-bag",
+      "destination": "https://go.shopmy.us/p-117953889",
+      "permanent": false
+    },
+    {
+      "source": "/shop/camp-snap-waterproof-case",
+      "destination": "https://go.shopmy.us/p-117954020",
+      "permanent": false
+    },
+    {
+      "source": "/shop/camp-snap-wrist-strap",
+      "destination": "https://go.shopmy.us/p-117954190",
+      "permanent": false
+    },
+    {
+      "source": "/shop/eberjey-gisele-long-pj-set",
+      "destination": "https://go.shopmy.us/p-117954371",
+      "permanent": false
+    },
+    {
+      "source": "/shop/eberjey-gisele-printed-long-pj-set",
+      "destination": "https://go.shopmy.us/p-117954572",
+      "permanent": false
+    },
+    {
+      "source": "/shop/eberjey-gisele-relaxed-short-pj",
+      "destination": "https://go.shopmy.us/p-117955981",
+      "permanent": false
+    },
+    {
+      "source": "/shop/eberjey-henry-mens-pj-set",
+      "destination": "https://go.shopmy.us/p-117954808",
+      "permanent": false
+    },
+    {
+      "source": "/shop/eberjey-kids-pj-set",
+      "destination": "https://go.shopmy.us/p-117955004",
+      "permanent": false
+    },
+    {
+      "source": "/shop/eberjey-pet-pj",
+      "destination": "https://go.shopmy.us/p-117955249",
+      "permanent": false
+    },
+    {
+      "source": "/shop/eberjey-inez-silk-pj-set",
+      "destination": "https://go.shopmy.us/p-117955445",
+      "permanent": false
+    },
+    {
+      "source": "/shop/eberjey-cozy-time-robe",
+      "destination": "https://go.shopmy.us/p-117955654",
+      "permanent": false
+    },
+    {
+      "source": "/shop/eberjey-sherpa-slipper",
+      "destination": "https://go.shopmy.us/p-117955805",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-almost-lipstick-black-honey",
+      "destination": "https://go.shopmy.us/p-117956247",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-dramatically-different-lotion",
+      "destination": "https://go.shopmy.us/p-117956505",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-chubby-stick-lip",
+      "destination": "https://go.shopmy.us/p-117956675",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-high-impact-high-fi-mascara",
+      "destination": "https://go.shopmy.us/p-117956852",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-quickliner",
+      "destination": "https://go.shopmy.us/p-117957074",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-chubby-stick-shadow",
+      "destination": "https://go.shopmy.us/p-117957291",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-moisture-surge-glow-cleanser",
+      "destination": "https://go.shopmy.us/p-117957469",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clinique-for-men-moisturizing-lotion",
+      "destination": "https://go.shopmy.us/p-117957645",
+      "permanent": false
     }
   ]
 }
