@@ -1760,6 +1760,66 @@
       "source": "/shop/clinique-for-men-moisturizing-lotion",
       "destination": "https://go.shopmy.us/p-117957645",
       "permanent": false
+    },
+    {
+      "source": "/shop/westin-feather-down-pillow",
+      "destination": "https://go.shopmy.us/p-118041725",
+      "permanent": false
+    },
+    {
+      "source": "/shop/marriott-feather-down-pillow",
+      "destination": "https://go.shopmy.us/p-118041997",
+      "permanent": false
+    },
+    {
+      "source": "/shop/ritz-carlton-feather-down-pillow",
+      "destination": "https://go.shopmy.us/p-118042319",
+      "permanent": false
+    },
+    {
+      "source": "/shop/westin-heavenly-bed-mattress",
+      "destination": "https://go.shopmy.us/p-118042955",
+      "permanent": false
+    },
+    {
+      "source": "/shop/ritz-carlton-mattress",
+      "destination": "https://go.shopmy.us/p-118043247",
+      "permanent": false
+    },
+    {
+      "source": "/shop/marriott-signature-bedding-set",
+      "destination": "https://go.shopmy.us/p-118043560",
+      "permanent": false
+    },
+    {
+      "source": "/shop/westin-hotel-bed-bedding-set",
+      "destination": "https://go.shopmy.us/p-118044025",
+      "permanent": false
+    },
+    {
+      "source": "/shop/westin-down-duvet",
+      "destination": "https://go.shopmy.us/p-118044248",
+      "permanent": false
+    },
+    {
+      "source": "/shop/brooklinen-down-pillow",
+      "destination": "https://go.shopmy.us/p-118044814",
+      "permanent": false
+    },
+    {
+      "source": "/shop/brooklinen-down-alternative-pillow",
+      "destination": "https://go.shopmy.us/p-118045059",
+      "permanent": false
+    },
+    {
+      "source": "/shop/brooklinen-percale-sham-set",
+      "destination": "https://go.shopmy.us/p-118045256",
+      "permanent": false
+    },
+    {
+      "source": "/shop/brooklinen-pillow-protector",
+      "destination": "https://go.shopmy.us/p-118045446",
+      "permanent": false
     }
   ]
 }
