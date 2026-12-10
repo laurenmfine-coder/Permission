@@ -1820,6 +1820,226 @@
       "source": "/shop/brooklinen-pillow-protector",
       "destination": "https://go.shopmy.us/p-118045446",
       "permanent": false
+    },
+    {
+      "source": "/shop/brooklinen-classic-percale-sheet-set",
+      "destination": "https://go.shopmy.us/p-118261442",
+      "permanent": false
+    },
+    {
+      "source": "/shop/brooklinen-down-comforter",
+      "destination": "https://go.shopmy.us/p-118261657",
+      "permanent": false
+    },
+    {
+      "source": "/shop/brooklinen-luxe-sateen-sheet-set",
+      "destination": "https://go.shopmy.us/p-118261208",
+      "permanent": false
+    },
+    {
+      "source": "/shop/brooklinen-mulberry-silk-pillowcase",
+      "destination": "https://go.shopmy.us/p-118262393",
+      "permanent": false
+    },
+    {
+      "source": "/shop/brooklinen-super-plush-bath-sheets",
+      "destination": "https://go.shopmy.us/p-118262148",
+      "permanent": false
+    },
+    {
+      "source": "/shop/brooklinen-super-plush-robe",
+      "destination": "https://go.shopmy.us/p-118261887",
+      "permanent": false
+    },
+    {
+      "source": "/shop/coyuchi-selene-silk-pillowcase",
+      "destination": "https://go.shopmy.us/p-118265445",
+      "permanent": false
+    },
+    {
+      "source": "/shop/cozy-earth-bamboo-hoodie-jogger-set",
+      "destination": "https://go.shopmy.us/p-118260159",
+      "permanent": false
+    },
+    {
+      "source": "/shop/cozy-earth-farmhouse-pajama-set",
+      "destination": "https://go.shopmy.us/p-118260358",
+      "permanent": false
+    },
+    {
+      "source": "/shop/cozy-earth-silk-pillowcase",
+      "destination": "https://go.shopmy.us/p-118260560",
+      "permanent": false
+    },
+    {
+      "source": "/shop/eberjey-cashmere-crew",
+      "destination": "https://go.shopmy.us/p-118264855",
+      "permanent": false
+    },
+    {
+      "source": "/shop/eberjey-cashmere-jogger",
+      "destination": "https://go.shopmy.us/p-118265183",
+      "permanent": false
+    },
+    {
+      "source": "/shop/eberjey-cozy-time-pant",
+      "destination": "https://go.shopmy.us/p-118264320",
+      "permanent": false
+    },
+    {
+      "source": "/shop/eberjey-cozy-time-pullover",
+      "destination": "https://go.shopmy.us/p-118264591",
+      "permanent": false
+    },
+    {
+      "source": "/shop/hill-house-ellie-nap-dress",
+      "destination": "https://go.shopmy.us/p-118259686",
+      "permanent": false
+    },
+    {
+      "source": "/shop/hill-house-trina-pajama-set",
+      "destination": "https://go.shopmy.us/p-118259890",
+      "permanent": false
+    },
+    {
+      "source": "/shop/ilia-complexion-color-set",
+      "destination": "https://go.shopmy.us/p-118258829",
+      "permanent": false
+    },
+    {
+      "source": "/shop/ilia-hero-set",
+      "destination": "https://go.shopmy.us/p-118258620",
+      "permanent": false
+    },
+    {
+      "source": "/shop/jenni-kayne-cocoon-cardigan",
+      "destination": "https://go.shopmy.us/p-118262640",
+      "permanent": false
+    },
+    {
+      "source": "/shop/jenni-kayne-fisherman-hoodie",
+      "destination": "https://go.shopmy.us/p-118262869",
+      "permanent": false
+    },
+    {
+      "source": "/shop/jenni-kayne-flynn-crewneck",
+      "destination": "https://go.shopmy.us/p-118263127",
+      "permanent": false
+    },
+    {
+      "source": "/shop/kosas-collectors-set",
+      "destination": "https://go.shopmy.us/p-118259029",
+      "permanent": false
+    },
+    {
+      "source": "/shop/kosas-revealer-dream-team",
+      "destination": "https://go.shopmy.us/p-118259268",
+      "permanent": false
+    },
+    {
+      "source": "/shop/merit-bestsellers-set",
+      "destination": "https://go.shopmy.us/p-118256137",
+      "permanent": false
+    },
+    {
+      "source": "/shop/merit-bronze-balm",
+      "destination": "https://go.shopmy.us/p-118256509",
+      "permanent": false
+    },
+    {
+      "source": "/shop/merit-complexion-set",
+      "destination": "https://go.shopmy.us/p-118255739",
+      "permanent": false
+    },
+    {
+      "source": "/shop/merit-day-glow",
+      "destination": "https://go.shopmy.us/p-118256935",
+      "permanent": false
+    },
+    {
+      "source": "/shop/merit-five-minute-morning",
+      "destination": "https://go.shopmy.us/p-118255947",
+      "permanent": false
+    },
+    {
+      "source": "/shop/merit-full-collection",
+      "destination": "https://go.shopmy.us/p-118255288",
+      "permanent": false
+    },
+    {
+      "source": "/shop/merit-glow-set",
+      "destination": "https://go.shopmy.us/p-118256335",
+      "permanent": false
+    },
+    {
+      "source": "/shop/merit-signature-lip",
+      "destination": "https://go.shopmy.us/p-118256717",
+      "permanent": false
+    },
+    {
+      "source": "/shop/naadam-cashmere-hoodie",
+      "destination": "https://go.shopmy.us/p-118263375",
+      "permanent": false
+    },
+    {
+      "source": "/shop/naadam-cashmere-jogger",
+      "destination": "https://go.shopmy.us/p-118263618",
+      "permanent": false
+    },
+    {
+      "source": "/shop/naadam-cashmere-polo",
+      "destination": "https://go.shopmy.us/p-118263850",
+      "permanent": false
+    },
+    {
+      "source": "/shop/naadam-ultra-luxe-cardigan",
+      "destination": "https://go.shopmy.us/p-118264052",
+      "permanent": false
+    },
+    {
+      "source": "/shop/saie-bestsellers-bundle",
+      "destination": "https://go.shopmy.us/p-118259462",
+      "permanent": false
+    },
+    {
+      "source": "/shop/slip-queen-pillowcase-duo",
+      "destination": "https://go.shopmy.us/p-118260775",
+      "permanent": false
+    },
+    {
+      "source": "/shop/slip-skims-gift-set",
+      "destination": "https://go.shopmy.us/p-118260949",
+      "permanent": false
+    },
+    {
+      "source": "/shop/westman-baby-cheeks-blush",
+      "destination": "https://go.shopmy.us/p-118257941",
+      "permanent": false
+    },
+    {
+      "source": "/shop/westman-cashmere-lounge-pant",
+      "destination": "https://go.shopmy.us/p-118258401",
+      "permanent": false
+    },
+    {
+      "source": "/shop/westman-cashmere-zip-up",
+      "destination": "https://go.shopmy.us/p-118258199",
+      "permanent": false
+    },
+    {
+      "source": "/shop/westman-essentials-edit",
+      "destination": "https://go.shopmy.us/p-118257143",
+      "permanent": false
+    },
+    {
+      "source": "/shop/westman-vital-skin-foundation-stick",
+      "destination": "https://go.shopmy.us/p-118257689",
+      "permanent": false
+    },
+    {
+      "source": "/shop/westman-vital-system",
+      "destination": "https://go.shopmy.us/p-118257426",
+      "permanent": false
     }
   ]
 }
