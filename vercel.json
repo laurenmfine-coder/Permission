@@ -2065,6 +2065,76 @@
       "source": "/shop/westman-vital-system",
       "destination": "https://go.shopmy.us/p-118257426",
       "permanent": false
+    },
+    {
+      "source": "/shop/clinique-egift-card",
+      "destination": "https://go.shopmy.us/p-118384967",
+      "permanent": false
+    },
+    {
+      "source": "/shop/merit-digital-gift-card",
+      "destination": "https://go.shopmy.us/p-118385080",
+      "permanent": false
+    },
+    {
+      "source": "/shop/eberjey-digital-gift-card",
+      "destination": "https://go.shopmy.us/p-118385236",
+      "permanent": false
+    },
+    {
+      "source": "/shop/brooklinen-e-gift-card",
+      "destination": "https://go.shopmy.us/p-118385328",
+      "permanent": false
+    },
+    {
+      "source": "/shop/naadam-digital-gift-card",
+      "destination": "https://go.shopmy.us/p-118385505",
+      "permanent": false
+    },
+    {
+      "source": "/shop/jenni-kayne-gift-card",
+      "destination": "https://go.shopmy.us/p-118385621",
+      "permanent": false
+    },
+    {
+      "source": "/shop/slip-egift-card",
+      "destination": "https://go.shopmy.us/p-118385733",
+      "permanent": false
+    },
+    {
+      "source": "/shop/hill-house-digital-gift-card",
+      "destination": "https://go.shopmy.us/p-118385821",
+      "permanent": false
+    },
+    {
+      "source": "/shop/westman-e-gift-card",
+      "destination": "https://go.shopmy.us/p-118385973",
+      "permanent": false
+    },
+    {
+      "source": "/shop/kosas-gift-card",
+      "destination": "https://go.shopmy.us/p-118386061",
+      "permanent": false
+    },
+    {
+      "source": "/shop/boll-branch-gift-card",
+      "destination": "https://go.shopmy.us/p-118386161",
+      "permanent": false
+    },
+    {
+      "source": "/shop/thrive-egift-card",
+      "destination": "https://go.shopmy.us/p-118386264",
+      "permanent": false
+    },
+    {
+      "source": "/shop/cozy-earth-digital-gift-card",
+      "destination": "https://go.shopmy.us/p-118386370",
+      "permanent": false
+    },
+    {
+      "source": "/shop/camp-snap-digital-gift-card",
+      "destination": "https://go.shopmy.us/p-118386462",
+      "permanent": false
     }
   ]
 }
