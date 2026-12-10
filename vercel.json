@@ -1997,6 +1997,31 @@
       "permanent": false
     },
     {
+      "source": "/shop/quince-cashmere-crewneck",
+      "destination": "https://go.shopmy.us/p-118271620",
+      "permanent": false
+    },
+    {
+      "source": "/shop/quince-cashmere-trench-coat",
+      "destination": "https://go.shopmy.us/p-118272144",
+      "permanent": false
+    },
+    {
+      "source": "/shop/quince-cashmere-zip-hoodie",
+      "destination": "https://go.shopmy.us/p-118271890",
+      "permanent": false
+    },
+    {
+      "source": "/shop/quince-silk-pillowcase",
+      "destination": "https://go.shopmy.us/p-118272353",
+      "permanent": false
+    },
+    {
+      "source": "/shop/quince-silk-sheet-set",
+      "destination": "https://go.shopmy.us/p-118272587",
+      "permanent": false
+    },
+    {
       "source": "/shop/saie-bestsellers-bundle",
       "destination": "https://go.shopmy.us/p-118259462",
       "permanent": false
