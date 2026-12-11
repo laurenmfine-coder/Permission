@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="/js/attribution.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Make Room: The Ikigai Reset | Your Two-Week Page | Lauren Fine</title>
+<meta name="description" content="Your two-week page for the Ikigai Reset: keep your board, track your days, keep reflecting, make your magazine cover, and send Lauren a check-in.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://laurenfine.com/ikigai-reset">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://laurenfine.com/ikigai-reset">
+<meta property="og:title" content="Make Room: The Ikigai Reset">
+<meta property="og:description" content="One small thing, one at a time. Your two-week page.">
+<meta property="og:image" content="https://laurenfine.com/headshot.jpg">
+<meta property="og:site_name" content="Lauren Fine, MD">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream:#FFFFFF; --cream-dark:#EDE9E4; --black:#1A1A1A;
+    --warm-dark:#182D4E; --terracotta:#23406E; --terracotta-dark:#182D4E;
+    --gold:#B8975A; --gray:#8C8580; --white:#FFFFFF;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; }
+  body {
+    background:var(--cream-dark); color:var(--black); font-family:'DM Sans',sans-serif; font-weight:300;
+    min-height:100vh; min-height:100dvh; display:flex; flex-direction:column; align-items:center; justify-content:center;
+    padding:32px 16px; -webkit-font-smoothing:antialiased;
+  }
+  .wrap { width:100%; max-width:520px; }
+  .wordmark {
+    display:block; text-align:center; font-family:'Playfair Display',serif; font-size:0.92rem; font-weight:500;
+    letter-spacing:0.14em; text-transform:uppercase; color:var(--black); text-decoration:none; margin-bottom:24px;
+  }
+  .card { background:var(--white); border-top:3px solid var(--terracotta); box-shadow:0 8px 40px rgba(24,45,78,0.08); padding:36px 24px 32px; }
+  @media (min-width:540px) { .card { padding:52px 46px 46px; } }
+  .eyebrow { font-size:0.62rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold); text-align:center; margin-bottom:16px; }
+  h1 {
+    font-family:'Playfair Display',serif; font-size:clamp(1.55rem,6.4vw,2.15rem); font-weight:400; line-height:1.24;
+    color:var(--black); text-align:center; margin-bottom:20px;
+  }
+  h1 em { font-style:italic; color:var(--terracotta); }
+  .lede { font-size:0.92rem; line-height:1.85; color:var(--black); font-weight:300; margin-bottom:16px; }
+  .lede.muted { color:var(--gray); }
+
+  .rule { height:1px; background:var(--cream-dark); margin:30px 0; }
+
+  .kicker { font-size:0.62rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold); margin-bottom:14px; }
+  ul.plain { list-style:none; margin-bottom:8px; }
+  ul.plain li { font-size:0.9rem; line-height:1.75; color:var(--black); padding-left:18px; position:relative; margin-bottom:9px; }
+  ul.plain li:before { content:""; position:absolute; left:0; top:0.62em; width:6px; height:1px; background:var(--gold); }
+
+  .cta {
+    display:block; width:100%; text-align:center; font-family:'DM Sans',sans-serif; font-size:0.72rem; font-weight:400;
+    letter-spacing:0.16em; text-transform:uppercase; color:var(--white); background:var(--black); border:none;
+    padding:19px 24px; cursor:pointer; text-decoration:none; transition:background 0.3s; margin-top:8px;
+  }
+  .cta:hover { background:var(--terracotta); }
+  .cta-note { font-size:0.72rem; line-height:1.7; color:var(--gray); margin-top:14px; text-align:center; }
+
+  .bio { display:flex; gap:16px; align-items:flex-start; margin-top:4px; }
+  .bio img { width:64px; height:64px; object-fit:cover; border-radius:50%; flex-shrink:0; }
+  .bio p { font-size:0.83rem; line-height:1.8; color:var(--gray); }
+  .bio strong { color:var(--black); font-weight:500; }
+
+  .field { margin-bottom:16px; position:relative; }
+  .field label { display:block; font-size:0.64rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--warm-dark); font-weight:500; margin-bottom:8px; }
+  .field input {
+    width:100%; font-family:'DM Sans',sans-serif; font-size:1rem; font-weight:300; color:var(--black);
+    background:var(--cream-dark); border:1px solid var(--cream-dark); padding:14px 15px;
+    transition:border-color 0.25s, background 0.25s, box-shadow 0.25s;
+  }
+  .field input:focus { outline:none; border-color:var(--terracotta); background:var(--white); box-shadow:0 0 0 3px rgba(35,64,110,0.08); }
+  .field input::placeholder { color:#B0A9A2; }
+  .field-error { display:none; font-size:0.76rem; color:#9B3B2F; margin-top:7px; }
+  .field.invalid input { border-color:#9B3B2F; }
+  .field.invalid .field-error { display:block; }
+  .hp { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
+  .btn-secondary {
+    width:100%; font-family:'DM Sans',sans-serif; font-size:0.72rem; font-weight:400; letter-spacing:0.16em;
+    text-transform:uppercase; color:var(--terracotta); background:var(--white); border:1px solid var(--terracotta);
+    padding:16px 24px; cursor:pointer; transition:background 0.3s, color 0.3s;
+  }
+  .btn-secondary:hover { background:var(--terracotta); color:var(--white); }
+  .btn-secondary:disabled { opacity:0.55; cursor:default; }
+  .form-status { display:none; margin-top:14px; padding:13px 15px; font-size:0.83rem; line-height:1.6; background:#FAF3F1; border-left:2px solid #9B3B2F; color:#7A2E24; }
+  .form-status.show { display:block; }
+  .email-done { display:none; font-size:0.88rem; line-height:1.8; color:var(--terracotta); padding:13px 0; }
+  .email-done.show { display:block; }
+  .foot { text-align:center; margin-top:24px; display:flex; gap:18px; justify-content:center; flex-wrap:wrap; }
+  .foot a { font-size:0.76rem; color:var(--gray); text-decoration:none; border-bottom:1px solid rgba(140,133,128,0.35); padding-bottom:2px; }
+  .foot a:hover { color:var(--terracotta); }
+
+  .q { padding:18px 0; border-bottom:1px solid var(--cream-dark); }
+  .q:last-of-type { border-bottom:0; }
+  .q p { font-size:0.95rem; line-height:1.6; color:var(--black); margin-bottom:12px; }
+  .opts { display:flex; gap:8px; }
+  .opts label { flex:1; position:relative; }
+  .opts input { position:absolute; opacity:0; pointer-events:none; }
+  .opts span { display:block; text-align:center; padding:11px 6px; border:1px solid #D9D4CE; font-size:0.74rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--warm-dark); cursor:pointer; transition:background .2s, color .2s, border-color .2s; }
+  .opts input:checked + span { background:var(--terracotta); border-color:var(--terracotta); color:#fff; }
+  .opts input:focus-visible + span { outline:2px solid #23406E; outline-offset:2px; }
+  .count { font-size:0.72rem; color:var(--gray); text-align:center; margin-top:12px; }
+  .score { text-align:center; margin:6px 0 10px; }
+  .score b { font-family:'Playfair Display',serif; font-size:3.2rem; font-weight:400; color:var(--terracotta); }
+  .score small { font-size:0.9rem; color:var(--gray); }
+  .bars { margin:18px 0 6px; }
+  .bar { margin-bottom:14px; }
+  .bar-top { display:flex; justify-content:space-between; font-size:0.78rem; letter-spacing:0.06em; color:var(--warm-dark); margin-bottom:6px; }
+  .bar-track { height:8px; background:var(--cream-dark); }
+  .bar-fill { height:8px; background:var(--gold); width:0; transition:width .6s ease; }
+  .bar.heavy .bar-fill { background:var(--terracotta); }
+  .hidden { display:none; }
+</style>
+<style>
+  .wrap { max-width:620px; }
+  body { justify-content:flex-start; }
+  .field textarea { width:100%; font-family:'DM Sans',sans-serif; font-size:1rem; font-weight:300; color:var(--black); background:var(--cream-dark); border:1px solid var(--cream-dark); padding:14px 15px; min-height:92px; resize:vertical; line-height:1.6; }
+  .field textarea:focus { outline:none; border-color:var(--terracotta); background:var(--white); box-shadow:0 0 0 3px rgba(35,64,110,0.08); }
+  .field input[type=date] { min-height:50px; }
+  h2.sec { font-family:'Playfair Display',serif; font-weight:400; font-size:1.45rem; line-height:1.3; margin-bottom:14px; }
+  .days { display:grid; grid-template-columns:repeat(7, minmax(0,1fr)); gap:8px; margin:16px 0 8px; }
+  .days button { min-height:48px; border:1px solid #D9D4CE; background:var(--white); font-family:'DM Sans',sans-serif; font-size:0.85rem; color:var(--warm-dark); cursor:pointer; }
+  .days button[aria-pressed="true"] { background:var(--terracotta); border-color:var(--terracotta); color:#fff; }
+  .prompt-box { background:var(--cream-dark); padding:16px; font-size:0.84rem; line-height:1.7; white-space:pre-wrap; margin:12px 0; word-break:break-word; }
+  .saved { font-size:0.72rem; color:var(--gray); text-align:right; min-height:1em; margin-top:-6px; }
+  .day-tag { font-size:0.62rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold); margin-bottom:6px; }
+  .row2 { display:flex; gap:10px; flex-wrap:wrap; }
+  .row2 > * { flex:1 1 200px; }
+  @media print { .no-print { display:none !important; } body { background:#fff; } .card { box-shadow:none; } }
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2QBSJ9PRRQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2QBSJ9PRRQ');
+</script>
+<style id="site-a11y-fixes">
+  /* Site-wide accessibility and mobile fixes (panel audit, Sept 29 2026) */
+  :root { --gray:#6E6863; }
+  html { scroll-padding-top:96px; }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible { outline:2px solid #23406E; outline-offset:3px; }
+  .nav-cta:focus-visible, .btn-primary:focus-visible, .mobile-book-bar a:focus-visible { outline-color:#23406E; box-shadow:0 0 0 2px #fff; }
+  @media (max-width:600px) {
+    html { scroll-padding-top:150px; }
+    nav { padding:12px 16px !important; row-gap:6px !important; }
+    nav .nav-social { display:none !important; }
+    .nav-cta { min-height:44px; display:inline-flex; align-items:center; padding:10px 12px !important; letter-spacing:0.08em !important; font-size:0.68rem !important; }
+    .nav-links { width:100%; justify-content:space-between; gap:0 10px !important; }
+    .nav-links a, .nav-drop-toggle { display:inline-block; padding:10px 2px; letter-spacing:0.1em !important; }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    .reveal { opacity:1 !important; transform:none !important; transition:none !important; }
+    .cursor, .cursor-ring { display:none !important; }
+    body { cursor:auto !important; }
+    html { scroll-behavior:auto !important; }
+  }
+</style>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body>
+<div class="wrap">
+  <a href="/" class="wordmark">Lauren Fine</a>
+
+  <div class="card">
+    <p class="eyebrow">Make Room: The Ikigai Reset</p>
+    <h1>One small thing, <em>one at a time</em>.</h1>
+    <p class="lede">This page is yours for the next two weeks. Keep your board here, check off your days, and keep reflecting.</p>
+    <p class="lede muted">What you type saves on this device only. No one else sees it unless you choose to send it.</p>
+
+    <div class="rule"></div>
+
+    <p class="kicker">1. Your board</p>
+    <h2 class="sec">Copy it from your poster</h2>
+    <div class="field"><label for="small">My one small thing</label><input type="text" id="small" data-save placeholder="For example: 15 quiet minutes with my coffee"></div>
+    <div class="field"><label for="word">My word for this season</label><input type="text" id="word" data-save placeholder="One word"></div>
+    <div class="field"><label for="how">When and how I'll do it (two weeks)</label><textarea id="how" data-save placeholder="When, where, how long"></textarea></div>
+    <div class="field"><label for="stop">To make room for it, I will stop</label><textarea id="stop" data-save placeholder="What you are letting go of"></textarea></div>
+    <div class="field"><label for="headline">My December 2027 headline (optional)</label><input type="text" id="headline" data-save placeholder="Written as if the year already happened"></div>
+    <p class="saved" id="saved1" aria-live="polite"></p>
+
+    <div class="rule"></div>
+
+    <p class="kicker">2. Your two weeks</p>
+    <h2 class="sec">Tap each day you did it</h2>
+    <div class="field"><label for="start">My start date</label><input type="date" id="start" data-save></div>
+    <div class="days" id="days" role="group" aria-label="Days 1 to 14"></div>
+    <p class="count" id="dayCount">0 of 14 days</p>
+    <p class="lede muted" style="margin-top:12px;">Missed a day? That is normal. Start again the next day. The goal is most days, not perfect days.</p>
+
+    <div class="rule"></div>
+
+    <p class="kicker">3. Keep reflecting</p>
+    <h2 class="sec">A few minutes, four times</h2>
+    <div class="field"><p class="day-tag">Day 3</p><label for="r3">What got in the way? What made it easier?</label><textarea id="r3" data-save></textarea></div>
+    <div class="field"><p class="day-tag">Day 7</p><label for="r7">What have you noticed since you made room for it?</label><textarea id="r7" data-save></textarea></div>
+    <div class="field"><p class="day-tag">Day 10</p><label for="r10">Is the thing you stopped staying stopped? What crept back?</label><textarea id="r10" data-save></textarea></div>
+    <div class="field"><p class="day-tag">Day 14</p><label for="r14">Keep it, change it, or swap it? What is your next small thing?</label><textarea id="r14" data-save></textarea></div>
+    <p class="saved" id="saved3" aria-live="polite"></p>
+    <button type="button" class="btn-secondary no-print" id="printBtn">Print or save my page as a PDF</button>
+
+    <div class="rule"></div>
+
+    <p class="kicker">4. Make your magazine cover</p>
+    <h2 class="sec">Your year, already done</h2>
+    <p class="lede">Copy this prompt into ChatGPT. It fills in from your board above. Add a selfie if you want to be on the cover, or leave it out and you get a scene instead.</p>
+    <div class="field"><label for="colors">Two or three colors you love</label><input type="text" id="colors" data-save placeholder="For example: navy, gold and cream"></div>
+    <div class="prompt-box" id="promptBox"></div>
+    <button type="button" class="cta no-print" id="copyBtn">Copy the prompt</button>
+    <p class="cta-note">Text comes out garbled? Ask it to fix the spelling exactly as written and change nothing else. Then make the cover your lock screen.</p>
+
+    <div class="rule"></div>
+
+    <p class="kicker">5. Check-ins from Lauren</p>
+    <h2 class="sec">A nudge on day 7 and day 14</h2>
+    <p class="lede">Get a short check-in email halfway through and at the end of your two weeks. You'll also get The Sunday Letter on Sunday mornings. Unsubscribe anytime.</p>
+    <form id="signupForm" novalidate class="no-print">
+      <div class="hp" aria-hidden="true"><label for="company">Company</label><input type="text" id="company" name="company" tabindex="-1" autocomplete="off"></div>
+      <div class="row2">
+        <div class="field"><label for="firstName">First name</label><input type="text" id="firstName" autocomplete="given-name" placeholder="First name"></div>
+        <div class="field" id="emailField"><label for="email">Email</label><input type="email" id="email" autocomplete="email" inputmode="email" placeholder="you@email.com"><p class="field-error">Please enter a valid email address.</p></div>
+      </div>
+      <button type="submit" class="cta" id="submitBtn">Send me the check-ins</button>
+      <div class="form-status" id="formStatus" role="alert"></div>
+    </form>
+    <p class="email-done" id="emailDone">You're in. Your first check-in arrives on day 7.</p>
+
+    <div class="rule"></div>
+
+    <p class="kicker">6. Send Lauren a check-in</p>
+    <h2 class="sec">Tell me how it is going</h2>
+    <p class="lede">Write a note below. The button opens your email with your board and your note filled in. You can edit it before you send.</p>
+    <div class="field"><label for="note">My note</label><textarea id="note" data-save placeholder="What is working, what is hard, what you want to try next"></textarea></div>
+    <a class="btn-secondary no-print" id="mailBtn" href="mailto:laurenfinecoaching@gmail.com" style="display:block;text-align:center;text-decoration:none;">Email my check-in to Lauren</a>
+
+    <div class="rule"></div>
+
+    <p class="kicker">7. Want to talk it through?</p>
+    <h2 class="sec">Pick a time</h2>
+    <p class="lede">If you want help making room for what matters, book a free call. No pressure and no pitch.</p>
+    <a class="cta no-print" href="https://calendly.com/reasondxcoaching/free-20-minute-fit-call" target="_blank" rel="noopener" id="fitBtn">Book a free 20-minute call</a>
+    <p class="cta-note">Want longer? Your <a href="/free-session?utm_source=ikigai-reset" style="color:var(--terracotta);">first full coaching session is free</a>.</p>
+
+    <div class="rule"></div>
+    <div class="bio">
+      <img src="/headshot.jpg" alt="Lauren Fine, MD">
+      <p><strong>Lauren Fine, MD</strong> is a life coach, physician and medical educator. She helps busy people make room for what matters.</p>
+    </div>
+  </div>
+
+  <div class="foot no-print"><a href="/start">Start here</a><a href="/coaching">Coaching</a><a href="/">More from Lauren Fine</a></div>
+</div>
+
+<script>
+(function () {
+  var KEY = 'lf_ikigai_reset_v1', SOURCE = 'ikigai-reset';
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { state = {}; }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+  function ev(name, params) { if (typeof gtag === 'function') gtag('event', name, params || {}); }
+  function $(id) { return document.getElementById(id); }
+
+  // Text fields
+  var timer;
+  document.querySelectorAll('[data-save]').forEach(function (el) {
+    if (state[el.id] != null) el.value = state[el.id];
+    el.addEventListener('input', function () {
+      state[el.id] = el.value; save(); buildPrompt(); buildMail();
+      clearTimeout(timer);
+      ['saved1', 'saved3'].forEach(function (s) { $(s).textContent = 'Saved on this device'; });
+      timer = setTimeout(function () { ['saved1', 'saved3'].forEach(function (s) { $(s).textContent = ''; }); }, 1800);
+    });
+  });
+
+  // Day tracker
+  var days = state.days || [];
+  var grid = $('days');
+  for (var d = 1; d <= 14; d++) {
+    (function (n) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.textContent = n;
+      b.setAttribute('aria-label', 'Day ' + n);
+      b.setAttribute('aria-pressed', days.indexOf(n) !== -1 ? 'true' : 'false');
+      b.addEventListener('click', function () {
+        var i = days.indexOf(n);
+        if (i === -1) days.push(n); else days.splice(i, 1);
+        b.setAttribute('aria-pressed', i === -1 ? 'true' : 'false');
+        state.days = days; save(); countDays();
+        if (i === -1) ev('ikigai_day_checked', { day: n });
+      });
+      grid.appendChild(b);
+    })(d);
+  }
+  function countDays() { $('dayCount').textContent = days.length + ' of 14 days'; }
+  countDays();
+
+  function v(id, fallback) { var x = ($(id).value || '').trim(); return x || fallback; }
+
+  // Magazine cover prompt
+  function buildPrompt() {
+    var small = v('small', '[your one small thing]');
+    var p = 'Create a high-quality magazine cover celebrating my year, portrait orientation, 8.5 x 11 proportions.\n\n' +
+      'If I uploaded a photo, use it as the cover subject and keep my face and features exactly as they are. If not, show a scene instead of a person that shows my small thing: ' + small + '.\n\n' +
+      'Masthead at the top in large elegant serif type: MAKE ROOM\n' +
+      'Small line under the masthead: DECEMBER 2027\n\n' +
+      'Main headline, large and easy to read:\n"' + v('headline', '[your headline, written as if the year already happened]') + '"\n\n' +
+      'Three smaller cover lines down one side:\n"' + small + '"\n"' + v('how', '[when and how you do it]') + '"\n"' + v('stop', '[what you stopped to make room for it]') + '"\n\n' +
+      'Show me relaxed and happy, doing my small thing. Soft natural light. Colors: ' + v('colors', '[two or three colors you love]') + '. Clean, premium editorial style. Spell all text exactly as written. No barcode, no extra text, no other magazine names or logos.';
+    $('promptBox').textContent = p;
+    return p;
+  }
+  buildPrompt();
+  $('copyBtn').addEventListener('click', function () {
+    var text = buildPrompt(), btn = this;
+    function done() { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy the prompt'; }, 2000); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else { fallback(); }
+    function fallback() {
+      var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) {} ta.remove();
+    }
+    ev('ikigai_prompt_copied');
+  });
+
+  // Email check-in to Lauren
+  function buildMail() {
+    var lines = [
+      'Hi Lauren,', '',
+      'My one small thing: ' + v('small', ''),
+      'My word: ' + v('word', ''),
+      'Days done so far: ' + days.length + ' of 14', '',
+      v('note', ''), ''
+    ];
+    var last = ['r14', 'r10', 'r7', 'r3'].filter(function (id) { return v(id, ''); })[0];
+    if (last) lines.push('Latest reflection: ' + v(last, ''), '');
+    var href = 'mailto:laurenfinecoaching@gmail.com?subject=' + encodeURIComponent('Ikigai Reset check-in') + '&body=' + encodeURIComponent(lines.join('\n'));
+    $('mailBtn').setAttribute('href', href);
+  }
+  buildMail();
+  $('mailBtn').addEventListener('click', function () { buildMail(); ev('ikigai_checkin_email'); });
+  $('fitBtn').addEventListener('click', function () { ev('ikigai_book_call'); });
+  $('printBtn').addEventListener('click', function () { ev('ikigai_print'); window.print(); });
+
+  // Day 7 and day 14 check-in signup
+  var form = $('signupForm'), btn = $('submitBtn'), status = $('formStatus');
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  function fail(msg) { status.textContent = msg; status.classList.add('show'); btn.disabled = false; btn.textContent = 'Send me the check-ins'; }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault(); status.classList.remove('show');
+    var email = $('email').value.trim();
+    if (!EMAIL_RE.test(email)) { $('emailField').classList.add('invalid'); return; }
+    $('emailField').classList.remove('invalid');
+    btn.disabled = true; btn.textContent = 'Sending...';
+    var q = new URLSearchParams(location.search);
+    fetch('/api/subscribe', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        firstName: $('firstName').value.trim(), email: email, company: $('company').value,
+        source: SOURCE, audience: 'ikigai-reset', leadStage: 'workshop',
+        focus: 'small thing: ' + v('small', '') + '; word: ' + v('word', '') + '; start: ' + v('start', ''),
+        notes: 'utm_source=' + (q.get('utm_source') || '') + '; utm_campaign=' + (q.get('utm_campaign') || '') + '; referrer=' + (document.referrer || '')
+      })
+    }).then(function (r) {
+      if (!r.ok) return r.json().catch(function () { return {}; }).then(function (b) { throw new Error(b.error || 'Something went wrong. Please try again, or email laurenfinecoaching@gmail.com.'); });
+      form.classList.add('hidden'); $('emailDone').classList.add('show');
+      ev('generate_lead', { source: SOURCE }); ev('mailing_list_signup', { source: SOURCE });
+    }).catch(function (err) { fail(err.message); });
+  });
+})();
+</script>
+
+</body>
+</html>

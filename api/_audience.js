@@ -27,7 +27,8 @@ const AUDIENCE_SEGMENT_ENV = {
   'side-build': 'FLODESK_SEGMENT_SIDE_BUILD',
   'reinvention': 'FLODESK_SEGMENT_REINVENTION',
   'decisions': 'FLODESK_SEGMENT_REINVENTION',
-  'shopping': 'FLODESK_SEGMENT_DEALS'
+  'shopping': 'FLODESK_SEGMENT_DEALS',
+  'ikigai-reset': 'FLODESK_SEGMENT_IKIGAI_RESET'
 };
 
 function normalize(value) {
