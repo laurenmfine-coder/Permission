@@ -235,7 +235,7 @@
     <h2 class="sec">Tell me how it is going</h2>
     <p class="lede">Write a note below. The button opens your email with your board and your note filled in. You can edit it before you send.</p>
     <div class="field"><label for="note">My note</label><textarea id="note" data-save placeholder="What is working, what is hard, what you want to try next"></textarea></div>
-    <a class="btn-secondary no-print" id="mailBtn" href="mailto:reasondxcoaching@gmail.com" style="display:block;text-align:center;text-decoration:none;">Email my check-in to Lauren</a>
+    <a class="btn-secondary no-print" id="mailBtn" href="mailto:laurenfinecoaching@gmail.com" style="display:block;text-align:center;text-decoration:none;">Email my check-in to Lauren</a>
 
     <div class="rule"></div>
 
@@ -338,7 +338,7 @@
     ];
     var last = ['r14', 'r10', 'r7', 'r3'].filter(function (id) { return v(id, ''); })[0];
     if (last) lines.push('Latest reflection: ' + v(last, ''), '');
-    var href = 'mailto:reasondxcoaching@gmail.com?subject=' + encodeURIComponent('Ikigai Reset check-in') + '&body=' + encodeURIComponent(lines.join('\n'));
+    var href = 'mailto:laurenfinecoaching@gmail.com?subject=' + encodeURIComponent('Ikigai Reset check-in') + '&body=' + encodeURIComponent(lines.join('\n'));
     $('mailBtn').setAttribute('href', href);
   }
   buildMail();
@@ -366,7 +366,7 @@
         notes: 'utm_source=' + (q.get('utm_source') || '') + '; utm_campaign=' + (q.get('utm_campaign') || '') + '; referrer=' + (document.referrer || '')
       })
     }).then(function (r) {
-      if (!r.ok) return r.json().catch(function () { return {}; }).then(function (b) { throw new Error(b.error || 'Something went wrong. Please try again, or email reasondxcoaching@gmail.com.'); });
+      if (!r.ok) return r.json().catch(function () { return {}; }).then(function (b) { throw new Error(b.error || 'Something went wrong. Please try again, or email laurenfinecoaching@gmail.com.'); });
       form.classList.add('hidden'); $('emailDone').classList.add('show');
       ev('generate_lead', { source: SOURCE }); ev('mailing_list_signup', { source: SOURCE });
     }).catch(function (err) { fail(err.message); });
