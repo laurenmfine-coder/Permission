@@ -4,6 +4,9 @@
    resources.html posts to), tagged with a distinct source per widget so leads
    can be told apart in Flodesk without touching the backend. */
 (function () {
+  // Loaded by the page itself or by attribution.js; run once either way.
+  if (window.__pfCaptureLoaded) return;
+  window.__pfCaptureLoaded = true;
   var SIGNUP_ENDPOINT = '/api/subscribe';
   // Physician pages send people to the women-in-medicine group. Every other page
   // sends them to the open group, Make Room For It: Talk It Through.
@@ -22,6 +25,12 @@
   var STICKY_DAYS = 14;
   var EXIT_DAYS = 30;
   var NEWSLETTER_DAYS = 14;
+  var SUBSCRIBED_KEY = 'pf_subscribed';
+  // The signup popup comes back at most once every two weeks after it is
+  // shown, and never again once the visitor signs up anywhere on the site.
+  var WELCOME_DAYS = 14;
+  var WELCOME_DELAY_MS = 20000;
+  var WELCOME_SCROLL = 0.4;
 
   function daysAgo(key) {
     var v = localStorage.getItem(key);
@@ -37,6 +46,22 @@
   function markPopupShownThisSession() {
     try { sessionStorage.setItem(SESSION_GUARD_KEY, '1'); } catch (e) {}
   }
+  function isSubscribed() {
+    try { return !!localStorage.getItem(SUBSCRIBED_KEY); } catch (e) { return false; }
+  }
+  (function watchSignups() {
+    var orig = window.fetch;
+    if (!orig) return;
+    window.fetch = function (input, init) {
+      var url = typeof input === 'string' ? input : (input && input.url) || '';
+      var method = ((init && init.method) || 'GET').toUpperCase();
+      var p = orig.apply(this, arguments);
+      if (method === 'POST' && /\/api\/(subscribe|download)/.test(url)) {
+        p.then(function (r) { if (r && r.ok) mark(SUBSCRIBED_KEY); }).catch(function () {});
+      }
+      return p;
+    };
+  })();
   function emailValid(v) {
     return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v);
   }
@@ -86,7 +111,19 @@
     '.pf-modal-submit:disabled{opacity:0.6;cursor:default;}' +
     '.pf-modal-note{font-size:0.72rem;color:#8C8580;margin-top:12px;text-align:center;}' +
     '.pf-fb-link{display:block;margin-top:10px;font-size:0.78rem;text-align:center;color:#23406E;text-decoration:underline;text-underline-offset:3px;}' +
-    '@media(max-width:640px){.pf-modal{padding:30px 22px;}}';
+    '.pf-modal-head{display:flex;align-items:center;gap:14px;margin-bottom:14px;padding-right:24px;}' +
+    '.pf-modal-photo{width:58px;height:58px;border-radius:50%;object-fit:cover;object-position:50% 20%;flex:0 0 58px;border:2px solid #EDE9E4;}' +
+    '.pf-modal-head .pf-modal-eyebrow{margin:0;}' +
+    '.pf-modal-from{font-size:0.82rem;color:#5A5450;margin:4px 0 0;}' +
+    '.pf-modal-nothanks{display:block;margin:12px auto 0;background:none;border:none;font-family:inherit;font-size:0.8rem;color:#8C8580;text-decoration:underline;text-underline-offset:3px;cursor:pointer;}' +
+    '@media(max-width:640px){' +
+      '.pf-overlay{align-items:flex-end;padding:0;background:rgba(26,26,26,0.35);}' +
+      '.pf-modal{max-width:none;padding:26px 20px 20px;border-top:3px solid #B8975A;box-shadow:0 -10px 40px rgba(0,0,0,0.2);animation:pfUp .35s ease;}' +
+      '.pf-modal-title{font-size:1.3rem;margin-bottom:8px;}' +
+      '.pf-modal-body{font-size:0.9rem;margin-bottom:14px;}' +
+      '.pf-modal-photo{width:48px;height:48px;flex-basis:48px;}' +
+    '}' +
+    '@keyframes pfUp{from{transform:translateY(100%);}to{transform:translateY(0);}}';
 
   var INLINE_CSS =
     '.pf-modal-input{display:block;width:100%;box-sizing:border-box;padding:12px 14px;margin:0 0 10px;border:1px solid #D9D3CC;background:#fff;font-family:inherit;font-size:1rem;color:#1A1A1A;}' +
@@ -190,18 +227,23 @@
     document.head.appendChild(s);
   }
 
-  // Exit popup is a single Facebook group invite everywhere it fires. It
-  // stays off the pages where interrupting a conversion in progress would
-  // hurt (free-session, booking-confirmed, quiz).
+  // The popup offers The Sunday Letter, or Friday Finds on shopping pages. It
+  // stays off pages where interrupting a conversion in progress would hurt.
   function isShoppingPage() {
     var p = window.location.pathname.replace(/\.html$/, '');
+    if (/boundar/.test(p)) return false; // boundary-vs-ultimatum is a coaching page
     return /\/(deals|clinique|grove|recommendations|is-grove-worth-it|quiet-morning-coffee-setup)$/.test(p) ||
-      /(discount-code|promo-code|^\/gifts-|^\/best-(?!books)|^\/clinique-|^\/post-why-i-trust-clinique|hypoallergenic|fragrance-free|mascara-|non-toxic|cleaning-products|dish-soap|laundry|dryer-sheets|sensitive-skin|skin-care|perfume)/.test(p);
+      /(discount-code|promo-code|^\/gifts-|^\/best-(?!books)|^\/clinique-|^\/post-why-i-trust-clinique|hypoallergenic|fragrance-free|mascara-|non-toxic|cleaning-products|dish-soap|laundry|dryer-sheets|sensitive-skin|skin-care|perfume)/.test(p) ||
+      // Product and gift pages: shoppers get the deals email too.
+      /(black-friday|gift-card|gift-guide|gift-sets|-gifts|^\/gifts$|what-to-buy-with|-review$|-vs-|pajama|mattress|^\/hotel-|^\/sleep$|favorites-under|doodle-essentials|home-office-setup|january-home-reset|relaxing-home-ideas|winter-trip-packing-list|work-bag-essentials|walking-weightlifting|^\/pilates$|home-coffee-bar|professional-wardrobe|-sale$)/.test(p);
   }
 
   function exitVariant() {
     var p = window.location.pathname;
-    if (/\/(free-session|booking-confirmed|quiz)(\.html)?$/.test(p)) return null; // never interrupt a conversion
+    if (/\/(free-session|booking-confirmed|quiz|join-emails|coaching-gift-certificate)(\.html)?$/.test(p)) return null; // never interrupt a conversion
+    if (/expert-witness/.test(p)) return null; // attorney pages stand alone
+    // Worksheet and self-check pages already ask for the email on the page.
+    if (/\/(yes-invoice|ikigai-reset|how-full-is-your-plate|stuck|physician-women|worth-it|invisible-list)(\.html)?$/.test(p)) return null;
     // Shopping pages offer Friday Finds, the weekly deals email, instead.
     if (isShoppingPage()) return 'deals';
     return 'sunday_letter';
@@ -215,7 +257,8 @@
     overlay.innerHTML =
       '<div class="pf-modal" role="dialog" aria-modal="true" aria-labelledby="pf-exit-title">' +
         '<button class="pf-modal-close" aria-label="Close" onclick="window.__pfCloseExit()">&times;</button>' +
-        '<p class="pf-modal-eyebrow">Before you go &middot; The Sunday Letter</p>' +
+        '<div class="pf-modal-head"><img class="pf-modal-photo" src="/headshot.jpg" alt="Lauren Fine" width="58" height="58" loading="lazy">' +
+          '<div><p class="pf-modal-eyebrow">The Sunday Letter</p><p class="pf-modal-from">From Lauren Fine, MD</p></div></div>' +
         '<h3 class="pf-modal-title" id="pf-exit-title">One short letter. One tool you can use.</h3>' +
         '<p class="pf-modal-body">Every Sunday morning: one essay, one exercise you can actually do that week, and a few links worth your time. Free.</p>' +
         '<form id="pf-exit-form" novalidate>' +
@@ -224,6 +267,7 @@
           '<button class="pf-modal-submit" type="submit" style="width:100%;">Send me the Sunday Letter</button>' +
         '</form>' +
         '<p class="pf-modal-note">Unsubscribe anytime. ' + FB_LINK_HTML + '</p>' +
+        '<button class="pf-modal-nothanks" type="button" onclick="window.__pfCloseExit()">No thanks</button>' +
       '</div>';
     document.body.appendChild(overlay);
     var form = overlay.querySelector('#pf-exit-form');
@@ -247,7 +291,8 @@
     overlay.innerHTML =
       '<div class="pf-modal" role="dialog" aria-modal="true" aria-labelledby="pf-exit-title">' +
         '<button class="pf-modal-close" aria-label="Close" onclick="window.__pfCloseExit()">&times;</button>' +
-        '<p class="pf-modal-eyebrow">Before you go &middot; Friday Finds</p>' +
+        '<div class="pf-modal-head"><img class="pf-modal-photo" src="/headshot.jpg" alt="Lauren Fine" width="58" height="58" loading="lazy">' +
+          '<div><p class="pf-modal-eyebrow">Friday Finds</p><p class="pf-modal-from">Weekly deals from Lauren Fine</p></div></div>' +
         '<h3 class="pf-modal-title" id="pf-exit-title">The week\'s best deals, every Friday.</h3>' +
         '<p class="pf-modal-body">Sales and codes worth your time, checked by hand, with the picks I actually buy. One email before the weekend. Free.</p>' +
         '<form id="pf-exit-form" novalidate>' +
@@ -256,6 +301,7 @@
           '<button class="pf-modal-submit" type="submit" style="width:100%;">Send me Friday Finds</button>' +
         '</form>' +
         '<p class="pf-modal-note">Unsubscribe anytime.</p>' +
+        '<button class="pf-modal-nothanks" type="button" onclick="window.__pfCloseExit()">No thanks</button>' +
       '</div>';
     document.body.appendChild(overlay);
     var form = overlay.querySelector('#pf-exit-form');
@@ -291,7 +337,10 @@
 
   window.__pfCloseExit = function () {
     var el = document.getElementById('pf-exit-overlay');
-    if (el) el.classList.remove('open');
+    if (el && el.classList.contains('open')) {
+      el.classList.remove('open');
+      try { if (typeof gtag === 'function') gtag('event', 'exit_popup_closed', { page: window.location.pathname }); } catch (e) {}
+    }
   };
   window.__pfCloseNewsletter = function () {
     var el = document.getElementById('pf-newsletter-overlay');
@@ -315,42 +364,89 @@
     return 'ontouchstart' in window || navigator.maxTouchPoints > 0;
   }
 
-  function initExitIntent() {
-    // Desktop only. On phones the old "fast upward flick" trigger misfired
-    // during ordinary reading and covered content, so touch devices never
-    // see this popup.
-    if (isTouchDevice()) return;
-    if (daysAgo(EXIT_KEY) < EXIT_DAYS) return;
+  // One newsletter popup, on every page and every device. It opens after the
+  // visitor has spent 20 seconds on the page or read 40% of it, whichever
+  // comes first. On desktop, moving the mouse toward the browser tabs opens
+  // it early. On phones it slides up from the bottom instead of covering the
+  // page, which keeps it inside Google's rules for mobile popups.
+  // It waits while a booking button is on screen or while the visitor is
+  // typing in a form, shows at most once per visit and once every two weeks,
+  // and never again after a signup anywhere on the site.
+  function initPopup() {
+    if (isSubscribed()) return;
+    if (daysAgo(EXIT_KEY) < WELCOME_DAYS) return;
+    if (popupAlreadyShownThisSession()) return;
     var variant = exitVariant();
     if (!variant) return;
     buildExitModal(variant);
-    var triggered = false;
+    var overlay = document.getElementById('pf-exit-overlay');
+    var triggered = false, retryId = null, typing = false;
 
-    function fire() {
+    overlay.addEventListener('click', function (e) { if (e.target === overlay) window.__pfCloseExit(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && overlay.classList.contains('open')) window.__pfCloseExit(); });
+    document.addEventListener('focusin', function (e) {
+      var t = e.target;
+      if (t && /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName) && !overlay.contains(t)) typing = true;
+    });
+
+    function blocked() {
+      if (typing || bookingCtaInView()) return true;
+      var other = document.querySelector('.pf-overlay.open');
+      return !!(other && other !== overlay);
+    }
+    function open(how) {
       if (triggered || popupAlreadyShownThisSession()) return;
       triggered = true;
       markPopupShownThisSession();
-      document.getElementById('pf-exit-overlay').classList.add('open');
-      // Without a "shown" count there is no denominator, so there was
-      // previously no way to tell whether this converts at 1% or 20%.
+      mark(EXIT_KEY);
+      overlay.classList.add('open');
       if (typeof gtag === 'function') {
-        gtag('event', 'exit_popup_shown', { variant: variant, page: window.location.pathname });
+        gtag('event', 'exit_popup_shown', { variant: variant, trigger: how, page: window.location.pathname });
       }
     }
+    function fire(how) {
+      if (triggered) return;
+      if (!blocked()) { open(how); return; }
+      if (how === 'exit' || retryId !== null) return;
+      retryId = setInterval(function () {
+        if (triggered) { clearInterval(retryId); return; }
+        if (!blocked()) { clearInterval(retryId); open(how + '_deferred'); }
+      }, 2500);
+    }
 
-    // Desktop: cursor leaving through the top of the browser chrome.
-    document.addEventListener('mouseout', function (e) {
-      if (e.clientY <= 0 && (!e.relatedTarget)) fire();
-    });
+    var timerId = setTimeout(function () { fire('timer'); }, WELCOME_DELAY_MS);
+    function onScroll() {
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      if (h > 0 && window.scrollY / h >= WELCOME_SCROLL) {
+        window.removeEventListener('scroll', onScroll);
+        clearTimeout(timerId);
+        fire('scroll');
+      }
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+
+    if (!isTouchDevice()) {
+      document.addEventListener('mouseout', function (e) {
+        if (e.clientY <= 0 && !e.relatedTarget) fire('exit');
+      });
+    }
   }
 
   // True when a "book a free session" call to action is currently on screen.
   // The nav CTA is excluded: it is sticky, so it is always in view and would
   // suppress the popup permanently.
+  function isPinned(el) {
+    for (var n = el; n && n !== document.body; n = n.parentElement) {
+      var pos = getComputedStyle(n).position;
+      if (pos === 'fixed' || pos === 'sticky') return true;
+    }
+    return false;
+  }
   function bookingCtaInView() {
     var ctas = document.querySelectorAll('a[href*="free-session"]');
     for (var i = 0; i < ctas.length; i++) {
       if (ctas[i].classList.contains('nav-cta')) continue;
+      if (isPinned(ctas[i])) continue; // bars pinned to the screen are always in view
       var r = ctas[i].getBoundingClientRect();
       if (r.height > 0 && r.top < window.innerHeight && r.bottom > 0) return true;
     }
@@ -430,13 +526,14 @@
     gtag('event', 'group_join_click', { group: grp, source: window.location.pathname });
   }, true);
 
-  document.addEventListener('DOMContentLoaded', function () {
+  function init() {
     injectCSS();
-    initExitIntent();
+    initPopup();
     // Homepage timed modal disabled: the homepage hero now carries an inline
     // Sunday Letter signup next to the booking CTA, so a timed popup only
     // interrupts. initNewsletterTest() is left defined but is not called.
     initStickyBar();
     initInlineSignup();
-  });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

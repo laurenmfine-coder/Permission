@@ -162,3 +162,16 @@
   document.head.appendChild(s);
 })();
 
+/* Newsletter popup and inline signup. Most pages include capture-widgets.js
+   themselves; this loads it on any page that does not, so every page gets the
+   popup (the script decides where it should stay quiet). */
+(function () {
+  function load() {
+    if (window.__pfCaptureLoaded || document.querySelector('script[src*="capture-widgets"]')) return;
+    var s = document.createElement('script');
+    s.src = '/js/capture-widgets.js';
+    s.async = true;
+    document.head.appendChild(s);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', load); else load();
+})();
