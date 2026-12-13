@@ -83,7 +83,12 @@
     var m = document.querySelector('.pf-modal');
     if (m && m.offsetParent !== null) { setTimeout(card, 15000); return; }
     shown = true;
-    var items = picks.slice(4, 12).filter(function (s) { return s !== 'deals'; }).slice(0, 3);
+    var PIN = {
+      'creative-ways-to-give-a-gift-card': ['gifts-for-someone-who-has-everything', 'splurge-gifts-for-her', 'clinique-holiday-gift-sets'],
+      'gift-card-ideas-for-every-occasion': ['creative-ways-to-give-a-gift-card', 'gifts-for-someone-who-has-everything', 'splurge-gifts-for-her']
+    };
+    var items = (PIN[slug] || []).filter(function (s) { return CAT[s] && s !== slug; });
+    if (items.length < 3) items = items.concat(picks.slice(4, 12).filter(function (s) { return s !== 'deals' && items.indexOf(s) < 0; })).slice(0, 3);
     if (!items.length) return;
     set('sessionStorage', SEEN_KEY, '1');
     var css = document.createElement('style');
