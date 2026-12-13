@@ -416,6 +416,21 @@
 <link rel="stylesheet" href="/css/clinique.css">
 <link rel="stylesheet" href="/css/shop.css">
 <style id="gc-styles">
+  .gc-sec.gc-finder{background:#fff;border:1px solid #E2DCD3;padding:36px 36px 30px;margin-top:56px}
+  .gf-q{margin:0 0 18px}
+  .gf-label{font-family:'Playfair Display',serif;font-size:1.15rem;margin:0 0 10px}
+  .gf-opts{display:flex;flex-wrap:wrap;gap:8px}
+  .gf-opts button{min-height:44px;padding:10px 16px;border:1px solid #D9D2C7;background:#fff;color:#1A1A1A;font:500 .78rem 'DM Sans',sans-serif;letter-spacing:.04em;cursor:pointer;border-radius:40px}
+  .gf-opts button:hover{border-color:#B8975A}
+  .gf-opts button.on{background:#182D4E;border-color:#182D4E;color:#fff}
+  .gf-result{border-top:1px solid #EDE9E4;margin-top:22px;padding-top:22px}
+  .gf-kick{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:#8A6D35;margin:0 0 6px}
+  .gf-result h3{font-family:'Playfair Display',serif;font-weight:500;font-size:1.5rem;margin:0 0 6px}
+  .gf-pair{display:grid;grid-template-columns:repeat(2,minmax(0,220px));gap:16px;margin:16px 0}
+  .gf-more{font-size:.95rem;margin:10px 0 0}
+  .gf-more a{color:#23406E}
+  .gf-reset{background:none;border:0;padding:0;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#6E6863;cursor:pointer;text-decoration:underline}
+  @media (max-width:760px){.gc-sec.gc-finder{padding:26px 18px 22px;margin:40px -20px 0;border-left:0;border-right:0}.gf-pair{grid-template-columns:1fr 1fr}}
   /* Gift card page redesign */
   .gc-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;max-width:1160px;margin:0 auto;padding:140px 48px 56px}
   .gc-eyebrow,.gc-kicker{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:#8A6D35;margin:0 0 14px;display:flex;align-items:center;gap:12px;font-weight:500}
@@ -649,7 +664,7 @@
     <p class="gc-eyebrow">25 ideas &middot; Updated December 13, 2026</p>
     <h1 class="gc-h1">25 Creative Ways to Give a <em>Gift Card</em></h1>
     <p class="gc-dek">Make it feel like a real present. Wrapping ideas, Christmas surprises, last-minute fixes and the small gift to pair with it.</p>
-    <div class="gc-hero-btns"><a class="gc-btn" href="#ideas">See the 25 ideas</a><a class="gc-btn gc-btn-line" href="#need-it-today">Need it today?</a></div>
+    <div class="gc-hero-btns"><a class="gc-btn" href="#ideas">See the 25 ideas</a><a class="gc-btn gc-btn-line" href="#gift-finder">Find their gift</a></div>
     <div class="lf-byline"><img src="lauren-allergist.jpg" alt="Lauren Fine, MD" width="56" height="56"><div><p class="lf-byline-name">By Lauren Fine, MD, FAAAAI</p><p class="lf-byline-role">Physician and <a href="/coaching" style="color:inherit;text-decoration:underline;text-underline-offset:2px;">life coach</a>.</p></div></div>
   </div>
   <figure class="gc-hero-img"><img src="/img/gift-card/hero.jpg" alt="A gift card tied with ribbon on a wrapped present" width="1000" height="1250" onerror="this.onerror=null;this.src='/img/pins/gift-card-ideas-2.png';this.classList.add('gc-fb')"></figure>
@@ -701,6 +716,7 @@
   </section>
   <div class="gc-flow">
   <div class="gc-chips" role="navigation" aria-label="Sections"><div class="gc-chips-inner">
+    <a href="#gift-finder">Gift finder</a>
     <a href="#shop-brands">Card + gift</a>
     <a href="#wrap">Wrap it</a>
     <a href="#fun">Make it fun</a>
@@ -709,6 +725,17 @@
     <a href="#last-minute">Last minute</a>
     <a href="#gift-cards">Only the card</a>
   </div></div>
+  <section class="gc-sec gc-finder" id="gift-finder" aria-label="Gift finder">
+    <p class="gc-kicker">Gift finder</p>
+    <h2>Find the right card and gift in 3 taps</h2>
+    <div class="gf-q" data-q="who"><p class="gf-label">1. Who is it for?</p><div class="gf-opts">
+      <button type="button" data-v="her">Her</button><button type="button" data-v="him">Him</button><button type="button" data-v="kid">A kid or teen</button><button type="button" data-v="team">Teacher or coworker</button><button type="button" data-v="all">Someone who has everything</button></div></div>
+    <div class="gf-q" data-q="budget"><p class="gf-label">2. How much are you spending?</p><div class="gf-opts">
+      <button type="button" data-v="0">A little something</button><button type="button" data-v="1">In the middle</button><button type="button" data-v="2">A splurge</button></div></div>
+    <div class="gf-q" data-q="vibe"><p class="gf-label">3. What do they love?</p><div class="gf-opts">
+      <button type="button" data-v="beauty">Beauty</button><button type="button" data-v="cozy">Cozy nights</button><button type="button" data-v="memories">Photos and memories</button><button type="button" data-v="home">Home and bed</button></div></div>
+    <div class="gf-result" id="gf-result" hidden aria-live="polite"></div>
+  </section>
   <section class="gc-sec gc-band" id="shop-brands">
     <p class="gc-kicker">Gift card + one small thing</p>
     <h2>Shop the card and a little something</h2>
@@ -1114,7 +1141,7 @@
     <h2>The gift card for someone who has everything</h2>
     <p>Some people do not need another thing. They need time and someone in their corner. A coaching gift gives them sessions to work through one decision, one hard conversation or one season that feels like too much.</p>
     <aside class="bf-now"><p class="bf-now-label">A gift card for time</p><p style="margin:0 0 14px;line-height:1.7;">My coaching gift certificate arrives by email as a printable certificate. Any idea on this page works with it too.</p><a class="bf-now-btn" href="/coaching-gift-certificate?utm_source=site&amp;utm_content=giftcard_bottom" data-placement="giftcard-bottom">Give coaching as a gift</a></aside>
-    <aside class="lf-sleep-links" style="margin:28px 0;padding:16px 18px;border:1px solid #EDE9E4;background:#FBF9F6;font-size:0.95rem;line-height:1.7;"><strong style="letter-spacing:0.08em;text-transform:uppercase;font-size:0.72rem;color:#8A7A5C;">More gift guides</strong><br><a href="/gift-card-ideas-for-every-occasion">Gift card ideas for every occasion</a> &middot; <a href="/gifts">Every gift guide</a> &middot; <a href="/coaching-gift-certificate">Give coaching as a gift</a> &middot; <a href="/gifts-for-someone-who-has-everything">Gifts for someone who has everything</a> &middot; <a href="/splurge-gifts-for-her">Splurge gifts for her</a> &middot; <a href="/gifts-for-the-woman-who-does-everything">Gifts for the woman who does everything</a> &middot; <a href="/gift-giving-boundaries">Gift-giving boundaries</a></aside>
+    <aside class="lf-sleep-links" style="margin:28px 0;padding:16px 18px;border:1px solid #EDE9E4;background:#FBF9F6;font-size:0.95rem;line-height:1.7;"><strong style="letter-spacing:0.08em;text-transform:uppercase;font-size:0.72rem;color:#8A7A5C;">More gift guides</strong><br><a href="/gift-card-ideas-for-every-occasion">Gift card ideas for every occasion</a> &middot; <a href="/what-to-buy-with-a-gift-card">What to buy with a gift card</a> &middot; <a href="/gift-cards-for-employees-and-coworkers">Gift cards for your team</a> &middot; <a href="/gifts">Every gift guide</a> &middot; <a href="/coaching-gift-certificate">Give coaching as a gift</a> &middot; <a href="/gifts-for-someone-who-has-everything">Gifts for someone who has everything</a> &middot; <a href="/splurge-gifts-for-her">Splurge gifts for her</a> &middot; <a href="/gifts-for-the-woman-who-does-everything">Gifts for the woman who does everything</a> &middot; <a href="/gift-giving-boundaries">Gift-giving boundaries</a></aside>
     <p class="talk-line">Need help with more than shopping? <a href="/free-session?utm_source=site&amp;utm_content=talkline_shop" onclick="window.gtag&amp;&amp;gtag('event','talk_click',{option:'free_session',placement:'shop'})">Your first coaching session is free</a>, or start with a <a href="https://calendly.com/reasondxcoaching/free-20-minute-fit-call" target="_blank" rel="noopener">free 20-minute fit call</a>.</p>
   </section>
   <section class="gc-sec gc-narrow gc-faq">
@@ -1125,7 +1152,7 @@
     <details><summary>How do you make a gift card more personal?</summary><p>Wrap it in a creative way, add a handwritten note about why you chose it, or pair it with a small gift.</p></details>
     <details><summary>What can I put a gift card in?</summary><p>A book, a mug, a small box, a jar of notes or candy, a balloon, a clear ornament or a frame all work.</p></details>
     <details><summary>How do you give several gift cards at once?</summary><p>Make a gift card bouquet. Tape each card to a wooden skewer and stand them in a vase. At Christmas, clip them to a garland.</p></details>
-    <details><summary>What is a cute way to give a teacher a gift card?</summary><p>Tuck it in a mug, make a bouquet of cards from the whole class, or add a short note about why you chose it.</p></details>
+    <details><summary>What is a cute way to give a teacher a gift card?</summary><p>Tuck it in a mug, make a bouquet of cards from the whole class, or add a short note about why you chose it. More ideas: <a href="/gift-cards-for-employees-and-coworkers">gift cards for teachers, coworkers and teams</a>.</p></details>
     <details><summary>How do you give an e-gift card in person?</summary><p>Print it and put it in a card or frame, or roll it into a scroll with ribbon.</p></details>
     <details><summary>What are the best gift cards to give?</summary><p>Brands with something for everyone at several price points, such as <a href="/shop/eberjey-digital-gift-card" target="_blank" rel="noopener sponsored" data-placement="giftcard-faq">Eberjey</a>, <a href="/shop/brooklinen-e-gift-card" target="_blank" rel="noopener sponsored" data-placement="giftcard-faq">Brooklinen</a>, <a href="/shop/clinique-egift-card" target="_blank" rel="noopener sponsored" data-placement="giftcard-faq">Clinique</a>, <a href="/shop/merit-digital-gift-card" target="_blank" rel="noopener sponsored" data-placement="giftcard-faq">Merit</a> or <a href="/shop/slip-egift-card" target="_blank" rel="noopener sponsored" data-placement="giftcard-faq">Slip</a>. Digital cards arrive by email, so they work at the last minute.</p></details>
     <details><summary>What is a good gift card for someone who has everything?</summary><p>An experience or time for themselves, such as a coaching gift certificate.</p></details>
@@ -1281,6 +1308,44 @@
   });
   document.addEventListener('keydown',function(e){
     if(e.key==='Escape'){ d.classList.remove('open'); b.setAttribute('aria-expanded','false'); }
+  });
+})();
+</script>
+<script>
+(function(){
+  var RES = {"beauty": [[{"s": "clinique-egift-card", "n": "Clinique eGift Card", "i": "https://www.clinique.com/cdn/shop/files/Gift_card.png"}, {"s": "clinique-merry-minis", "n": "Clinique Merry Minis", "i": "https://static.shopmy.us/pins/zoom-109134556-1795364798407-cl_sku_VGKCY6_3000x3000_1.jpg"}, 18], [{"s": "merit-digital-gift-card", "n": "Merit Gift Card", "i": "https://cdn.shopify.com/s/files/1/0412/1296/9117/files/MERIT26-GiftCard-PDP.jpg"}, {"s": "merit-signature-lip", "n": "Merit Signature Lipstick", "i": "https://cdn.shopify.com/s/files/1/0412/1296/9117/files/MERIT-SignatureLipSatin-Ginger-PDP_6af6e518-8eae-47a7-b0b3-23a81d2092b1.jpg?width=800"}, 3], [{"s": "westman-e-gift-card", "n": "Westman Atelier E-Gift Card", "i": "https://cdn.shopify.com/s/files/1/2596/0058/files/Holiday2026_GiftCardPDP_1_04229b4e-b64c-428d-b463-924bf2a6500d.jpg?width=800"}, {"s": "westman-baby-cheeks-blush", "n": "Westman Baby Cheeks Blush", "i": "https://cdn.shopify.com/s/files/1/2596/0058/files/Fizz-BabyCheeks-Open.jpg?width=800"}, 4]], "cozy": [[{"s": "eberjey-digital-gift-card", "n": "Eberjey Gift Card", "i": "https://cdn.shopify.com/s/files/1/0564/0598/3384/files/GiftCard_Grain_1.jpg"}, {"s": "eberjey-sherpa-slipper", "n": "Eberjey Sherpa Slipper", "i": "https://eberjey.com/cdn/shop/files/XS7491SL-IVRYV_0622.jpg?width=800"}, 18], [{"s": "eberjey-digital-gift-card", "n": "Eberjey Gift Card", "i": "https://cdn.shopify.com/s/files/1/0564/0598/3384/files/GiftCard_Grain_1.jpg"}, {"s": "eberjey-cozy-time-robe", "n": "Eberjey Cozy Time Robe", "i": "https://eberjey.com/cdn/shop/files/R4002-DESAG-033.jpg?width=800"}, 16], [{"s": "naadam-digital-gift-card", "n": "Naadam Gift Card", "i": "https://cdn.shopify.com/s/files/1/0313/7821/files/GiftCard.jpg?width=800"}, {"s": "naadam-cashmere-hoodie", "n": "Naadam Cashmere Hoodie", "i": "https://cdn.shopify.com/s/files/1/0313/7821/files/The-Off-Duty-Cashmere-Hoodie-_CO_---Oatmeal_066.jpg?width=800"}, 3]], "memories": [[{"s": "camp-snap-digital-gift-card", "n": "Camp Snap Gift Card", "i": "https://cdn.shopify.com/s/files/1/0744/7383/2752/files/CS_GC.png"}, {"s": "camp-snap-wrist-strap", "n": "Camp Snap Wrist Strap", "i": "https://campsnapphoto.com/cdn/shop/files/Stealth-Black_2.png?width=800"}, 17], [{"s": "camp-snap-digital-gift-card", "n": "Camp Snap Gift Card", "i": "https://cdn.shopify.com/s/files/1/0744/7383/2752/files/CS_GC.png"}, {"s": "camp-snap-2", "n": "Camp Snap 2 Camera", "i": "https://campsnapphoto.com/cdn/shop/files/CS2Chestnut.jpg?width=800"}, 10], [{"s": "camp-snap-digital-gift-card", "n": "Camp Snap Gift Card", "i": "https://cdn.shopify.com/s/files/1/0744/7383/2752/files/CS_GC.png"}, {"s": "camp-snap-adventure-bundle", "n": "Camp Snap 2 Adventure Bundle", "i": "https://campsnapphoto.com/cdn/shop/files/Adventure_Bundle_BlackBag_BlackCS_1x1_7d446345-dd69-48d8-97fb-bb348bba5585.png?width=800"}, 6]], "home": [[{"s": "brooklinen-e-gift-card", "n": "Brooklinen E-Gift Card", "i": "https://cdn.shopify.com/s/files/1/0951/7126/files/1126_EGiftCard_PDP.jpg"}, {"s": "grove-co-wool-dryer-balls", "n": "Grove Wool Dryer Balls", "i": "https://static.shopmy.us/pins/zoom-107165025-1795012203897-kbl8vmt5oyfadwff0qpu.jpg"}, 12], [{"s": "brooklinen-e-gift-card", "n": "Brooklinen E-Gift Card", "i": "https://cdn.shopify.com/s/files/1/0951/7126/files/1126_EGiftCard_PDP.jpg"}, {"s": "brooklinen-mulberry-silk-pillowcase", "n": "Brooklinen Mulberry Silk Pillowcase", "i": "https://cdn.shopify.com/s/files/1/0951/7126/files/BKL_24-07_Silk_Driftwood_Pillowcase_2x_WOgrey.jpg?width=800"}, 4], [{"s": "boll-branch-gift-card", "n": "Boll & Branch Gift Card", "i": "https://cdn.shopify.com/s/files/1/1154/7838/files/09072023_Snyder_GiftCard_Evergreen_Stack_Carousel_L1__FINAL_BB22_6ec45dde-b075-4b81-adb3-79d73823cb47.jpg"}, {"s": "avocado-green-bed-pillow", "n": "Avocado Green Pillow", "i": "https://static.shopmy.us/pins/zoom-109695742-1795454669977-Avocado_GreenPillow_Standard_Front.jpg"}, 3]]}, WHO = {"him": {"beauty": [{"s": "clinique-men-deep-clean-set", "n": "Clinique Deep Clean Routine Set", "i": "https://static.shopmy.us/pins/zoom-109134319-1795364760149-cl_sku_VGQBY6_3000x3000_1.jpg"}, {"s": "clinique-men-deep-clean-set", "n": "Clinique Deep Clean Routine Set", "i": "https://static.shopmy.us/pins/zoom-109134319-1795364760149-cl_sku_VGQBY6_3000x3000_1.jpg"}, {"s": "clinique-men-deep-clean-set", "n": "Clinique Deep Clean Routine Set", "i": "https://static.shopmy.us/pins/zoom-109134319-1795364760149-cl_sku_VGQBY6_3000x3000_1.jpg"}], "cozy": [{"s": "eberjey-henry-mens-pj-set", "n": "Eberjey Henry PJ Set", "i": "https://eberjey.com/cdn/shop/files/PJ1905M-MOOBL-021.jpg?width=800"}, {"s": "eberjey-henry-mens-pj-set", "n": "Eberjey Henry PJ Set", "i": "https://eberjey.com/cdn/shop/files/PJ1905M-MOOBL-021.jpg?width=800"}, {"s": "eberjey-henry-mens-pj-set", "n": "Eberjey Henry PJ Set", "i": "https://eberjey.com/cdn/shop/files/PJ1905M-MOOBL-021.jpg?width=800"}]}, "kid": {"memories": [{"s": "camp-snap-cs-8-mini", "n": "Camp Snap CS-8 Mini", "i": "https://campsnapphoto.com/cdn/shop/files/CS2Blue_mini.jpg?width=800"}, {"s": "camp-snap-2", "n": "Camp Snap 2 Camera", "i": "https://campsnapphoto.com/cdn/shop/files/CS2Chestnut.jpg?width=800"}, {"s": "camp-snap-adventure-bundle", "n": "Camp Snap 2 Adventure Bundle", "i": "https://campsnapphoto.com/cdn/shop/files/Adventure_Bundle_BlackBag_BlackCS_1x1_7d446345-dd69-48d8-97fb-bb348bba5585.png?width=800"}], "cozy": [{"s": "eberjey-kids-pj-set", "n": "Eberjey Kids PJ Set", "i": "https://eberjey.com/cdn/shop/files/MTZ1141LC1-DSIVN-116.jpg?width=800"}, {"s": "eberjey-kids-pj-set", "n": "Eberjey Kids PJ Set", "i": "https://eberjey.com/cdn/shop/files/MTZ1141LC1-DSIVN-116.jpg?width=800"}, {"s": "eberjey-kids-pj-set", "n": "Eberjey Kids PJ Set", "i": "https://eberjey.com/cdn/shop/files/MTZ1141LC1-DSIVN-116.jpg?width=800"}]}}, IDEAS = {"1": "Hide it in a book", "2": "Roll it into a scroll", "3": "Nest it in boxes", "4": "Frame it", "5": "Turn it into a puzzle", "6": "Pop it in a balloon", "7": "Lock it in a maze box", "8": "Wrap it in a chocolate bar", "9": "Tuck it in a mug", "10": "Send them on a scavenger hunt", "11": "Make an \u201copen when\u201d jar", "12": "Bury it in a candy jar", "13": "Build a movie night bucket", "14": "Tie it to a mini bottle of bubbly", "15": "Put it on their calendar", "16": "Write the why", "17": "Tuck it behind a photo", "18": "Tuck it in the toe of a stocking", "19": "Hang it on the tree", "20": "Hide it in a clear ornament", "21": "Make a snow globe", "22": "Hide it under a dinner plate", "23": "Make a gift card bouquet", "24": "Forward it with a voice note", "25": "Print it and put it in a card"};
+  var box = document.getElementById('gift-finder'); if (!box) return;
+  var pick = {};
+  function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
+  function tile(p, label, pl){return '<a class="gc-item" href="/shop/'+p.s+'" target="_blank" rel="noopener sponsored" data-placement="'+pl+'"><span class="gc-strip-img"><img src="'+esc(p.i)+'" alt="'+esc(p.n)+'"></span><span class="gc-strip-name">'+esc(p.n)+'</span><span class="gc-go">'+label+' <span aria-hidden="true">&rarr;</span></span></a>';}
+  function show(){
+    if (!pick.who || pick.budget === undefined || !pick.vibe) return;
+    var b = +pick.budget, who = pick.who;
+    if (who === 'all') b = 2;
+    if (who === 'team') b = 0;
+    var r = RES[pick.vibe][b], card = r[0], thing = r[1], idea = r[2];
+    if (WHO[who] && WHO[who][pick.vibe]) thing = WHO[who][pick.vibe][b];
+    if (who === 'team') idea = 23;
+    var out = '<p class="gf-kick">Your pair</p><h3>'+esc(thing.n)+' + '+esc(card.n)+'</h3><p>Something to open now. A card for later.</p>';
+    out += '<div class="gf-pair">'+tile(thing,'Shop it','gift-finder-item')+tile(card,'Get the card','gift-finder-card')+'</div>';
+    out += '<a class="gc-shop gc-shop-p" href="#idea-'+idea+'"><img src="/img/gift-card/idea-'+(idea<10?'0':'')+idea+'.jpg" alt=""><span>How to give it: '+esc(IDEAS[idea]||'see the idea')+'</span><b aria-hidden="true">&rarr;</b></a>';
+    if (who === 'all') out += '<p class="gf-more">Or give time instead: <a href="/coaching-gift-certificate?utm_source=site&amp;utm_content=gift_finder">a coaching gift certificate</a>.</p>';
+    out += '<p class="gf-more"><button type="button" class="gf-reset">Start over</button></p>';
+    var el = document.getElementById('gf-result'); el.innerHTML = out; el.hidden = false;
+    el.querySelector('.gf-reset').addEventListener('click', function(){ pick = {}; box.querySelectorAll('.gf-opts button').forEach(function(x){x.classList.remove('on');x.setAttribute('aria-pressed','false');}); el.hidden = true; box.scrollIntoView({behavior:'smooth'}); });
+    if (window.gtag) gtag('event','gift_finder_result',{who:pick.who,budget:pick.budget,vibe:pick.vibe,product:thing.s});
+    el.scrollIntoView({behavior:'smooth', block:'nearest'});
+  }
+  box.querySelectorAll('.gf-q').forEach(function(q){
+    q.querySelectorAll('button').forEach(function(btn){
+      btn.setAttribute('aria-pressed','false');
+      btn.addEventListener('click', function(){
+        q.querySelectorAll('button').forEach(function(x){x.classList.remove('on');x.setAttribute('aria-pressed','false');});
+        btn.classList.add('on'); btn.setAttribute('aria-pressed','true');
+        pick[q.getAttribute('data-q')] = btn.getAttribute('data-v');
+        show();
+      });
+    });
   });
 })();
 </script>
