@@ -2145,6 +2145,46 @@
       "source": "/shop/lou-grey-signaturesoft-sweatpants",
       "destination": "https://go.shopmy.us/p-118394875",
       "permanent": false
+    },
+    {
+      "source": "/shop/nesting-gift-boxes",
+      "destination": "https://www.amazon.com/s?k=nesting+gift+boxes+with+lids&tag=permissiontoc-20",
+      "permanent": false
+    },
+    {
+      "source": "/shop/picture-frame-5x7",
+      "destination": "https://www.amazon.com/s?k=5x7+picture+frame&tag=permissiontoc-20",
+      "permanent": false
+    },
+    {
+      "source": "/shop/blank-jigsaw-puzzle",
+      "destination": "https://www.amazon.com/s?k=blank+jigsaw+puzzle+to+write+on&tag=permissiontoc-20",
+      "permanent": false
+    },
+    {
+      "source": "/shop/confetti-balloons",
+      "destination": "https://www.amazon.com/s?k=clear+confetti+balloons&tag=permissiontoc-20",
+      "permanent": false
+    },
+    {
+      "source": "/shop/gift-card-maze-box",
+      "destination": "https://www.amazon.com/s?k=gift+card+maze+puzzle+box&tag=permissiontoc-20",
+      "permanent": false
+    },
+    {
+      "source": "/shop/glass-jar-with-lid",
+      "destination": "https://www.amazon.com/s?k=glass+jar+with+lid&tag=permissiontoc-20",
+      "permanent": false
+    },
+    {
+      "source": "/shop/clear-fillable-ornaments",
+      "destination": "https://www.amazon.com/s?k=clear+fillable+ornaments&tag=permissiontoc-20",
+      "permanent": false
+    },
+    {
+      "source": "/shop/gift-card-snow-globe",
+      "destination": "https://www.amazon.com/s?k=gift+card+holder+snow+globe&tag=permissiontoc-20",
+      "permanent": false
     }
   ]
 }
