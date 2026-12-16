@@ -175,3 +175,11 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', load); else load();
 })();
+
+/* Instagram follow band, on every page. */
+(function () {
+  var s = document.createElement('script');
+  s.src = '/js/ig-follow.js';
+  s.async = true;
+  document.head.appendChild(s);
+})();
