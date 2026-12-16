@@ -26,15 +26,26 @@
     try { if (window.gtag) window.gtag('event', 'instagram_follow_click', { placement: where }); } catch (e) {}
   }
 
+  var path = location.pathname.toLowerCase();
+  function isShopPage() {
+    if (/\/(about|coaching|free-session)(\.html)?$/.test(path)) return false;
+    var n = document.querySelectorAll('a[href^="/shop/"]').length;
+    return n >= 4 || /(discount-code|deals|black-friday|sale|gift|review|best-|clinique|grove|eberjey|pajama|finds)/.test(path);
+  }
+
   function band(where) {
+    var shop = where.indexOf('shop') === 0;
     var s = document.createElement('section');
     s.className = 'igf-band' + (where === 'home-top' ? ' igf-band--top' : '');
     s.setAttribute('aria-label', 'Follow on Instagram');
     s.innerHTML =
       '<div class="igf-inner">' +
         '<p class="igf-kicker">Follow along</p>' +
-        '<h2 class="igf-title">Find me on <em>Instagram</em></h2>' +
-        '<p class="igf-text">Short, practical ideas on boundaries, big decisions, and making room for what matters.</p>' +
+        (shop
+          ? '<h2 class="igf-title">See my favorite finds on <em>Instagram</em></h2>' +
+            '<p class="igf-text">The products I actually use, new favorites, and deals as I find them.</p>'
+          : '<h2 class="igf-title">Find me on <em>Instagram</em></h2>' +
+            '<p class="igf-text">Short, practical ideas on boundaries, big decisions, and making room for what matters.</p>') +
         '<a class="igf-btn" href="' + URL + '" target="_blank" rel="noopener">' + ICON + '<span>Follow on Instagram</span></a>' +
         '<span class="igf-handle">@' + HANDLE + '</span>' +
       '</div>';
@@ -47,9 +58,24 @@
     st.textContent = css;
     document.head.appendChild(st);
 
+    var shop = isShopPage();
     var footer = document.querySelector('footer');
-    if (footer && footer.parentNode) footer.parentNode.insertBefore(band('footer'), footer);
-    else document.body.appendChild(band('footer'));
+    var fb = band(shop ? 'shop-footer' : 'footer');
+    if (footer && footer.parentNode) footer.parentNode.insertBefore(fb, footer);
+    else document.body.appendChild(fb);
+
+    // On product pages, also show it partway down, after the second product link's block.
+    if (shop) {
+      var links = document.querySelectorAll('a[href^="/shop/"]');
+      var anchor = links[Math.min(1, links.length - 1)];
+      var block = anchor;
+      while (block && block.parentNode && block.parentNode !== document.body && !/^(SECTION|ARTICLE|MAIN)$/.test(block.parentNode.tagName)) block = block.parentNode;
+      if (block && block.parentNode && !block.closest('footer, nav')) {
+        var mid = band('shop-mid');
+        mid.style.margin = '36px 0';
+        block.parentNode.insertBefore(mid, block.nextSibling);
+      }
+    }
 
     var p = location.pathname.replace(/\/index\.html$/, '/');
     if (p === '/' || p === '') {
