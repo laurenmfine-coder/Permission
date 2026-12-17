@@ -36,7 +36,7 @@
   function isShopPage() {
     if (/\/(about|coaching|free-session)(\.html)?$/.test(path)) return false;
     var n = document.querySelectorAll('a[href^="/shop/"]').length;
-    return n >= 4 || /(discount-code|deals|black-friday|sale|gift|review|best-|clinique|grove|eberjey|pajama|finds)/.test(path);
+    return n >= 4 || /(discount-code|deals|black-friday|sale|gift|review|best-|clinique|grove|eberjey|pajama|finds|camp-snap|camera)/.test(path);
   }
 
   function band(where) {
