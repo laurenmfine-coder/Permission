@@ -1,0 +1,8 @@
+/* Fine print shown on every page: advice and image note. */
+.site-note{font-size:.75rem;line-height:1.7;max-width:760px;margin:0 0 24px;color:rgba(255,255,255,.72)}
+.site-note--plain{color:inherit;opacity:.85;margin:24px auto;padding:0 20px;text-align:center}
+/* A small star on product photos points to the image note in the footer. */
+.pick-photo,.ll-tile,.piece-image,.shop-tile,.shop-mosaic a,.p-tile,.sp-img,.lf-pick-img,.gc-strip-img,.dz-guide-img{position:relative}
+.pick-photo::after,.ll-tile::after,.piece-image::after,.shop-tile::after,.shop-mosaic a::after,.p-tile::after,.sp-img::after,.lf-pick-img::after,.gc-strip-img::after,.dz-guide-img::after{content:"*";position:absolute;right:8px;bottom:2px;font:400 14px/1.2 "DM Sans",Arial,sans-serif;color:#1A1A1A;text-shadow:0 0 3px #fff,0 0 3px #fff;pointer-events:none;z-index:2}
+/* Her own photos do not get the star. */
+.p-tile:has(img[src*="partner-"])::after,.p-tile:has(img[src*="lauren"])::after,.pick-photo:has(img[src*="lauren"])::after,.shop-tile:has(img[src*="lauren"])::after,.shop-mosaic a:has(img[src*="lauren"])::after,.sp-img:has(img[src*="lauren"])::after,.lf-pick-img:has(img[src*="lauren"])::after,.piece-image:has(img[src*="lauren"])::after{content:none}
