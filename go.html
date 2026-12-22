@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Taking you to the shop</title>
+<script>
+  /* Counts a click from an email or social post, then sends the shopper on.
+     /shop/<name>?from=<label> lands here (rule at the top of vercel.json). */
+  (function () {
+    var q = new URLSearchParams(location.search);
+    var p = (q.get('p') || '').toLowerCase();
+    var from = (q.get('from') || 'unknown').toLowerCase().replace(/[^a-z0-9-]/g, '-').slice(0, 60);
+    var next = /^[a-z0-9-]+$/.test(p) ? '/shop/' + p : '/recommendations';
+    var done = false;
+    function go() { if (done) return; done = true; location.replace(next); }
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag('js', new Date());
+    gtag('config', 'G-2QBSJ9PRRQ', { send_page_view: false });
+    if (next !== '/recommendations') {
+      gtag('event', 'affiliate_click', {
+        click_page: 'off-site: ' + from,
+        click_product: p,
+        click_channel: from,
+        transport_type: 'beacon',
+        event_callback: go
+      });
+    } else { go(); }
+    setTimeout(go, 1200);
+    window.lfNext = next;
+  })();
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2QBSJ9PRRQ"></script>
+<style>body{font-family:'DM Sans',Arial,sans-serif;color:#182D4E;display:grid;place-items:center;min-height:100vh;margin:0;text-align:center}a{color:#23406E}</style>
+</head>
+<body>
+<p>Taking you to the shop&hellip; <a id="n" href="/recommendations">Tap here if nothing happens</a>.</p>
+<script>document.getElementById('n').href = window.lfNext;</script>
+</body>
+</html>

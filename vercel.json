@@ -16,6 +16,17 @@
   ],
   "redirects": [
     {
+      "source": "/shop/:p",
+      "has": [
+        {
+          "type": "query",
+          "key": "from"
+        }
+      ],
+      "destination": "/go?p=:p",
+      "permanent": false
+    },
+    {
       "source": "/dust-mite-allergy",
       "destination": "/recommendations",
       "permanent": true
@@ -2184,6 +2195,26 @@
     {
       "source": "/shop/gift-card-snow-globe",
       "destination": "https://www.amazon.com/s?k=gift+card+holder+snow+globe&tag=permissiontoc-20",
+      "permanent": false
+    },
+    {
+      "source": "/shop/away-insider-packing-cubes",
+      "destination": "https://go.shopmy.us/p-123019415",
+      "permanent": false
+    },
+    {
+      "source": "/shop/washable-travel-seat-cover",
+      "destination": "https://go.shopmy.us/p-123019666",
+      "permanent": false
+    },
+    {
+      "source": "/shop/baggu-small-cloud-carry-on",
+      "destination": "https://go.shopmy.us/p-123020210",
+      "permanent": false
+    },
+    {
+      "source": "/shop/slip-jet-setter-travel-pillow",
+      "destination": "https://go.shopmy.us/p-123020735",
       "permanent": false
     }
   ]

@@ -235,7 +235,7 @@
     return /\/(deals|clinique|grove|recommendations|is-grove-worth-it|quiet-morning-coffee-setup)$/.test(p) ||
       /(discount-code|promo-code|^\/gifts-|^\/best-(?!books)|^\/clinique-|^\/post-why-i-trust-clinique|hypoallergenic|fragrance-free|mascara-|non-toxic|cleaning-products|dish-soap|laundry|dryer-sheets|sensitive-skin|skin-care|perfume|camp-snap|camera-for-kids|screen-free-camera)/.test(p) ||
       // Product and gift pages: shoppers get the deals email too.
-      /(black-friday|gift-card|gift-guide|gift-sets|-gifts|^\/gifts$|what-to-buy-with|-review$|-vs-|pajama|mattress|^\/hotel-|^\/sleep$|favorites-under|doodle-essentials|home-office-setup|january-home-reset|relaxing-home-ideas|winter-trip-packing-list|work-bag-essentials|walking-weightlifting|^\/pilates$|home-coffee-bar|professional-wardrobe|-sale$)/.test(p);
+      /(black-friday|gift-card|gift-guide|gift-sets|-gifts|^\/gifts$|what-to-buy-with|-review$|-vs-|pajama|mattress|^\/hotel-|^\/sleep$|favorites-under|doodle-essentials|home-office-setup|january-home-reset|relaxing-home-ideas|winter-trip-packing-list|washable-travel-gear|what-to-wear-on-a-plane|work-bag-essentials|walking-weightlifting|^\/pilates$|home-coffee-bar|professional-wardrobe|-sale$)/.test(p);
   }
 
   function exitVariant() {
