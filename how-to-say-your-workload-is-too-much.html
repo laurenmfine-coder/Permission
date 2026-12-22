@@ -370,6 +370,15 @@
 <link rel="stylesheet" href="/css/cluster.css">
 <link rel="stylesheet" href="/css/lf-blocks.css">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><style>.nav-logo img{height:44px;width:auto;display:block}@media(max-width:700px){.nav-logo img{height:32px}}</style>
+<style id="reel-css">
+  .reel { display:grid; grid-template-columns:220px 1fr; gap:36px; align-items:center; background:var(--cream-dark); padding:28px; margin:48px 0; }
+  .reel video { width:100%; aspect-ratio:9/16; object-fit:cover; background:#182D4E; display:block; cursor:pointer; }
+  .post-body .reel-kicker, .reel-kicker { font-size:0.65rem; letter-spacing:0.22em; text-transform:uppercase; color:var(--gold); margin-bottom:12px; line-height:1.4; }
+  .post-body .reel-title, .reel-title { font-family:'Playfair Display',serif; font-size:1.45rem; font-weight:500; color:var(--black); line-height:1.25; margin:0 0 14px; }
+  .post-body .reel-text, .reel-text { font-size:1rem; line-height:1.7; color:#4A4540; margin-bottom:16px; }
+  .post-body .reel-more, .reel-more { font-size:0.7rem; letter-spacing:0.16em; text-transform:uppercase; margin:0; }
+  @media (max-width:700px) { .reel { grid-template-columns:1fr; gap:22px; padding:22px; } .reel video { max-width:300px; margin:0 auto; } }
+</style>
 </head>
 <body>
 
@@ -463,6 +472,19 @@
     <li><strong>There is no recovery.</strong> A day off just means a bigger pile when you come back.</li>
   </ul>
   <p>If three or more of these sound familiar, this is not a time management problem. It is a capacity problem, and capacity is something to negotiate.</p>
+
+  <div class="reel">
+    <video controls playsinline preload="none" poster="/reel-not-bad-at-time-management.jpg" aria-label="Video: You're not bad at time management">
+      <source src="/reel-not-bad-at-time-management.mp4" type="video/mp4">
+    </video>
+    <div>
+      <p class="reel-kicker">Watch</p>
+      <p class="reel-title">You're not bad at time management</p>
+      <p class="reel-text">Sometimes you're carrying a list that was never realistically possible. Question the diagnosis, then learn how to say no to what doesn't belong on it.</p>
+      <p class="reel-more"><a href="/watch">More short videos</a></p>
+      <p class="reel-more reel-follow" style="margin-top:12px"><a href="https://www.instagram.com/make_room_for_it/" target="_blank" rel="noopener">Follow @make_room_for_it for more</a></p>
+    </div>
+  </div>
 
   <h2>Before you talk to your boss</h2>
   <ol>

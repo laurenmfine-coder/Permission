@@ -130,5 +130,9 @@
     }
   }
 
+  document.addEventListener('click', function (e) {
+    if (e.target.closest && e.target.closest('.reel-follow a')) track('reel');
+  }, true);
+
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
