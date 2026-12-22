@@ -130,6 +130,16 @@
   .day-tag { font-size:0.62rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold); margin-bottom:6px; }
   .row2 { display:flex; gap:10px; flex-wrap:wrap; }
   .row2 > * { flex:1 1 200px; }
+  .wheel-wrap { display:flex; justify-content:center; margin:6px 0 14px; }
+  .wheel-wrap svg { width:100%; max-width:340px; height:auto; }
+  .tabs { display:flex; gap:8px; margin:4px 0 16px; }
+  .tabs button { flex:1; min-height:44px; border:1px solid #D9D4CE; background:var(--white); font-family:'DM Sans',sans-serif; font-size:0.85rem; color:var(--warm-dark); cursor:pointer; }
+  .tabs button[aria-pressed="true"] { background:var(--terracotta); border-color:var(--terracotta); color:#fff; }
+  .slider-row { display:grid; grid-template-columns:90px 1fr 28px; align-items:center; gap:10px; margin-bottom:10px; font-size:0.9rem; }
+  .slider-row input[type=range] { width:100%; accent-color:#23406E; min-height:32px; }
+  .slider-row output { text-align:right; font-weight:500; color:var(--terracotta); }
+  .lowest { background:var(--cream-dark); padding:14px 16px; font-size:0.92rem; line-height:1.6; margin-top:8px; }
+  .legend { font-size:0.75rem; color:var(--gray); text-align:center; margin-top:-6px; margin-bottom:10px; }
   @media print { .no-print { display:none !important; } body { background:#fff; } .card { box-shadow:none; } }
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2QBSJ9PRRQ"></script>
@@ -174,7 +184,21 @@
 
     <div class="rule"></div>
 
-    <p class="kicker">1. Your board</p>
+    <p class="kicker">1. Your Make Room wheel</p>
+    <h2 class="sec">Where does your life need room?</h2>
+    <p class="lede">Rate how much room each part of your life has right now. 1 means no room. 10 means plenty. Your lowest slice is a good place to look for your one small thing.</p>
+    <div class="tabs no-print" role="group" aria-label="Which wheel">
+      <button type="button" id="tabStart" aria-pressed="true">Day 1</button>
+      <button type="button" id="tabEnd" aria-pressed="false">Day 14</button>
+    </div>
+    <div class="wheel-wrap"><svg id="wheelSvg" viewBox="-170 -170 340 340" role="img" aria-label="Your Make Room wheel"></svg></div>
+    <p class="legend" id="wheelLegend"></p>
+    <div id="sliders"></div>
+    <p class="lowest" id="lowest" aria-live="polite"></p>
+
+    <div class="rule"></div>
+
+    <p class="kicker">2. Your board</p>
     <h2 class="sec">Copy it from your poster</h2>
     <div class="field"><label for="small">My one small thing</label><input type="text" id="small" data-save placeholder="For example: 15 quiet minutes with my coffee"></div>
     <div class="field"><label for="word">My word for this season</label><input type="text" id="word" data-save placeholder="One word"></div>
@@ -185,7 +209,7 @@
 
     <div class="rule"></div>
 
-    <p class="kicker">2. Your two weeks</p>
+    <p class="kicker">3. Your two weeks</p>
     <h2 class="sec">Tap each day you did it</h2>
     <div class="field"><label for="start">My start date</label><input type="date" id="start" data-save></div>
     <div class="days" id="days" role="group" aria-label="Days 1 to 14"></div>
@@ -194,7 +218,7 @@
 
     <div class="rule"></div>
 
-    <p class="kicker">3. Keep reflecting</p>
+    <p class="kicker">4. Keep reflecting</p>
     <h2 class="sec">A few minutes, four times</h2>
     <div class="field"><p class="day-tag">Day 3</p><label for="r3">What got in the way? What made it easier?</label><textarea id="r3" data-save></textarea></div>
     <div class="field"><p class="day-tag">Day 7</p><label for="r7">What have you noticed since you made room for it?</label><textarea id="r7" data-save></textarea></div>
@@ -205,7 +229,7 @@
 
     <div class="rule"></div>
 
-    <p class="kicker">4. Make your magazine cover</p>
+    <p class="kicker">5. Make your magazine cover</p>
     <h2 class="sec">Your year, already done</h2>
     <p class="lede">Copy this prompt into ChatGPT. It fills in from your board above. Add a selfie if you want to be on the cover, or leave it out and you get a scene instead.</p>
     <figure style="margin:8px 0 22px;text-align:center;">
@@ -219,7 +243,7 @@
 
     <div class="rule"></div>
 
-    <p class="kicker">5. Check-ins from Lauren</p>
+    <p class="kicker">6. Check-ins from Lauren</p>
     <h2 class="sec">A nudge on day 7 and day 14</h2>
     <p class="lede">Get a short check-in email halfway through and at the end of your two weeks. You'll also get The Sunday Letter on Sunday mornings. Unsubscribe anytime.</p>
     <form id="signupForm" novalidate class="no-print">
@@ -235,7 +259,7 @@
 
     <div class="rule"></div>
 
-    <p class="kicker">6. Send Lauren a check-in</p>
+    <p class="kicker">7. Send Lauren a check-in</p>
     <h2 class="sec">Tell me how it is going</h2>
     <p class="lede">Write a note below. The button opens your email with your board and your note filled in. You can edit it before you send.</p>
     <div class="field"><label for="note">My note</label><textarea id="note" data-save placeholder="What is working, what is hard, what you want to try next"></textarea></div>
@@ -243,7 +267,7 @@
 
     <div class="rule"></div>
 
-    <p class="kicker">7. Want to talk it through?</p>
+    <p class="kicker">8. Want to talk it through?</p>
     <h2 class="sec">Pick a time</h2>
     <p class="lede">If you want help making room for what matters, book a free call. No pressure and no pitch.</p>
     <a class="cta no-print" href="https://calendly.com/reasondxcoaching/free-20-minute-fit-call" target="_blank" rel="noopener" id="fitBtn">Book a free 20-minute call</a>
@@ -304,6 +328,66 @@
 
   function v(id, fallback) { var x = ($(id).value || '').trim(); return x || fallback; }
 
+
+  // Make Room wheel
+  var AREAS = ['Work', 'Family', 'Partner', 'Health', 'Rest', 'Friends', 'Fun', 'Me time'];
+  var TINTS = ['#C9D5E6', '#E9DCC3', '#D3DFCF', '#E8D3CC', '#C9D5E6', '#E9DCC3', '#D3DFCF', '#E8D3CC'];
+  state.wheel = state.wheel || { start: {}, end: {} };
+  var mode = 'start';
+  var NS = 'http://www.w3.org/2000/svg', R = 120;
+  function pt(r, a) { return [r * Math.sin(a), -r * Math.cos(a)]; }
+  function wedge(r, i, fill, stroke, dash) {
+    var n = AREAS.length, a0 = i * 2 * Math.PI / n, a1 = (i + 1) * 2 * Math.PI / n;
+    var p0 = pt(r, a0), p1 = pt(r, a1);
+    var path = document.createElementNS(NS, 'path');
+    path.setAttribute('d', 'M0,0 L' + p0[0] + ',' + p0[1] + ' A' + r + ',' + r + ' 0 0 1 ' + p1[0] + ',' + p1[1] + ' Z');
+    path.setAttribute('fill', fill); path.setAttribute('stroke', stroke);
+    path.setAttribute('stroke-width', dash ? '1.5' : '1'); if (dash) path.setAttribute('stroke-dasharray', '4 3');
+    return path;
+  }
+  function score(which, a) { var s = state.wheel[which][a]; return s == null ? 5 : s; }
+  function drawWheel() {
+    var svg = $('wheelSvg'); while (svg.firstChild) svg.removeChild(svg.firstChild);
+    for (var k = 1; k <= 10; k++) {
+      var c = document.createElementNS(NS, 'circle'); c.setAttribute('r', R * k / 10);
+      c.setAttribute('fill', 'none'); c.setAttribute('stroke', '#E3DED7'); c.setAttribute('stroke-width', '0.8'); svg.appendChild(c);
+    }
+    AREAS.forEach(function (a, i) { svg.appendChild(wedge(R * score(mode, a) / 10, i, TINTS[i], '#23406E')); });
+    if (mode === 'end') AREAS.forEach(function (a, i) { svg.appendChild(wedge(R * score('start', a) / 10, i, 'none', '#B8975A', true)); });
+    AREAS.forEach(function (a, i) {
+      var ang = (i + 0.5) * 2 * Math.PI / AREAS.length, p = pt(R + 26, ang);
+      var t = document.createElementNS(NS, 'text'); t.setAttribute('x', p[0]); t.setAttribute('y', p[1] + 4);
+      t.setAttribute('text-anchor', 'middle'); t.setAttribute('font-size', '12'); t.setAttribute('font-family', 'DM Sans, sans-serif'); t.setAttribute('fill', '#23406E');
+      t.textContent = a; svg.appendChild(t);
+    });
+    $('wheelLegend').textContent = mode === 'end' ? 'Filled: day 14. Dashed gold line: day 1.' : '';
+    var vals = AREAS.map(function (a) { return score(mode, a); }), min = Math.min.apply(null, vals);
+    var low = AREAS.filter(function (a) { return score(mode, a) === min; });
+    $('lowest').textContent = (mode === 'end')
+      ? 'Compare your two wheels. Which slices grew? Your lowest now: ' + low.join(', ') + '.'
+      : 'Your lowest slice: ' + low.join(', ') + '. What is one small thing that would make room there?';
+  }
+  function buildSliders() {
+    var box = $('sliders'); box.innerHTML = '';
+    AREAS.forEach(function (a, i) {
+      var row = document.createElement('div'); row.className = 'slider-row';
+      var id = 'w_' + i;
+      var lab = document.createElement('label'); lab.setAttribute('for', id); lab.textContent = a;
+      var inp = document.createElement('input'); inp.type = 'range'; inp.min = 1; inp.max = 10; inp.step = 1; inp.id = id; inp.value = score(mode, a);
+      var out = document.createElement('output'); out.setAttribute('for', id); out.textContent = inp.value;
+      inp.addEventListener('input', function () { state.wheel[mode][a] = +inp.value; out.textContent = inp.value; save(); drawWheel(); buildMail(); });
+      row.appendChild(lab); row.appendChild(inp); row.appendChild(out); box.appendChild(row);
+    });
+  }
+  function setMode(m) {
+    mode = m; $('tabStart').setAttribute('aria-pressed', m === 'start'); $('tabEnd').setAttribute('aria-pressed', m === 'end');
+    buildSliders(); drawWheel();
+    if (m === 'end') ev('ikigai_wheel_day14');
+  }
+  $('tabStart').addEventListener('click', function () { setMode('start'); });
+  $('tabEnd').addEventListener('click', function () { setMode('end'); });
+  setMode('start');
+
   // Magazine cover prompt
   function buildPrompt() {
     var small = v('small', '[your one small thing]');
@@ -337,7 +421,8 @@
       'Hi Lauren,', '',
       'My one small thing: ' + v('small', ''),
       'My word: ' + v('word', ''),
-      'Days done so far: ' + days.length + ' of 14', '',
+      'Days done so far: ' + days.length + ' of 14',
+      'My wheel (day 1): ' + AREAS.map(function (a) { return a + ' ' + score('start', a); }).join(', '), '',
       v('note', ''), ''
     ];
     var last = ['r14', 'r10', 'r7', 'r3'].filter(function (id) { return v(id, ''); })[0];
