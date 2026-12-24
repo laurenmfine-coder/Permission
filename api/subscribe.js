@@ -49,6 +49,13 @@ module.exports = async function handler(req, res) {
     return res.status(200).json({ ok: true });
   }
 
+  // Every form on the site sends a source. A signup without one was posted
+  // straight to this address by a script, not typed into a page.
+  if (!clean(data.source, MAX.source)) {
+    console.warn('SIGNUP_BLOCKED no source');
+    return res.status(200).json({ ok: true });
+  }
+
   // Submitted within 2.5 seconds of the page loading: not a person.
   if (data.elapsed !== undefined && Number(data.elapsed) < 2500) {
     return res.status(200).json({ ok: true });

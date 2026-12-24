@@ -446,7 +446,7 @@
 
   <div class="sl-signup">
     <p>New letters land Sunday mornings. If you would rather not go looking for them, have them sent to you.</p>
-    <form id="sl-form" class="sl-form" novalidate>
+    <form id="sl-form" class="sl-form" novalidate><label aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;">Company <input type="text" name="company" tabindex="-1" autocomplete="off"></label>
       <input type="text" name="name" placeholder="First name" autocomplete="given-name" aria-label="First name">
       <input type="email" name="email" placeholder="Email" autocomplete="email" aria-label="Email" required>
       <button type="submit" class="sl-btn">Get The Sunday Letter</button>
@@ -708,12 +708,12 @@
 })();
 </script>
 <script>
-(function(){var f=document.getElementById('sl-form');if(!f)return;
+(function(){var f=document.getElementById('sl-form');if(!f)return;var t0=Date.now();
 f.addEventListener('submit',function(e){e.preventDefault();var email=f.email.value.trim(),name=f.name.value.trim();
 if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){f.email.focus();f.email.style.borderColor='#B5654A';return;}
 f.querySelector('button').disabled=true;var q=new URLSearchParams(location.search);
 var notes='utm_source='+(q.get('utm_source')||'')+'; utm_medium='+(q.get('utm_medium')||'')+'; utm_campaign='+(q.get('utm_campaign')||'')+'; referrer='+(document.referrer||'');
-var body='firstName='+encodeURIComponent(name)+'&email='+encodeURIComponent(email)+'&source=sunday_letter_page&userGroup=CoachingLead&leadStage=sunday_letter&notes='+encodeURIComponent(notes);
+var body='company='+encodeURIComponent(f.company.value)+'&elapsed='+(Date.now()-t0)+'&firstName='+encodeURIComponent(name)+'&email='+encodeURIComponent(email)+'&source=sunday_letter_page&userGroup=CoachingLead&leadStage=sunday_letter&notes='+encodeURIComponent(notes);
 fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body}).then(function(){
 try{if(typeof gtag==='function')gtag('event','generate_lead',{source:'sunday_letter_page',page:location.pathname});}catch(x){}
 f.outerHTML='<p style="font-size:1.05rem;margin:0;"><strong>You are on the list.</strong> The next letter lands Sunday morning. Read any issue below while you wait.</p>';
