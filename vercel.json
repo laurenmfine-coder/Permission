@@ -16,6 +16,296 @@
   ],
   "redirects": [
     {
+      "source": "/camp-snap-black-friday",
+      "destination": "/camp-snap-discount-code",
+      "permanent": true
+    },
+    {
+      "source": "/camp-snap-black-friday.html",
+      "destination": "/camp-snap-discount-code",
+      "permanent": true
+    },
+    {
+      "source": "/cosabella-black-friday",
+      "destination": "/cosabella-discount-code",
+      "permanent": true
+    },
+    {
+      "source": "/cosabella-black-friday.html",
+      "destination": "/cosabella-discount-code",
+      "permanent": true
+    },
+    {
+      "source": "/geometry-black-friday",
+      "destination": "/geometry-discount-code",
+      "permanent": true
+    },
+    {
+      "source": "/geometry-black-friday.html",
+      "destination": "/geometry-discount-code",
+      "permanent": true
+    },
+    {
+      "source": "/meaningful-beauty-black-friday",
+      "destination": "/meaningful-beauty-discount-code",
+      "permanent": true
+    },
+    {
+      "source": "/meaningful-beauty-black-friday.html",
+      "destination": "/meaningful-beauty-discount-code",
+      "permanent": true
+    },
+    {
+      "source": "/mutha-black-friday",
+      "destination": "/mutha-discount-code",
+      "permanent": true
+    },
+    {
+      "source": "/mutha-black-friday.html",
+      "destination": "/mutha-discount-code",
+      "permanent": true
+    },
+    {
+      "source": "/naturium-black-friday",
+      "destination": "/naturium-discount-code",
+      "permanent": true
+    },
+    {
+      "source": "/naturium-black-friday.html",
+      "destination": "/naturium-discount-code",
+      "permanent": true
+    },
+    {
+      "source": "/solawave-black-friday",
+      "destination": "/solawave-discount-code",
+      "permanent": true
+    },
+    {
+      "source": "/solawave-black-friday.html",
+      "destination": "/solawave-discount-code",
+      "permanent": true
+    },
+    {
+      "source": "/sterling-forever-black-friday",
+      "destination": "/sterling-forever-discount-code",
+      "permanent": true
+    },
+    {
+      "source": "/sterling-forever-black-friday.html",
+      "destination": "/sterling-forever-discount-code",
+      "permanent": true
+    },
+    {
+      "source": "/vetted-dermlab-black-friday",
+      "destination": "/vetted-dermlab-discount-code",
+      "permanent": true
+    },
+    {
+      "source": "/vetted-dermlab-black-friday.html",
+      "destination": "/vetted-dermlab-discount-code",
+      "permanent": true
+    },
+    {
+      "source": "/grove-black-friday",
+      "destination": "/grove-promo-code",
+      "permanent": true
+    },
+    {
+      "source": "/grove-black-friday.html",
+      "destination": "/grove-promo-code",
+      "permanent": true
+    },
+    {
+      "source": "/black-friday-2026",
+      "destination": "/deals",
+      "permanent": true
+    },
+    {
+      "source": "/black-friday-2026.html",
+      "destination": "/deals",
+      "permanent": true
+    },
+    {
+      "source": "/cyber-monday-2026",
+      "destination": "/deals",
+      "permanent": true
+    },
+    {
+      "source": "/cyber-monday-2026.html",
+      "destination": "/deals",
+      "permanent": true
+    },
+    {
+      "source": "/boll-and-branch-black-friday",
+      "destination": "/boll-and-branch-review",
+      "permanent": true
+    },
+    {
+      "source": "/boll-and-branch-black-friday.html",
+      "destination": "/boll-and-branch-review",
+      "permanent": true
+    },
+    {
+      "source": "/brooklinen-black-friday",
+      "destination": "/best-brooklinen-products",
+      "permanent": true
+    },
+    {
+      "source": "/brooklinen-black-friday.html",
+      "destination": "/best-brooklinen-products",
+      "permanent": true
+    },
+    {
+      "source": "/merit-black-friday",
+      "destination": "/best-merit-products",
+      "permanent": true
+    },
+    {
+      "source": "/merit-black-friday.html",
+      "destination": "/best-merit-products",
+      "permanent": true
+    },
+    {
+      "source": "/first-aid-beauty-black-friday",
+      "destination": "/first-aid-beauty-gift-sets",
+      "permanent": true
+    },
+    {
+      "source": "/first-aid-beauty-black-friday.html",
+      "destination": "/first-aid-beauty-gift-sets",
+      "permanent": true
+    },
+    {
+      "source": "/avocado-black-friday",
+      "destination": "/non-toxic-mattress",
+      "permanent": true
+    },
+    {
+      "source": "/avocado-black-friday.html",
+      "destination": "/non-toxic-mattress",
+      "permanent": true
+    },
+    {
+      "source": "/black-friday-mattress-deals",
+      "destination": "/non-toxic-mattress",
+      "permanent": true
+    },
+    {
+      "source": "/black-friday-mattress-deals.html",
+      "destination": "/non-toxic-mattress",
+      "permanent": true
+    },
+    {
+      "source": "/origins-holiday-gift-sets",
+      "destination": "/origins-black-friday",
+      "permanent": true
+    },
+    {
+      "source": "/origins-holiday-gift-sets.html",
+      "destination": "/origins-black-friday",
+      "permanent": true
+    },
+    {
+      "source": "/laundry-detergent-allergy",
+      "destination": "/fragrance-free-laundry-detergent",
+      "permanent": true
+    },
+    {
+      "source": "/laundry-detergent-allergy.html",
+      "destination": "/fragrance-free-laundry-detergent",
+      "permanent": true
+    },
+    {
+      "source": "/are-dryer-sheets-bad-for-allergies",
+      "destination": "/fragrance-free-laundry-detergent",
+      "permanent": true
+    },
+    {
+      "source": "/are-dryer-sheets-bad-for-allergies.html",
+      "destination": "/fragrance-free-laundry-detergent",
+      "permanent": true
+    },
+    {
+      "source": "/what-does-hypoallergenic-mean",
+      "destination": "/hypoallergenic-skin-care",
+      "permanent": true
+    },
+    {
+      "source": "/what-does-hypoallergenic-mean.html",
+      "destination": "/hypoallergenic-skin-care",
+      "permanent": true
+    },
+    {
+      "source": "/skin-that-reacts-to-everything",
+      "destination": "/best-skin-care-for-sensitive-skin",
+      "permanent": true
+    },
+    {
+      "source": "/skin-that-reacts-to-everything.html",
+      "destination": "/best-skin-care-for-sensitive-skin",
+      "permanent": true
+    },
+    {
+      "source": "/best-eberjey-products",
+      "destination": "/eberjey-pajamas-review",
+      "permanent": true
+    },
+    {
+      "source": "/best-eberjey-products.html",
+      "destination": "/eberjey-pajamas-review",
+      "permanent": true
+    },
+    {
+      "source": "/eberjey-pajama-gifts",
+      "destination": "/eberjey-pajamas-review",
+      "permanent": true
+    },
+    {
+      "source": "/eberjey-pajama-gifts.html",
+      "destination": "/eberjey-pajamas-review",
+      "permanent": true
+    },
+    {
+      "source": "/lake-pajamas-sale",
+      "destination": "/lake-pajamas-review",
+      "permanent": true
+    },
+    {
+      "source": "/lake-pajamas-sale.html",
+      "destination": "/lake-pajamas-review",
+      "permanent": true
+    },
+    {
+      "source": "/hotel-brand-beds",
+      "destination": "/hotel-bed-at-home",
+      "permanent": true
+    },
+    {
+      "source": "/hotel-brand-beds.html",
+      "destination": "/hotel-bed-at-home",
+      "permanent": true
+    },
+    {
+      "source": "/hotel-pillows",
+      "destination": "/hotel-bed-at-home",
+      "permanent": true
+    },
+    {
+      "source": "/hotel-pillows.html",
+      "destination": "/hotel-bed-at-home",
+      "permanent": true
+    },
+    {
+      "source": "/screen-free-camera-for-kids",
+      "destination": "/best-camera-for-kids",
+      "permanent": true
+    },
+    {
+      "source": "/screen-free-camera-for-kids.html",
+      "destination": "/best-camera-for-kids",
+      "permanent": true
+    },
+    {
       "source": "/shop/:p",
       "has": [
         {

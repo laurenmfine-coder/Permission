@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /api/
+Disallow: /shop/
 
 Sitemap: https://laurenfine.com/sitemap.xml
