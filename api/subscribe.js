@@ -49,6 +49,11 @@ module.exports = async function handler(req, res) {
     return res.status(200).json({ ok: true });
   }
 
+  // Submitted within 2.5 seconds of the page loading: not a person.
+  if (data.elapsed !== undefined && Number(data.elapsed) < 2500) {
+    return res.status(200).json({ ok: true });
+  }
+
   const contact = {
     firstName: clean(data.firstName, MAX.firstName),
     lastName: clean(data.lastName, MAX.lastName),
@@ -60,6 +65,14 @@ module.exports = async function handler(req, res) {
   }
   if (!EMAIL_RE.test(contact.email)) {
     return res.status(400).json({ error: 'That email address does not look right.' });
+  }
+
+  // Bots scatter dots through real people's Gmail addresses
+  // (c.a.rl.ove.n@gmail.com). Four or more dots is never a real signup.
+  const parts = contact.email.split('@');
+  if (/^(gmail|googlemail)\.com$/.test(parts[1]) && (parts[0].match(/\./g) || []).length >= 4) {
+    console.warn('SIGNUP_BLOCKED dotted gmail');
+    return res.status(200).json({ ok: true });
   }
 
   const route = audienceFor(data);

@@ -76,8 +76,14 @@
       '; utm_campaign=' + (params.get('utm_campaign') || '') +
       '; referrer=' + (document.referrer || '');
   }
-  function submitLead(email, name, source, extra, onDone, audience) {
+  // Spam trap: a field people never see. Bots fill it in, and /api/subscribe
+  // then quietly drops the signup. LOADED_AT lets it drop instant submissions too.
+  var LOADED_AT = Date.now();
+  var TRAP_HTML = '<label aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;">Company <input type="text" name="company" tabindex="-1" autocomplete="off"></label>';
+  function submitLead(email, name, source, extra, onDone, audience, trap) {
     var formBody = 'firstName=' + encodeURIComponent(name || '') +
+      '&company=' + encodeURIComponent(trap || '') +
+      '&elapsed=' + (Date.now() - LOADED_AT) +
       (audience ? '&audience=' + encodeURIComponent(audience) : '') +
       '&email=' + encodeURIComponent(email) +
       '&source=' + encodeURIComponent(source) +
@@ -182,7 +188,7 @@
       '<p class="pf-inline-eyebrow">Free' + (o.tool ? ' worksheet &middot; ' + o.tool : (o.deals ? ' &middot; Friday Finds' : ' &middot; The Sunday Letter')) + '</p>' +
       '<p class="pf-inline-title">' + o.title + '</p>' +
       '<p class="pf-inline-text">' + o.text + '</p>' +
-      '<form novalidate>' +
+      '<form novalidate>' + TRAP_HTML +
         '<input type="text" name="name" placeholder="First name" autocomplete="given-name" aria-label="First name">' +
         '<input type="email" name="email" placeholder="Email" autocomplete="email" aria-label="Email" required>' +
         '<button type="submit">' + (o.tool ? 'Send it to me' : (o.deals ? 'Send me Friday Finds' : 'Get the letter')) + '</button>' +
@@ -207,7 +213,7 @@
           msg += '<br>Want to talk it through? <a href="https://calendly.com/reasondxcoaching/free-session" style="color:#23406E;">Book your free session &rarr;</a>';
         }
         form.outerHTML = msg + '</p>';
-      }, o.deals ? 'shopping' : '');
+      }, o.deals ? 'shopping' : '', form.company.value);
     });
     if (typeof gtag === 'function') {
       try {
@@ -261,7 +267,7 @@
           '<div><p class="pf-modal-eyebrow">The Sunday Letter</p><p class="pf-modal-from">From Lauren Fine, MD</p></div></div>' +
         '<h3 class="pf-modal-title" id="pf-exit-title">One short letter. One tool you can use.</h3>' +
         '<p class="pf-modal-body">Every Sunday morning: one essay, one exercise you can actually do that week, and a few links worth your time. Free.</p>' +
-        '<form id="pf-exit-form" novalidate>' +
+        '<form id="pf-exit-form" novalidate>' + TRAP_HTML +
           '<input class="pf-modal-input" type="text" name="name" placeholder="First name" autocomplete="given-name" aria-label="First name">' +
           '<input class="pf-modal-input" type="email" name="email" placeholder="Email" autocomplete="email" aria-label="Email" required>' +
           '<button class="pf-modal-submit" type="submit" style="width:100%;">Send me the Sunday Letter</button>' +
@@ -280,7 +286,7 @@
         mark(EXIT_KEY);
         try { if (typeof gtag === 'function') gtag('event', 'generate_lead', { source: 'exit_popup', page: window.location.pathname }); } catch (err) {}
         form.outerHTML = '<p class="pf-modal-body"><strong>You are on the list.</strong> The next letter lands Sunday morning.</p><a class="pf-modal-submit" href="https://calendly.com/reasondxcoaching/free-session" style="display:block;text-align:center;text-decoration:none;">Book your free session</a>';
-      });
+      }, '', form.company.value);
     });
   }
 
@@ -295,7 +301,7 @@
           '<div><p class="pf-modal-eyebrow">Friday Finds</p><p class="pf-modal-from">Weekly deals from Lauren Fine</p></div></div>' +
         '<h3 class="pf-modal-title" id="pf-exit-title">The week\'s best deals, every Friday.</h3>' +
         '<p class="pf-modal-body">Sales and codes worth your time, checked by hand, with the picks I actually buy. One email before the weekend. Free.</p>' +
-        '<form id="pf-exit-form" novalidate>' +
+        '<form id="pf-exit-form" novalidate>' + TRAP_HTML +
           '<input class="pf-modal-input" type="email" name="email" placeholder="Email" autocomplete="email" aria-label="Email" required>' +
           '<input type="hidden" name="name" value="">' +
           '<button class="pf-modal-submit" type="submit" style="width:100%;">Send me Friday Finds</button>' +
@@ -314,7 +320,7 @@
         mark(EXIT_KEY);
         try { if (typeof gtag === 'function') gtag('event', 'generate_lead', { source: 'exit_popup_deals', page: window.location.pathname }); } catch (err) {}
         form.outerHTML = '<p class="pf-modal-body"><strong>You are on the list.</strong> Your first Friday Finds lands this Friday.</p><a class="pf-modal-submit" href="/deals" style="display:block;text-align:center;text-decoration:none;">See today\'s deals</a>';
-      }, 'shopping');
+      }, 'shopping', form.company.value);
     });
   }
 
