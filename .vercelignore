@@ -10,3 +10,8 @@
 # Do not remove this line, and do not re-add these files to the repo root —
 # doing either makes every worksheet downloadable with no email required.
 private-pdfs/
+
+# Internal working files, not part of the public site
+audit-actions.docx
+FLODESK-MIGRATION.md
+SUNDAY-LETTER-PUBLISHING.md
