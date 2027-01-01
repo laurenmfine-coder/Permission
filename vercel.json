@@ -16,6 +16,11 @@
   ],
   "redirects": [
     {
+      "source": "/truffle-discount-code",
+      "destination": "/deals",
+      "permanent": false
+    },
+    {
       "source": "/ig/favorites",
       "destination": "/best-sellers?utm_source=instagram&utm_medium=bio&utm_content=favorites",
       "permanent": false
