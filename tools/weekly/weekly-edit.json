@@ -1,0 +1,27 @@
+{
+  "week_of": "January 1, 2027",
+  "iso_date": "2027-01-01",
+  "theme": "The Fresh Start Edit",
+  "ranked_as_of": "December 10, 2026",
+  "note": {
+    "label": "This week's<br>make room note",
+    "title": "Decide once.",
+    "html": "<p>From my letter on <a href=\"/sunday-letter-14-fewer-decisions\">fewer decisions</a>, on a lesson from my stepfather about buying things:</p><p><strong>&ldquo;He taught me to just pull the trigger when it&rsquo;s a price I&rsquo;m ok with and not look back.&rdquo;</strong></p><p>That works for more than shopping. Pick one decision you keep reopening. Make it once this week. Write the answer where you can see it.</p>"
+  },
+  "best_sellers": [
+    ["clinique-even-better-makeup-broad", "Clinique", "Even Better Makeup SPF 15", "The most-ordered product on my site in 2026.", "/img/clinique/even-better-makeup.jpg", "Number 1", false],
+    ["camp-snap", "Camp Snap", "Screen-Free Digital Camera", "Take the picture and go back to the party. I have a code on my <em>deals page</em>.", "/img/deals/camp-snap.jpg", "Number 2", false],
+    ["geometry", "Geometry", "Quick-Dry Towels", "Kitchen and bath towels in pretty prints. There is a code for these too.", "/img/deals/geometry.jpg", "Number 3", false],
+    ["brooklinen-down-alternative-comforter", "Brooklinen", "Down Alternative Comforter", "A fluffy, down-free start to a hotel-style bed.", "/brooklinen-comforter.jpg", "Top 5", true],
+    ["eberjey-gisele-tencel-modal-slouchy", "Eberjey", "Gisele Slouchy PJ Set", "The relaxed cut of the Gisele pajama.", "https://static.shopmy.us/pins/zoom-109164993-1795368657449-a6d8e077-a977-4396-a558-2e34f938075a.jpeg", "Top 5", false],
+    ["lake-kimono-set", "Lake", "Dream Modal Kimono Set", "A wrap top and wide pants. Lake is what I wear when I stay in my pajamas through the day.", "https://static.shopmy.us/pins/zoom-84730171-1788788187946-LAKE_Webcrop_Spring2025_KimonoSet_Fog_1200x1800_469e4421-1758-44c8-a953-905daec8b878.jpg", "Reader favorite", false],
+    ["eberjey-gisele-short-pajama", "Eberjey", "Gisele Shortie Short PJ Set", "The Gisele in shorts, for warm sleepers.", "https://eberjey.com/cdn/shop/files/PJ1212S-SANDT_1290_0006_PJ1018S-DESIV_0629.jpg?width=900", "Reader favorite", false],
+    ["clinique-ready-5", "Clinique", "Ready in 5 Skincare + Makeup Set", "Skincare and makeup in one box.", "/img/clinique/ready-in-5.jpg", "Reader favorite", false]
+  ],
+  "finds": [
+    ["varley-always-warm-quarter-zip", "Varley", "Always Warm Quarter-Zip", "I am always cold. This is what I put on at home.", "https://static.shopmy.us/uploads/pretty-prod-1793323857160", "I wear this", false],
+    ["eberjey-gisele-long-pj-set", "Eberjey", "Gisele Long PJ Set", "My weeknight pajamas are Eberjey. Light, soft and easy to wash.", "https://eberjey.com/cdn/shop/files/PJ1018-MOBNY-112.jpg?width=800", "I wear Eberjey", false],
+    ["boll-branch-signature-hemmed-sheet", "Boll &amp; Branch", "Signature Hemmed Sheet Set", "The sheets I have slept on for about three years.", "https://cdn.shopify.com/s/files/1/1154/7838/files/signature-hemmed-sheet-set-white-stack.jpg?width=760", "On my bed", false],
+    ["la-ligne", "La Ligne", "Signature Stripes", "Polished stripes for work and weekends. Code LAUREN10 takes 10% off.", "/img/deals/la-ligne.jpg", "My code", false]
+  ]
+}

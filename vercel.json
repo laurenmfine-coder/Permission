@@ -16,6 +16,26 @@
   ],
   "redirects": [
     {
+      "source": "/ig/favorites",
+      "destination": "/best-sellers?utm_source=instagram&utm_medium=bio&utm_content=favorites",
+      "permanent": false
+    },
+    {
+      "source": "/ig/codes",
+      "destination": "/deals?utm_source=instagram&utm_medium=bio&utm_content=codes",
+      "permanent": false
+    },
+    {
+      "source": "/ig/start",
+      "destination": "/start?utm_source=instagram&utm_medium=bio&utm_content=start",
+      "permanent": false
+    },
+    {
+      "source": "/best-sellers.html",
+      "destination": "/best-sellers",
+      "permanent": true
+    },
+    {
       "source": "/camp-snap-black-friday",
       "destination": "/camp-snap-discount-code",
       "permanent": true
